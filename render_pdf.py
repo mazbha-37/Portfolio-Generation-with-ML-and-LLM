@@ -1,5 +1,6 @@
 from jinja2 import Template
 import json
+import os
 import requests
 from io import BytesIO
 from reportlab.lib.pagesizes import letter
@@ -8,7 +9,697 @@ from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, ListFlowabl
 from reportlab.lib.units import inch
 from reportlab.lib.colors import HexColor, gray, white
 
-def render_pdf(portfolio_json_path, theme='minimal'):
+def render_html_portfolio(portfolio_json_path, theme='professional'):
+    """Render portfolio to professional HTML with clean, corporate design."""
+    with open(portfolio_json_path, 'r') as f:
+        portfolio = json.load(f)
+
+    html_template = Template("""<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ portfolio.name }} - Portfolio</title>
+    <style type="text/css">
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: {% if theme == 'professional' %}#1a365d{% else %}#2d3748{% endif %};
+            --secondary-color: {% if theme == 'professional' %}#2b6cb0{% else %}#4a5568{% endif %};
+            --accent-color: {% if theme == 'professional' %}#3182ce{% else %}#718096{% endif %};
+            --text-primary: #2d3748;
+            --text-secondary: #4a5568;
+            --text-light: #718096;
+            --background-primary: #ffffff;
+            --background-secondary: #f7fafc;
+            --border-color: #e2e8f0;
+            --border-light: #edf2f7;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-primary);
+            background-color: var(--background-secondary);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: var(--background-primary);
+            min-height: 100vh;
+        }
+
+        .header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 2rem;
+            border-bottom: 3px solid var(--accent-color);
+        }
+
+        .header-content {
+            display: grid;
+            grid-template-columns: auto 1fr;
+            gap: 2rem;
+            align-items: center;
+            max-width: 100%;
+        }
+
+        .profile-avatar {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 3px solid white;
+            object-fit: cover;
+        }
+
+        .profile-avatar-placeholder {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 3px solid white;
+            background-color: var(--secondary-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            font-weight: bold;
+            color: white;
+        }
+
+        .profile-info h1 {
+            font-size: 2.2rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .profile-info .headline {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            margin-bottom: 1rem;
+            font-weight: 300;
+        }
+
+        .contact-info {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.9rem;
+        }
+
+        .contact-item a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+
+        .main-content {
+            padding: 2rem;
+        }
+
+        .section {
+            margin-bottom: 2.5rem;
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--border-color);
+        }
+
+        .summary {
+            font-size: 1rem;
+            line-height: 1.7;
+            color: var(--text-secondary);
+            padding: 1.5rem;
+            background-color: var(--background-secondary);
+            border-left: 4px solid var(--accent-color);
+            border-radius: 0 4px 4px 0;
+        }
+
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 0.75rem;
+        }
+
+        .skill-item {
+            background-color: var(--background-secondary);
+            border: 1px solid var(--border-color);
+            padding: 0.75rem 1rem;
+            text-align: center;
+            font-weight: 500;
+            color: var(--text-primary);
+            border-radius: 4px;
+        }
+
+        .behavior-profile {
+            background-color: var(--background-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+        }
+
+        .behavior-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 0;
+        }
+
+        .behavior-item {
+            padding: 1rem;
+            border-right: 1px solid var(--border-light);
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .behavior-item:last-child,
+        .behavior-item:nth-child(even) {
+            border-right: none;
+        }
+
+        .behavior-label {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--text-light);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.25rem;
+        }
+
+        .behavior-value {
+            font-size: 1rem;
+            font-weight: 500;
+            color: var(--text-primary);
+        }
+
+        .projects-container {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .project-card {
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            overflow: hidden;
+            background-color: var(--background-primary);
+        }
+
+        .project-header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 1rem 1.5rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .project-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+        }
+
+        .project-subtitle {
+            font-size: 0.85rem;
+            opacity: 0.8;
+        }
+
+        .project-highlight {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            margin-top: 0.5rem;
+        }
+
+        .project-content {
+            padding: 1.5rem;
+        }
+
+        .project-meta {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .meta-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .meta-label {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--text-light);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.25rem;
+        }
+
+        .meta-value {
+            font-size: 0.9rem;
+            color: var(--text-primary);
+        }
+
+        .meta-value a {
+            color: var(--accent-color);
+            text-decoration: none;
+        }
+
+        .meta-value a:hover {
+            text-decoration: underline;
+        }
+
+        .tech-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .tech-item {
+            background-color: var(--background-secondary);
+            border: 1px solid var(--border-color);
+            padding: 0.25rem 0.75rem;
+            border-radius: 3px;
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+        }
+
+        .project-details {
+            border-top: 1px solid var(--border-light);
+            padding-top: 1rem;
+            margin-top: 1rem;
+        }
+
+        .detail-row {
+            display: grid;
+            grid-template-columns: 100px 1fr;
+            gap: 1rem;
+            margin-bottom: 0.75rem;
+            align-items: start;
+        }
+
+        .detail-label {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--text-light);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .detail-value {
+            font-size: 0.9rem;
+            color: var(--text-primary);
+            line-height: 1.5;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+            background-color: var(--background-secondary);
+            padding: 1.5rem;
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 1rem;
+            background-color: var(--background-primary);
+            border: 1px solid var(--border-light);
+            border-radius: 4px;
+        }
+
+        .stat-number {
+            font-size: 1.75rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-bottom: 0.25rem;
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: var(--text-light);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .footer {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+            font-size: 0.85rem;
+            opacity: 0.8;
+        }
+
+        @media (max-width: 768px) {
+            .header-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+                gap: 1rem;
+            }
+
+            .contact-info {
+                justify-content: center;
+                gap: 1rem;
+            }
+
+            .main-content {
+                padding: 1.5rem;
+            }
+
+            .project-meta {
+                grid-template-columns: 1fr;
+            }
+
+            .detail-row {
+                grid-template-columns: 1fr;
+                gap: 0.25rem;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media print {
+            body {
+                background-color: white !important;
+                -webkit-print-color-adjust: exact;
+                color-adjust: exact;
+            }
+
+            .container {
+                box-shadow: none !important;
+                background-color: white !important;
+            }
+
+            .header {
+                background-color: var(--primary-color) !important;
+                -webkit-print-color-adjust: exact;
+                color-adjust: exact;
+            }
+
+            /* Ensure all elements are visible in print */
+            * {
+                visibility: visible !important;
+                display: block !important;
+                position: static !important;
+            }
+
+            /* Hide any stray CSS content that might appear */
+            style {
+                display: none !important;
+            }
+
+            /* Prevent CSS from being rendered as text */
+            head, title, meta, link, script {
+                display: none !important;
+            }
+
+            /* Better page breaks for PDF */
+            .section {
+                page-break-inside: avoid;
+            }
+
+            .project-card {
+                page-break-inside: avoid;
+                margin-bottom: 1rem;
+            }
+
+            .skills-container {
+                display: flex !important;
+                flex-wrap: wrap !important;
+                justify-content: space-between !important;
+            }
+
+            .skill-item {
+                flex: 0 0 30% !important;
+                margin: 0.25rem !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <div class="header-content">
+                <div class="profile-image">
+                    {% if portfolio.avatarUrl %}
+                    <img src="{{ portfolio.avatarUrl }}" alt="{{ portfolio.name }}" class="profile-avatar">
+                    {% else %}
+                    <div class="profile-avatar-placeholder">
+                        {{ portfolio.name[0] if portfolio.name else 'N/A' }}
+                    </div>
+                    {% endif %}
+                </div>
+
+                <div class="profile-info">
+                    <h1>{{ portfolio.name if portfolio.name else 'Portfolio' }}</h1>
+                    <div class="headline">{{ portfolio.headline if portfolio.headline else '' }}</div>
+
+                    <div class="contact-info">
+                        {% if portfolio.location %}
+                        <div class="contact-item">
+                            <span>📍</span>
+                            <span>{{ portfolio.location }}</span>
+                        </div>
+                        {% endif %}
+
+                        {% if portfolio.websiteUrl %}
+                        <div class="contact-item">
+                            <span>🌐</span>
+                            <a href="{{ portfolio.websiteUrl }}" target="_blank">{{ portfolio.websiteUrl.replace('https://', '').replace('http://', '') }}</a>
+                        </div>
+                        {% endif %}
+
+                        {% if portfolio.meta and portfolio.meta.github_username %}
+                        <div class="contact-item">
+                            <span>⚡</span>
+                            <a href="https://github.com/{{ portfolio.meta.github_username }}" target="_blank">github.com/{{ portfolio.meta.github_username }}</a>
+                        </div>
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <!-- Summary Section -->
+            {% if portfolio.summary %}
+            <section class="section">
+                <h2 class="section-title">Professional Summary</h2>
+                <div class="summary">{{ portfolio.summary }}</div>
+            </section>
+            {% endif %}
+
+            <!-- Skills Section -->
+            {% if portfolio.skills and portfolio.skills|length > 0 %}
+            <section class="section">
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="skills-container">
+                    {% for skill in portfolio.skills %}
+                    <div class="skill-item">{{ skill }}</div>
+                    {% endfor %}
+                </div>
+            </section>
+            {% endif %}
+
+            <!-- Behavior Profile Section -->
+            {% if portfolio.behavior_profile and portfolio.behavior_profile|length > 0 %}
+            <section class="section">
+                <h2 class="section-title">Professional Profile</h2>
+                <div class="behavior-profile">
+                    <div class="behavior-grid">
+                        {% for key, value in portfolio.behavior_profile.items() %}
+                        <div class="behavior-item">
+                            <div class="behavior-label">{{ key.replace('_', ' ').title() }}</div>
+                            <div class="behavior-value">{{ value }}</div>
+                        </div>
+                        {% endfor %}
+                    </div>
+                </div>
+            </section>
+            {% endif %}
+
+            <!-- Projects Section -->
+            {% if portfolio.top_projects and portfolio.top_projects|length > 0 %}
+            <section class="section">
+                <h2 class="section-title">Key Projects</h2>
+                <div class="projects-container">
+                    {% for project in portfolio.top_projects %}
+                    <article class="project-card">
+                        <div class="project-header">
+                            <div class="project-subtitle">Project {{ loop.index }}</div>
+                            <div class="project-title">{{ project.name if project.name else 'Untitled Project' }}</div>
+                            {% if project.highlights and project.highlights|length > 0 %}
+                            <div class="project-highlight">{{ project.highlights[0] }}</div>
+                            {% endif %}
+                        </div>
+
+                        <div class="project-content">
+                            <div class="project-meta">
+                                {% if project.url %}
+                                <div class="meta-item">
+                                    <div class="meta-label">Repository</div>
+                                    <div class="meta-value">
+                                        <a href="{{ project.url }}" target="_blank">{{ project.url.split('/')[-1] if '/' in project.url else project.url }}</a>
+                                    </div>
+                                </div>
+                                {% endif %}
+
+                                {% if project.primaryLanguage %}
+                                <div class="meta-item">
+                                    <div class="meta-label">Primary Language</div>
+                                    <div class="meta-value">{{ project.primaryLanguage }}</div>
+                                </div>
+                                {% endif %}
+
+                                {% if project.commits and project.commits > 0 %}
+                                <div class="meta-item">
+                                    <div class="meta-label">Commits</div>
+                                    <div class="meta-value">{{ "{:,}".format(project.commits) }}</div>
+                                </div>
+                                {% endif %}
+
+                                {% if project.forks and project.forks > 0 %}
+                                <div class="meta-item">
+                                    <div class="meta-label">Forks</div>
+                                    <div class="meta-value">{{ "{:,}".format(project.forks) }}</div>
+                                </div>
+                                {% endif %}
+                            </div>
+
+                            {% if project.tech and project.tech|length > 0 %}
+                            <div class="meta-item">
+                                <div class="meta-label">Technologies</div>
+                                <div class="tech-list">
+                                    {% for tech in project.tech %}
+                                    <span class="tech-item">{{ tech }}</span>
+                                    {% endfor %}
+                                </div>
+                            </div>
+                            {% endif %}
+
+                            <div class="project-details">
+                                {% if project.description and project.description|length > 10 %}
+                                <div class="detail-row">
+                                    <div class="detail-label">Description</div>
+                                    <div class="detail-value">{{ project.description }}</div>
+                                </div>
+                                {% endif %}
+
+                                {% if project.impact %}
+                                <div class="detail-row">
+                                    <div class="detail-label">Impact</div>
+                                    <div class="detail-value">{{ project.impact }}</div>
+                                </div>
+                                {% endif %}
+
+                                {% if project.timeline %}
+                                <div class="detail-row">
+                                    <div class="detail-label">Timeline</div>
+                                    <div class="detail-value">{{ project.timeline }}</div>
+                                </div>
+                                {% endif %}
+                            </div>
+                        </div>
+                    </article>
+                    {% endfor %}
+                </div>
+            </section>
+            {% endif %}
+
+            <!-- Statistics Section -->
+            {% if portfolio.total_stats %}
+            <section class="section">
+                <h2 class="section-title">GitHub Metrics</h2>
+                <div class="stats-grid">
+                    {% if portfolio.total_stats.followers is defined %}
+                    <div class="stat-item">
+                        <span class="stat-number">{{ "{:,}".format(portfolio.total_stats.followers) }}</span>
+                        <div class="stat-label">Followers</div>
+                    </div>
+                    {% endif %}
+
+                    {% if portfolio.total_stats.total_stars is defined %}
+                    <div class="stat-item">
+                        <span class="stat-number">{{ "{:,}".format(portfolio.total_stats.total_stars) }}</span>
+                        <div class="stat-label">Total Stars</div>
+                    </div>
+                    {% endif %}
+
+                    {% if portfolio.total_stats.total_commits is defined %}
+                    <div class="stat-item">
+                        <span class="stat-number">{{ "{:,}".format(portfolio.total_stats.total_commits) }}</span>
+                        <div class="stat-label">Total Commits</div>
+                    </div>
+                    {% endif %}
+
+                    {% if portfolio.total_stats.total_pr_reviews is defined %}
+                    <div class="stat-item">
+                        <span class="stat-number">{{ "{:,}".format(portfolio.total_stats.total_pr_reviews) }}</span>
+                        <div class="stat-label">PR Reviews</div>
+                    </div>
+                    {% endif %}
+
+                    {% if portfolio.total_stats.total_issues_solved is defined %}
+                    <div class="stat-item">
+                        <span class="stat-number">{{ "{:,}".format(portfolio.total_stats.total_issues_solved) }}</span>
+                        <div class="stat-label">Issues Solved</div>
+                    </div>
+                    {% endif %}
+
+                    {% if portfolio.total_stats.total_forks is defined %}
+                    <div class="stat-item">
+                        <span class="stat-number">{{ "{:,}".format(portfolio.total_stats.total_forks) }}</span>
+                        <div class="stat-label">Total Forks</div>
+                    </div>
+                    {% endif %}
+                </div>
+            </section>
+            {% endif %}
+        </main>
+
+        <footer class="footer">
+            {% if portfolio.meta and portfolio.meta.github_username and portfolio.meta.generated_at %}
+            Generated from GitHub profile: {{ portfolio.meta.github_username }} | {{ portfolio.meta.generated_at[:19].replace('T', ' ') }}
+            {% endif %}
+        </footer>
+    </div>
+</body>
+</html>
+    """)
+
+    # Render the template with portfolio data
+    html_content = html_template.render(portfolio=portfolio, theme=theme)
+
+    # Save HTML file
+    html_filename = f"portfolio_{theme}.html"
+    with open(html_filename, 'w', encoding='utf-8') as f:
+        f.write(html_content)
+
+    print(f"✅ Generated professional HTML portfolio: {html_filename}")
+    return html_filename
+
+def render_pdf_portfolio(portfolio_json_path, theme='minimal'):
     """Render portfolio to PDF with beautiful design using ReportLab."""
     with open(portfolio_json_path, 'r') as f:
         portfolio = json.load(f)
@@ -299,8 +990,44 @@ def render_pdf(portfolio_json_path, theme='minimal'):
 
     # Build PDF
     doc.build(content)
-    print(f"Rendered beautiful PDF: {pdf_filename}")
+    print(f"✅ Rendered beautiful PDF: {pdf_filename}")
+    return pdf_filename
 
-# Example usage
-# render_pdf('portfolio.json', 'minimal')
-# render_pdf('portfolio.json', 'modern')
+def create_portfolio_suite(portfolio_json_path):
+    """Create professional portfolio in multiple themes with both HTML and PDF."""
+
+    print("🚀 Creating Professional Portfolio Suite...")
+
+    # Generate professional theme versions
+    professional_html = render_html_portfolio(portfolio_json_path, 'professional')
+    professional_pdf = render_pdf_portfolio(portfolio_json_path, 'minimal')  # Use minimal for PDF as it's cleaner
+
+    # Generate minimal theme versions
+    minimal_html = render_html_portfolio(portfolio_json_path, 'minimal')
+    minimal_pdf = render_pdf_portfolio(portfolio_json_path, 'modern')  # Use modern for PDF as it's more styled
+
+    print(f"""
+📁 Professional Portfolio Suite Generated Successfully!
+
+   💼 Professional Theme HTML: {professional_html}
+   💼 Professional Theme PDF: {professional_pdf}
+   📋 Minimal Theme HTML: {minimal_html}
+   📋 Minimal Theme PDF: {minimal_pdf}
+
+   📄 You now have both beautiful HTML versions for web viewing and clean PDF versions for sharing!
+    """)
+
+    return [professional_html, professional_pdf, minimal_html, minimal_pdf]
+
+# Integration with existing workflow
+if __name__ == "__main__":
+    # Example usage - replace with your actual portfolio.json path
+    portfolio_json_file = "portfolio.json"
+
+    if os.path.exists(portfolio_json_file):
+        # Generate professional PDF portfolio
+        create_portfolio_suite(portfolio_json_file)
+    else:
+        print("❌ Portfolio JSON file not found. Please ensure your JSON file exists.")
+        print("💡 This script requires your existing portfolio.json file to work.")
+        print("🔧 Run your existing portfolio generation script first to create the JSON data.")
