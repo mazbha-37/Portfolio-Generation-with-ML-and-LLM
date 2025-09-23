@@ -1,6 +1,6 @@
 # Large data files (inputs)
-final_striped_single.json
-final_striped.json
+.final_striped_single.json
+.final_striped.json
 
 # Generated output files
 portfolio.json
