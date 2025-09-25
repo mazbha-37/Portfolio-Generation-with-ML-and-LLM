@@ -1,0 +1,90 @@
+{
+  "name": "tristan fisher",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/574868?u=d4b40909b81a33ae36b3fc253ce2f80f94524489&v=4",
+  "headline": "tristanfisher - Developer specializing in Python",
+  "summary": "tristan fisher is a generalist developer with 2 commits and 56 followers.",
+  "location": "new england, usa",
+  "websiteUrl": "tristanfisher.com",
+  "skills": [
+    "Python"
+  ],
+  "strengths": [
+    "Strong in Python"
+  ],
+  "behavior_profile": {
+    "focus": "generalist",
+    "collaboration_style": "maintainer",
+    "work_rhythm": "sporadic",
+    "stability": "long-term projects",
+    "communication": "high PR/issue engagement"
+  },
+  "top_projects": [
+    {
+      "name": "ivory",
+      "url": "https://github.com/tristanfisher/ivory",
+      "tech": [
+        "Makefile",
+        "Go"
+      ],
+      "highlights": [
+        "22 stars, updated 5.3 months ago"
+      ],
+      "impact": "Popular repo with 22 stars",
+      "stars": 22,
+      "role": "owner",
+      "timeline": "2022-09-25 to 2025-04-19",
+      "commits": 0,
+      "forks": 3,
+      "description": "Ivory makes it easy for you to create and manage PostgreSQL databases via a Go program.",
+      "primaryLanguage": "Go"
+    },
+    {
+      "name": "ansible_fileglob_to_dict",
+      "url": "https://github.com/tristanfisher/ansible_fileglob_to_dict",
+      "tech": [
+        "Python"
+      ],
+      "highlights": [
+        "2 stars, updated 32.3 months ago"
+      ],
+      "impact": "Popular repo with 2 stars",
+      "stars": 2,
+      "role": "owner",
+      "timeline": "2015-01-19 to 2023-01-28",
+      "commits": 0,
+      "forks": 1,
+      "description": "A plugin that works like Ansible's with_fileglob, but returns a list of dictionaries (so you can do key lookups in a dir)",
+      "primaryLanguage": "Python"
+    },
+    {
+      "name": "no",
+      "url": "https://github.com/tristanfisher/no",
+      "tech": [
+        "C"
+      ],
+      "highlights": [
+        "2 stars, updated 12.9 months ago"
+      ],
+      "impact": "Popular repo with 2 stars",
+      "stars": 2,
+      "role": "owner",
+      "timeline": "2014-09-02 to 2024-09-03",
+      "commits": 0,
+      "forks": 0,
+      "description": "returns a string very quickly.  returns \"n\" by default.",
+      "primaryLanguage": "C"
+    }
+  ],
+  "total_stats": {
+    "followers": 56,
+    "total_stars": 41,
+    "total_forks": 4,
+    "total_commits": 2,
+    "total_pr_reviews": 0,
+    "total_issues_solved": 43
+  },
+  "meta": {
+    "github_username": "tristanfisher",
+    "generated_at": "2025-09-24T13:09:02.482908"
+  }
+}

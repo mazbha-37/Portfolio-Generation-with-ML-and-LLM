@@ -34,6 +34,12 @@ def load_github_data(json_path):
 
 def extract_repo_features(repos):
     df = pd.DataFrame(repos)
+    if df.empty:
+        # Add expected columns with NaN or defaults
+        for col in ['recency_months', 'recency_boost', 'owner_boost', 'desc_len_norm', 'popularity_extra', 'stars', 'forks', 'score']:
+            df[col] = np.nan
+        return df.sort_values('score', ascending=False)  # Empty, but with columns
+    
     def calculate_recency(updated_at):
         try:
             dt = datetime.fromisoformat(updated_at.replace('Z', '+00:00'))

@@ -1,0 +1,87 @@
+{
+  "name": "Marian",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/147521?v=4",
+  "headline": "dingens - Developer specializing in Python",
+  "summary": "Marian is a generalist developer with 0 commits and 13 followers.",
+  "location": "Berlin, Germany",
+  "websiteUrl": null,
+  "skills": [
+    "Python"
+  ],
+  "strengths": [
+    "Strong in Python"
+  ],
+  "behavior_profile": {
+    "focus": "generalist",
+    "collaboration_style": "maintainer",
+    "work_rhythm": "sporadic",
+    "stability": "long-term projects",
+    "communication": "high PR/issue engagement"
+  },
+  "top_projects": [
+    {
+      "name": "dingens.github.io",
+      "url": "https://github.com/dingens/dingens.github.io",
+      "tech": [],
+      "highlights": [
+        "1 stars, updated 55.7 months ago"
+      ],
+      "impact": "Popular repo with 1 stars",
+      "stars": 1,
+      "role": "owner",
+      "timeline": "2021-02-23 to 2021-02-26",
+      "commits": 0,
+      "forks": 1,
+      "description": null,
+      "primaryLanguage": ""
+    },
+    {
+      "name": "HAWS1415",
+      "url": "https://github.com/dingens/HAWS1415",
+      "tech": [
+        "TeX",
+        "Gnuplot",
+        "Java"
+      ],
+      "highlights": [
+        "1 stars, updated 129.2 months ago"
+      ],
+      "impact": "Popular repo with 1 stars",
+      "stars": 1,
+      "role": "owner",
+      "timeline": "2014-10-13 to 2015-02-14",
+      "commits": 0,
+      "forks": 0,
+      "description": "Vorlesungsmitschrift und \u00dcbungen",
+      "primaryLanguage": "TeX"
+    },
+    {
+      "name": "testproject",
+      "url": "https://github.com/dingens/testproject",
+      "tech": [],
+      "highlights": [
+        "1 stars, updated 142.0 months ago"
+      ],
+      "impact": "Popular repo with 1 stars",
+      "stars": 1,
+      "role": "owner",
+      "timeline": "2011-12-06 to 2014-01-26",
+      "commits": 0,
+      "forks": 0,
+      "description": "test",
+      "primaryLanguage": ""
+    }
+  ],
+  "total_stats": {
+    "followers": 13,
+    "total_stars": 6,
+    "total_forks": 5,
+    "total_commits": 0,
+    "total_pr_reviews": 0,
+    "total_issues_solved": 154
+  },
+  "meta": {
+    "github_username": "dingens",
+    "generated_at": "2025-09-24T13:12:37.602644"
+  }
+}

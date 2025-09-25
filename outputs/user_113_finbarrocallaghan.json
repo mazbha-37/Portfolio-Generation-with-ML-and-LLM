@@ -1,0 +1,90 @@
+{
+  "name": "Finbarr O'Callaghan",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/448416?v=4",
+  "headline": "finbarrocallaghan - Developer specializing in Python",
+  "summary": "Finbarr O'Callaghan is a generalist developer with 0 commits and 6 followers.",
+  "location": "Ireland",
+  "websiteUrl": "ocfinn.com",
+  "skills": [
+    "Python"
+  ],
+  "strengths": [
+    "Strong in Python"
+  ],
+  "behavior_profile": {
+    "focus": "generalist",
+    "collaboration_style": "maintainer",
+    "work_rhythm": "sporadic",
+    "stability": "long-term projects",
+    "communication": "high PR/issue engagement"
+  },
+  "top_projects": [
+    {
+      "name": "highlights.vim",
+      "url": "https://github.com/finbarrocallaghan/highlights.vim",
+      "tech": [
+        "Vim Script"
+      ],
+      "highlights": [
+        "1 stars, updated 141.4 months ago"
+      ],
+      "impact": "Popular repo with 1 stars",
+      "stars": 1,
+      "role": "owner",
+      "timeline": "2012-02-07 to 2014-02-11",
+      "commits": 0,
+      "forks": 2,
+      "description": "not in vim-scripts repo, taken from http://vim.wikia.com/wiki/Highlight_multiple_words",
+      "primaryLanguage": "Vim Script"
+    },
+    {
+      "name": "dotfiles",
+      "url": "https://github.com/finbarrocallaghan/dotfiles",
+      "tech": [
+        "Shell",
+        "Vim Script"
+      ],
+      "highlights": [
+        "1 stars, updated 104.6 months ago"
+      ],
+      "impact": "Popular repo with 1 stars",
+      "stars": 1,
+      "role": "owner",
+      "timeline": "2012-02-07 to 2017-02-19",
+      "commits": 0,
+      "forks": 0,
+      "description": "personal dotfiles",
+      "primaryLanguage": "Vim Script"
+    },
+    {
+      "name": "konsole_kolors",
+      "url": "https://github.com/finbarrocallaghan/konsole_kolors",
+      "tech": [
+        "Python"
+      ],
+      "highlights": [
+        "0 stars, updated 142.4 months ago"
+      ],
+      "impact": "Popular repo with 0 stars",
+      "stars": 0,
+      "role": "owner",
+      "timeline": "2013-04-30 to 2014-01-14",
+      "commits": 0,
+      "forks": 0,
+      "description": "bit of a hack to import urxvt/aterm type colorschemes into konsole, which is a bit annoying afaics",
+      "primaryLanguage": "Python"
+    }
+  ],
+  "total_stats": {
+    "followers": 6,
+    "total_stars": 3,
+    "total_forks": 2,
+    "total_commits": 0,
+    "total_pr_reviews": 0,
+    "total_issues_solved": 2
+  },
+  "meta": {
+    "github_username": "finbarrocallaghan",
+    "generated_at": "2025-09-24T13:12:40.974874"
+  }
+}

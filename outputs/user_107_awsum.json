@@ -1,0 +1,89 @@
+{
+  "name": "Pavlo Ponomarov",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/251607?v=4",
+  "headline": "awsum - Developer specializing in Python",
+  "summary": "Generate a professional summary for a developer skilled in HTML, Go with 0 commits: https://github.com/gib_perkins/gib-perkins-test-1.0.1.tar.gz\n\ngit clone git://github.com/gib_perkins/gib-perkins-test-1.0.1.tar.gz cd gib_perkins git checkout -b 1 git checkout -b 1 git checkout -b 1\n\nand then try to open a new git repo with git git push origin master\n\nAfter you're done, type\n\ngit pull\n\ngit checkout -b 1\n\nand hit the reload button.\n\nIf you can't find a.gitignore file, you can try this:\n\ngit pull <source >\n\nIf you can find a.gitignore file, try this:\n\ngit pull <source >\n\nIf it works, you should see the following output:\n\ngit pull <source >\n\nAnd a new.gitignore file is created. Type\n\ngit pull\n\nIf you can find a.gitignore file, try this:\n\ngit pull <source >\n\nAnd a new.gitignore file is created. Type\n\ngit merge <source >\n\nIf",
+  "location": "Ukraine",
+  "websiteUrl": null,
+  "skills": [
+    "Python"
+  ],
+  "strengths": [
+    "Strong in Python"
+  ],
+  "behavior_profile": {
+    "focus": "specialist",
+    "collaboration_style": "maintainer",
+    "work_rhythm": "sporadic",
+    "stability": "long-term projects",
+    "communication": "high PR/issue engagement"
+  },
+  "top_projects": [
+    {
+      "name": "cipoke",
+      "url": "https://github.com/awsum/cipoke",
+      "tech": [
+        "Go"
+      ],
+      "highlights": [
+        "0 stars, updated 83.1 months ago"
+      ],
+      "impact": "Popular repo with 0 stars",
+      "stars": 0,
+      "role": "owner",
+      "timeline": "2018-11-27 to 2018-11-27",
+      "commits": 0,
+      "forks": 0,
+      "description": null,
+      "primaryLanguage": "Go"
+    },
+    {
+      "name": "movealong",
+      "url": "https://github.com/awsum/movealong",
+      "tech": [
+        "Go"
+      ],
+      "highlights": [
+        "0 stars, updated 82.6 months ago"
+      ],
+      "impact": "Popular repo with 0 stars",
+      "stars": 0,
+      "role": "owner",
+      "timeline": "2018-12-12 to 2018-12-12",
+      "commits": 0,
+      "forks": 0,
+      "description": null,
+      "primaryLanguage": "Go"
+    },
+    {
+      "name": "awsum.github.io",
+      "url": "https://github.com/awsum/awsum.github.io",
+      "tech": [
+        "HTML"
+      ],
+      "highlights": [
+        "0 stars, updated 52.8 months ago"
+      ],
+      "impact": "Popular repo with 0 stars",
+      "stars": 0,
+      "role": "owner",
+      "timeline": "2021-05-24 to 2021-05-24",
+      "commits": 0,
+      "forks": 0,
+      "description": null,
+      "primaryLanguage": "HTML"
+    }
+  ],
+  "total_stats": {
+    "followers": 14,
+    "total_stars": 0,
+    "total_forks": 0,
+    "total_commits": 0,
+    "total_pr_reviews": 0,
+    "total_issues_solved": 6
+  },
+  "meta": {
+    "github_username": "awsum",
+    "generated_at": "2025-09-24T12:56:59.625694"
+  }
+}

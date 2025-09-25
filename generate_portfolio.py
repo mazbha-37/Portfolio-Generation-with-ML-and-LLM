@@ -1,42 +1,91 @@
 from datetime import datetime
 import json
+import numpy as np
+import pandas as pd
+import joblib
+# from transformers import pipeline  # For LLM (disabled for now)
 
-def compute_skills(lang_shares):
-    """Rule-based skills: Top 6–10 languages by share, thresholded."""
-    sorted_langs = sorted(lang_shares.items(), key=lambda x: x[1], reverse=True)
-    skills = [lang for lang, share in sorted_langs if share > 0.05]  # Threshold 5%
-    return skills[:10]  # Top 10 max
+# Load trained models
+try:
+    PROJECT_RANKER = joblib.load('models/project_ranker.pkl')
+    SKILLS_CLASSIFIER = joblib.load('models/skills_classifier.pkl')
+    SKILLS_MLB = joblib.load('models/skills_mlb.pkl')
+    BEHAVIOR_CLASSIFIER = joblib.load('models/behavior_classifier.pkl')
+    SKILLS_MAX_LEN = np.load('models/skills_max_len.npy')[0]
+    print("✅ Models loaded successfully - using ML predictions.")
+except Exception as e:
+    print(f"❌ Error loading models: {e}. Falling back to rules.")
+    # Define fallback rule functions here if needed (copy from original)
 
-def compute_behavior_labels(user_features):
-    """Rule-based behavior: Apply thresholds."""
-    collab_idx = user_features['collaboration_index']
-    focus_hhi = user_features['focus_hhi']
-    work_cv = user_features['work_rhythm_cv']
-    stability = user_features['stability_score']
-    comm_rate = user_features['communication_rate']
-    # Thresholds (calibrate on your data)
-    collaboration_style = 'maintainer' if stability > 0.5 else ('team' if collab_idx >= 0.5 else 'solo')
-    work_rhythm = 'bursty' if work_cv >= 1.0 else ('steady' if work_cv < 0.5 else 'sporadic')
-    focus = 'specialist' if focus_hhi >= 0.5 else 'generalist'
-    stability_label = 'long-term projects' if stability > 0.5 else 'frequent exploration'
-    communication = 'high PR/issue engagement' if comm_rate > 0.5 else 'low engagement'  # Top quartile placeholder
+def predict_skills(lang_shares):
+    try:
+        if not lang_shares:
+            raise ValueError("Empty lang_shares")
+        X = np.array([list(lang_shares.values())])
+        X_padded = np.pad(X, ((0, 0), (0, SKILLS_MAX_LEN - X.shape[1])), constant_values=0)
+        y_pred = SKILLS_CLASSIFIER.predict(X_padded)
+        skills = SKILLS_MLB.inverse_transform(y_pred)[0]
+        return list(skills)[:10]
+    except Exception as e:
+        print(f"❌ Skills prediction error: {e}. Using fallback.")
+        # Fallback to original compute_skills
+        sorted_langs = sorted(lang_shares.items(), key=lambda x: x[1], reverse=True)
+        fallback_skills = [lang for lang, share in sorted_langs if share > 0.05][:10]
+        print(f"🔄 Fallback Skills: {fallback_skills}")
+        return fallback_skills
+
+def predict_behavior(user_features):
+    """Predict behavior using trained classifier (focus as example)."""
+    X = np.array([[
+        user_features['collaboration_index'],
+        user_features['focus_hhi'],
+        user_features['work_rhythm_cv'],
+        user_features['stability_score'],
+        user_features['communication_rate']
+    ]])
+    focus_pred = BEHAVIOR_CLASSIFIER.predict(X)[0]  # e.g., 'specialist'
+    # Expand predictions for other labels if your model supports multi-output
     return {
-        'collaboration_style': collaboration_style,
-        'work_rhythm': work_rhythm,
-        'focus': focus,
-        'stability': stability_label,
-        'communication': communication
+        'focus': focus_pred,
+        # Reuse rules for others temporarily (or predict if expanded)
+        'collaboration_style': 'maintainer' if user_features['stability_score'] > 0.5 else ('team' if user_features['collaboration_index'] >= 0.5 else 'solo'),
+        'work_rhythm': 'bursty' if user_features['work_rhythm_cv'] >= 1.0 else ('steady' if user_features['work_rhythm_cv'] < 0.5 else 'sporadic'),
+        'stability': 'long-term projects' if user_features['stability_score'] > 0.5 else 'frequent exploration',
+        'communication': 'high PR/issue engagement' if user_features['communication_rate'] > 0.5 else 'low engagement'
     }
 
+# LLM temporarily disabled for model focus
+# def generate_llm_summary(user_features):
+#     # ... (LLM code here if needed later)
+
 def generate_portfolio(user_data, repos_df, user_features, commit_contributions_by_repo=None):
-    """Generate portfolio JSON matching your schema."""
+    """Generate portfolio JSON using trained models."""
     if commit_contributions_by_repo is None:
         commit_contributions_by_repo = []
-
-    top_projects = repos_df.head(3).to_dict('records')  # Top 3 by score
-    skills = compute_skills(user_features['lang_shares'])
-    behavior = compute_behavior_labels(user_features)
-
+    
+    # Ensure features for Project Ranker
+    required_cols = ['stargazerCount', 'forkCount', 'recency_months', 'recency_boost', 'owner_boost', 'desc_len_norm', 'popularity_extra']
+    for col in required_cols:
+        if col not in repos_df.columns:
+            repos_df[col] = 0.0  # Default
+    
+    # Predict top_projects using ranker
+    if not repos_df.empty:
+        features = repos_df[['stargazerCount', 'forkCount', 'recency_months', 'recency_boost', 'owner_boost', 'desc_len_norm', 'popularity_extra']].values
+        scores = PROJECT_RANKER.predict_proba(features)[:, 1]  # Probability of being top
+        repos_df['predicted_score'] = scores
+        repos_df = repos_df.sort_values('predicted_score', ascending=False)
+        print(f"🔍 Model Prediction - Top Projects (by predicted score): {[proj['name'] for proj in repos_df.head(3).to_dict('records')]}")
+    else:
+        print("❌ No repos found - using empty top_projects")
+    top_projects = repos_df.head(3).to_dict('records')  # Top 3 by predicted score
+    
+    # Predict skills and behavior
+    skills = predict_skills(user_features['lang_shares'])
+    behavior = predict_behavior(user_features)
+    print(f"🔍 Model Prediction - Skills: {skills}")
+    print(f"🔍 Model Prediction - Behavior Profile: {behavior}")
+    
     # Calculate total statistics
     total_stars = int(repos_df['stargazerCount'].sum())
     total_forks = int(repos_df['forkCount'].sum())
@@ -49,10 +98,11 @@ def generate_portfolio(user_data, repos_df, user_features, commit_contributions_
         commit_count = contribution.get('contributions', {}).get('totalCount', 0)
         repo_commit_map[repo_name] = commit_count
 
+    # Revert to rule-based summary (LLM disabled)
     portfolio = {
         'name': user_data['name'] or user_data['login'],
         'avatarUrl': user_data.get('avatarUrl', ''),
-        'headline': f"{user_data['login']} - Developer specializing in {', '.join(skills[:3])}",  # Rule-based
+        'headline': f"{user_data['login']} - Developer specializing in {', '.join(skills[:3])}",
         'summary': f"{user_data['name'] or user_data['login']} is a {'specialist' if behavior['focus'] == 'specialist' else 'generalist'} developer with {user_features['total_commits']} commits and {user_data['followers']['totalCount']} followers.",
         'location': user_data.get('location', ''),
         'websiteUrl': user_data.get('websiteUrl', ''),

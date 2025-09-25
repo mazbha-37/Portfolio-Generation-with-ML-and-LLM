@@ -1,0 +1,94 @@
+{
+  "name": "Akshar Raaj",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/889120?u=30d306f0dc7de7a16459a22c51153f18ea0fd131&v=4",
+  "headline": "akshar-raaj - Developer specializing in Python",
+  "summary": "Akshar Raaj is a specialist developer with 160 commits and 92 followers.",
+  "location": "Hyderabad",
+  "websiteUrl": "https://medium.com/@raaj.akshar",
+  "skills": [
+    "Python"
+  ],
+  "strengths": [
+    "Strong in Python"
+  ],
+  "behavior_profile": {
+    "focus": "specialist",
+    "collaboration_style": "maintainer",
+    "work_rhythm": "sporadic",
+    "stability": "long-term projects",
+    "communication": "high PR/issue engagement"
+  },
+  "top_projects": [
+    {
+      "name": "document-processing",
+      "url": "https://github.com/akshar-raaj/document-processing",
+      "tech": [
+        "Dockerfile",
+        "Python",
+        "HTML"
+      ],
+      "highlights": [
+        "0 stars, updated 3.5 months ago"
+      ],
+      "impact": "Popular repo with 0 stars",
+      "stars": 0,
+      "role": "owner",
+      "timeline": "2025-05-02 to 2025-06-11",
+      "commits": 0,
+      "forks": 0,
+      "description": "A fast, flexible API for extracting text from PDFs and images using smart file detection and OCR\u2014perfect for automating your document workflows.",
+      "primaryLanguage": "Python"
+    },
+    {
+      "name": "ramayanquiz-async",
+      "url": "https://github.com/akshar-raaj/ramayanquiz-async",
+      "tech": [
+        "Python",
+        "Dockerfile"
+      ],
+      "highlights": [
+        "0 stars, updated 3.5 months ago"
+      ],
+      "impact": "Popular repo with 0 stars",
+      "stars": 0,
+      "role": "owner",
+      "timeline": "2024-10-10 to 2025-06-10",
+      "commits": 13,
+      "forks": 0,
+      "description": "Asynchronous services needed by RamayanQuiz backend",
+      "primaryLanguage": "Python"
+    },
+    {
+      "name": "ramayanquiz",
+      "url": "https://github.com/akshar-raaj/ramayanquiz",
+      "tech": [
+        "Python",
+        "Dockerfile",
+        "Shell"
+      ],
+      "highlights": [
+        "1 stars, updated 4.4 months ago"
+      ],
+      "impact": "Popular repo with 1 stars",
+      "stars": 1,
+      "role": "owner",
+      "timeline": "2024-08-23 to 2025-05-15",
+      "commits": 102,
+      "forks": 0,
+      "description": "Drives backend for RamayanQuiz.com",
+      "primaryLanguage": "Python"
+    }
+  ],
+  "total_stats": {
+    "followers": 92,
+    "total_stars": 4,
+    "total_forks": 0,
+    "total_commits": 160,
+    "total_pr_reviews": 0,
+    "total_issues_solved": 130
+  },
+  "meta": {
+    "github_username": "akshar-raaj",
+    "generated_at": "2025-09-24T13:09:04.126269"
+  }
+}

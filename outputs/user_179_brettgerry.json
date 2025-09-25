@@ -1,0 +1,71 @@
+{
+  "name": "Brett Gerry",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/2729391?v=4",
+  "headline": "brettgerry - Developer specializing in Python",
+  "summary": "Generate a professional summary for a developer skilled in HTML, CSS, JavaScript with 0 commits:\n\n$ npm install -g # build a professional summary for a developer skilled in HTML, CSS, JavaScript with 0 commits:\n\n$ npm run -e # run the build script\n\n$ npm run -e -g $ npm run build\n\n$ npm run -e -g $ npm run build\n\n$ npm run -e -g $ npm run build\n\n$ npm run -e -g $ npm run build\n\n$ npm run -e -g $ npm run build\n\n$ npm run -e -g $ npm run build\n\n$ npm run -e -g $ npm run build\n\n$ npm run -e -g $ npm run build\n\n$ npm run -e -g $ npm run build\n\n$ npm run -e -g $ npm run build\n\n$ npm run -e -g $ npm run build\n\n$ npm run -e -g $ npm run build\n\n$ npm run -e -g $ npm run build\n\n$ npm run -e -g $ npm run build\n\n$ npm run -e -g $ npm run build\n\n$ npm run -e -g $ npm run build\n\n$ npm run -e -g $",
+  "location": "San Francisco, CA",
+  "websiteUrl": null,
+  "skills": [
+    "Python"
+  ],
+  "strengths": [
+    "Strong in Python"
+  ],
+  "behavior_profile": {
+    "focus": "specialist",
+    "collaboration_style": "maintainer",
+    "work_rhythm": "sporadic",
+    "stability": "long-term projects",
+    "communication": "high PR/issue engagement"
+  },
+  "top_projects": [
+    {
+      "name": "twiml-schema",
+      "url": "https://github.com/brettgerry/twiml-schema",
+      "tech": [],
+      "highlights": [
+        "3 stars, updated 86.9 months ago"
+      ],
+      "impact": "Popular repo with 3 stars",
+      "stars": 3,
+      "role": "owner",
+      "timeline": "2013-09-19 to 2018-08-05",
+      "commits": 0,
+      "forks": 3,
+      "description": "Describes Twilio's TwiML schema in and XSD file. Useful for developing developer tools for Twilio.",
+      "primaryLanguage": ""
+    },
+    {
+      "name": "squawker-python",
+      "url": "https://github.com/brettgerry/squawker-python",
+      "tech": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "highlights": [
+        "0 stars, updated 129.0 months ago"
+      ],
+      "impact": "Popular repo with 0 stars",
+      "stars": 0,
+      "role": "owner",
+      "timeline": "2014-12-30 to 2015-02-19",
+      "commits": 0,
+      "forks": 0,
+      "description": "Python client for the Squawker aviation data REST API",
+      "primaryLanguage": "CSS"
+    }
+  ],
+  "total_stats": {
+    "followers": 3,
+    "total_stars": 3,
+    "total_forks": 3,
+    "total_commits": 0,
+    "total_pr_reviews": 0,
+    "total_issues_solved": 26
+  },
+  "meta": {
+    "github_username": "brettgerry",
+    "generated_at": "2025-09-24T12:56:44.060747"
+  }
+}

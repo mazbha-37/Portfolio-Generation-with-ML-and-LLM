@@ -1,0 +1,91 @@
+{
+  "name": "Gennady Kovshenin",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/685880?v=4",
+  "headline": "soulseekah - Developer specializing in Python",
+  "summary": "Generate a professional summary for a developer skilled in Python, PHP, Shell with 26 commits: 1 commit to master 0 commits to master 1 commit to master\n\nA complete Python documentation file is available at: https://docs.python.org/community/docs/doc/python-docs/Documentation.html\n\nInstall\n\n$ pip install python-docs\n\nUsage\n\npython-docs\n\nThe Python Docs page is a collection of documentation files. The docs are also available in the Python Docs directory.\n\nYou can install them from the command line by running the following command:\n\n$ pip install python-docs\n\nYou can also download the doc files and install them by running:\n\n$ git clone https://github.com/python-docs/python-docs.git $ cd python-docs $ python setup.py install\n\nLicense\n\nCopyright 2010-2011, Paul R. J.\n\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at\n\nhttp://www.apache.org/licenses/LICENSE-2.0\n\nUnless required by applicable law or agreed to in writing, software distributed under the License is distributed on",
+  "location": "The interwebs",
+  "websiteUrl": "http://codeseekah.com",
+  "skills": [
+    "Python"
+  ],
+  "strengths": [
+    "Strong in Python"
+  ],
+  "behavior_profile": {
+    "focus": "generalist",
+    "collaboration_style": "maintainer",
+    "work_rhythm": "sporadic",
+    "stability": "long-term projects",
+    "communication": "high PR/issue engagement"
+  },
+  "top_projects": [
+    {
+      "name": "bash-utils",
+      "url": "https://github.com/soulseekah/bash-utils",
+      "tech": [
+        "Shell"
+      ],
+      "highlights": [
+        "96 stars, updated 8.0 months ago"
+      ],
+      "impact": "Popular repo with 96 stars",
+      "stars": 96,
+      "role": "owner",
+      "timeline": "2013-02-04 to 2025-01-25",
+      "commits": 0,
+      "forks": 33,
+      "description": "A collection of pocket-size bash script utilities",
+      "primaryLanguage": "Shell"
+    },
+    {
+      "name": "wp-lock",
+      "url": "https://github.com/soulseekah/wp-lock",
+      "tech": [
+        "PHP",
+        "Shell"
+      ],
+      "highlights": [
+        "50 stars, updated 10.0 months ago"
+      ],
+      "impact": "Popular repo with 50 stars",
+      "stars": 50,
+      "role": "owner",
+      "timeline": "2018-08-24 to 2024-11-26",
+      "commits": 0,
+      "forks": 6,
+      "description": "Locking and mutexes for the WordPress Core",
+      "primaryLanguage": "PHP"
+    },
+    {
+      "name": "phply",
+      "url": "https://github.com/soulseekah/phply",
+      "tech": [
+        "Python",
+        "PHP"
+      ],
+      "highlights": [
+        "369 stars, updated 7.1 months ago"
+      ],
+      "impact": "Popular repo with 369 stars",
+      "stars": 369,
+      "role": "owner",
+      "timeline": "2010-07-22 to 2025-02-24",
+      "commits": 0,
+      "forks": 101,
+      "description": "PHP parser written in Python using PLY",
+      "primaryLanguage": "Python"
+    }
+  ],
+  "total_stats": {
+    "followers": 155,
+    "total_stars": 636,
+    "total_forks": 154,
+    "total_commits": 26,
+    "total_pr_reviews": 0,
+    "total_issues_solved": 1356
+  },
+  "meta": {
+    "github_username": "soulseekah",
+    "generated_at": "2025-09-24T12:56:51.958376"
+  }
+}

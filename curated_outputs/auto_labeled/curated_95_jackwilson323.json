@@ -1,0 +1,4876 @@
+{
+  "user_data": {
+    "login": "jackwilson323",
+    "name": "Jack Wilson",
+    "email": "",
+    "bio": "Application Security @Vercel ",
+    "company": "@vercel",
+    "location": "Perth, Scotland",
+    "websiteUrl": null,
+    "twitterUsername": null,
+    "avatarUrl": "https://avatars.githubusercontent.com/u/129167676?u=51acbbfdc7323b2d3f4894b63fd9a6f3886ddaae&v=4",
+    "url": "https://github.com/jackwilson323",
+    "createdAt": "2023-03-28T09:53:11Z",
+    "updatedAt": "2025-02-06T21:48:40Z",
+    "followers": {
+      "totalCount": 20,
+      "nodes": [
+        {
+          "login": "vicky-dot20",
+          "name": "vigneshkumar",
+          "email": "",
+          "bio": "",
+          "company": null,
+          "location": null,
+          "websiteUrl": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/154074774?u=c72fb0298b75b377a12079985bcf124efc979e41&v=4",
+          "url": "https://github.com/vicky-dot20",
+          "createdAt": "2023-12-17T15:28:22Z",
+          "updatedAt": "2025-06-15T10:26:39Z",
+          "followers": {
+            "totalCount": 3
+          },
+          "following": {
+            "totalCount": 3
+          }
+        },
+        {
+          "login": "kelvinphilip889",
+          "name": null,
+          "email": "",
+          "bio": null,
+          "company": null,
+          "location": null,
+          "websiteUrl": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/135543998?v=4",
+          "url": "https://github.com/kelvinphilip889",
+          "createdAt": "2023-06-04T18:03:02Z",
+          "updatedAt": "2025-05-29T12:03:17Z",
+          "followers": {
+            "totalCount": 0
+          },
+          "following": {
+            "totalCount": 15
+          }
+        },
+        {
+          "login": "mehmetoztokay",
+          "name": "Mehmet Öztokay",
+          "email": "",
+          "bio": "FrontEnd Developer",
+          "company": "Trive",
+          "location": "İstanbul",
+          "websiteUrl": "linkedin.com/in/mehmetoztokay",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/56487128?u=5b546113291a10e53ef6a220cac1fcf79bdb583d&v=4",
+          "url": "https://github.com/mehmetoztokay",
+          "createdAt": "2019-10-12T18:34:03Z",
+          "updatedAt": "2025-06-09T11:56:55Z",
+          "followers": {
+            "totalCount": 9
+          },
+          "following": {
+            "totalCount": 53
+          }
+        },
+        {
+          "login": "Neoxs",
+          "name": "Yacine Kharoubi",
+          "email": "",
+          "bio": "Hey There :)",
+          "company": "Rakuten France",
+          "location": "France",
+          "websiteUrl": "https://www.neoxs.me",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/46072664?u=f6ab5116b8205b33e6f8a0665f579de4abcfb472&v=4",
+          "url": "https://github.com/Neoxs",
+          "createdAt": "2018-12-22T17:02:33Z",
+          "updatedAt": "2025-06-04T19:48:09Z",
+          "followers": {
+            "totalCount": 54
+          },
+          "following": {
+            "totalCount": 86
+          }
+        },
+        {
+          "login": "Luizzoff",
+          "name": "Luiz Gustavo Renner Scatalon",
+          "email": "",
+          "bio": "Estudante na Universidade do Oeste Paulista - FIPP",
+          "company": null,
+          "location": "Brasil",
+          "websiteUrl": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/145051602?u=99dd64bb3e1487f0fd3457e92fbab2966cc5f475&v=4",
+          "url": "https://github.com/Luizzoff",
+          "createdAt": "2023-09-14T17:39:29Z",
+          "updatedAt": "2025-04-10T12:10:25Z",
+          "followers": {
+            "totalCount": 13
+          },
+          "following": {
+            "totalCount": 26
+          }
+        },
+        {
+          "login": "Med10S",
+          "name": "sbihi mohammed",
+          "email": "",
+          "bio": "",
+          "company": "ensaf",
+          "location": "Maroc",
+          "websiteUrl": "https://med10s.github.io/",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/127707055?u=626192e2b01f8b3eeda1b949a2f4a751a7c2bd92&v=4",
+          "url": "https://github.com/Med10S",
+          "createdAt": "2023-03-13T02:21:11Z",
+          "updatedAt": "2025-06-14T12:13:21Z",
+          "followers": {
+            "totalCount": 4
+          },
+          "following": {
+            "totalCount": 7
+          }
+        },
+        {
+          "login": "ggfevans",
+          "name": "Gareth Evans",
+          "email": "",
+          "bio": "",
+          "company": null,
+          "location": "British Columbia, Canada",
+          "websiteUrl": "https://gvns.ca/",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/63365672?u=30731bd46bd469e93c00515c297084c95bbeab0f&v=4",
+          "url": "https://github.com/ggfevans",
+          "createdAt": "2020-04-08T17:27:27Z",
+          "updatedAt": "2025-06-10T17:04:35Z",
+          "followers": {
+            "totalCount": 45
+          },
+          "following": {
+            "totalCount": 386
+          }
+        },
+        {
+          "login": "ndobbs",
+          "name": "Nate Dobbs",
+          "email": "",
+          "bio": "Engineering Leader",
+          "company": "@apkudo",
+          "location": "Indianapolis, Indiana",
+          "websiteUrl": "https://natedobbs.com",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/3474164?u=15750174d2e332fab59694d26934b7a703f4a4be&v=4",
+          "url": "https://github.com/ndobbs",
+          "createdAt": "2013-02-04T18:15:08Z",
+          "updatedAt": "2025-06-03T18:11:00Z",
+          "followers": {
+            "totalCount": 66
+          },
+          "following": {
+            "totalCount": 270
+          }
+        },
+        {
+          "login": "bima-putral",
+          "name": "Bima Putra Lamanda",
+          "email": "",
+          "bio": "Quality Assurance @happitech | Community Organizer of @jvmdeveloperid",
+          "company": "Happitech",
+          "location": "Indonesia",
+          "websiteUrl": "https://s.id/bima-putral",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/48901540?u=035b8b9ef07fea6d24b1099a54ad9fb683af84a4&v=4",
+          "url": "https://github.com/bima-putral",
+          "createdAt": "2019-03-25T05:32:18Z",
+          "updatedAt": "2025-02-24T00:48:35Z",
+          "followers": {
+            "totalCount": 147
+          },
+          "following": {
+            "totalCount": 4795
+          }
+        },
+        {
+          "login": "Vinitthakkar45",
+          "name": "Vinit Thakkar",
+          "email": "",
+          "bio": "Like to build things ",
+          "company": null,
+          "location": "Gandhinagar, Gujarat",
+          "websiteUrl": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/146125881?u=5ef4d2b951cc26d47dae94a175230479ca5eb20c&v=4",
+          "url": "https://github.com/Vinitthakkar45",
+          "createdAt": "2023-09-26T18:13:25Z",
+          "updatedAt": "2025-06-15T12:42:27Z",
+          "followers": {
+            "totalCount": 12
+          },
+          "following": {
+            "totalCount": 72
+          }
+        }
+      ]
+    },
+    "following": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "pronouns": "",
+    "socialAccounts": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "status": null,
+    "databaseId": 129167676,
+    "resourcePath": "/jackwilson323",
+    "anyPinnableItems": true,
+    "repositories": {
+      "totalCount": 5,
+      "nodes": [
+        {
+          "id": "R_kgDOOxcohQ",
+          "name": "nextjs-boilerplate-2025-05-27",
+          "nameWithOwner": "jackwilson323/nextjs-boilerplate-2025-05-27",
+          "description": null,
+          "url": "https://github.com/jackwilson323/nextjs-boilerplate-2025-05-27",
+          "createdAt": "2025-05-27T14:24:02Z",
+          "updatedAt": "2025-05-27T14:25:15Z",
+          "pushedAt": "2025-05-27T14:24:10Z",
+          "isPrivate": false,
+          "isFork": false,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "isArchived": false,
+          "isDisabled": false,
+          "isEmpty": false,
+          "isMirror": false,
+          "isTemplate": false,
+          "hasIssuesEnabled": true,
+          "hasProjectsEnabled": true,
+          "hasWikiEnabled": false,
+          "hasDiscussionsEnabled": false,
+          "visibility": "PUBLIC",
+          "primaryLanguage": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          },
+          "languages": {
+            "totalCount": 3,
+            "totalSize": 5473,
+            "edges": [
+              {
+                "size": 488,
+                "node": {
+                  "name": "CSS",
+                  "color": "#663399"
+                }
+              },
+              {
+                "size": 4904,
+                "node": {
+                  "name": "TypeScript",
+                  "color": "#3178c6"
+                }
+              },
+              {
+                "size": 81,
+                "node": {
+                  "name": "JavaScript",
+                  "color": "#f1e05a"
+                }
+              }
+            ]
+          },
+          "repositoryTopics": {
+            "nodes": []
+          },
+          "watchers": {
+            "totalCount": 0
+          },
+          "releases": {
+            "totalCount": 0
+          },
+          "deployments": {
+            "totalCount": 1
+          },
+          "vulnerabilityAlerts": {
+            "totalCount": 0
+          },
+          "fundingLinks": [],
+          "_popularity_score": 0
+        },
+        {
+          "id": "R_kgDON672Qg",
+          "name": "nextjs-boilerplate-2025-02-17",
+          "nameWithOwner": "jackwilson323/nextjs-boilerplate-2025-02-17",
+          "description": null,
+          "url": "https://github.com/jackwilson323/nextjs-boilerplate-2025-02-17",
+          "createdAt": "2025-02-17T13:11:36Z",
+          "updatedAt": "2025-02-17T13:12:00Z",
+          "pushedAt": "2025-03-21T13:07:29Z",
+          "isPrivate": false,
+          "isFork": false,
+          "stargazerCount": 0,
+          "forkCount": 1,
+          "isArchived": false,
+          "isDisabled": false,
+          "isEmpty": false,
+          "isMirror": false,
+          "isTemplate": false,
+          "hasIssuesEnabled": true,
+          "hasProjectsEnabled": true,
+          "hasWikiEnabled": true,
+          "hasDiscussionsEnabled": false,
+          "visibility": "PUBLIC",
+          "primaryLanguage": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          },
+          "languages": {
+            "totalCount": 3,
+            "totalSize": 5980,
+            "edges": [
+              {
+                "size": 345,
+                "node": {
+                  "name": "CSS",
+                  "color": "#663399"
+                }
+              },
+              {
+                "size": 5107,
+                "node": {
+                  "name": "TypeScript",
+                  "color": "#3178c6"
+                }
+              },
+              {
+                "size": 528,
+                "node": {
+                  "name": "JavaScript",
+                  "color": "#f1e05a"
+                }
+              }
+            ]
+          },
+          "repositoryTopics": {
+            "nodes": []
+          },
+          "watchers": {
+            "totalCount": 1
+          },
+          "releases": {
+            "totalCount": 0
+          },
+          "deployments": {
+            "totalCount": 2
+          },
+          "vulnerabilityAlerts": {
+            "totalCount": 0
+          },
+          "fundingLinks": [],
+          "_popularity_score": 3
+        },
+        {
+          "id": "R_kgDOMvnNAw",
+          "name": "nextjs-boilerplate-2024-09-10",
+          "nameWithOwner": "jackwilson323/nextjs-boilerplate-2024-09-10",
+          "description": null,
+          "url": "https://github.com/jackwilson323/nextjs-boilerplate-2024-09-10",
+          "createdAt": "2024-09-10T14:37:13Z",
+          "updatedAt": "2024-09-10T14:57:58Z",
+          "pushedAt": "2024-09-10T14:46:05Z",
+          "isPrivate": false,
+          "isFork": false,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "isArchived": false,
+          "isDisabled": false,
+          "isEmpty": false,
+          "isMirror": false,
+          "isTemplate": false,
+          "hasIssuesEnabled": true,
+          "hasProjectsEnabled": true,
+          "hasWikiEnabled": false,
+          "hasDiscussionsEnabled": false,
+          "visibility": "PUBLIC",
+          "primaryLanguage": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          },
+          "languages": {
+            "totalCount": 3,
+            "totalSize": 5801,
+            "edges": [
+              {
+                "size": 413,
+                "node": {
+                  "name": "CSS",
+                  "color": "#663399"
+                }
+              },
+              {
+                "size": 5161,
+                "node": {
+                  "name": "TypeScript",
+                  "color": "#3178c6"
+                }
+              },
+              {
+                "size": 227,
+                "node": {
+                  "name": "JavaScript",
+                  "color": "#f1e05a"
+                }
+              }
+            ]
+          },
+          "repositoryTopics": {
+            "nodes": []
+          },
+          "watchers": {
+            "totalCount": 1
+          },
+          "releases": {
+            "totalCount": 0
+          },
+          "deployments": {
+            "totalCount": 6
+          },
+          "vulnerabilityAlerts": {
+            "totalCount": 0
+          },
+          "fundingLinks": [],
+          "_popularity_score": 1
+        },
+        {
+          "id": "R_kgDOKU-bNw",
+          "name": "nextjs-boilerplate-2023-09-18",
+          "nameWithOwner": "jackwilson323/nextjs-boilerplate-2023-09-18",
+          "description": null,
+          "url": "https://github.com/jackwilson323/nextjs-boilerplate-2023-09-18",
+          "createdAt": "2023-09-18T10:07:30Z",
+          "updatedAt": "2023-10-24T09:37:06Z",
+          "pushedAt": "2023-11-22T13:29:28Z",
+          "isPrivate": false,
+          "isFork": false,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "isArchived": false,
+          "isDisabled": false,
+          "isEmpty": false,
+          "isMirror": false,
+          "isTemplate": false,
+          "hasIssuesEnabled": true,
+          "hasProjectsEnabled": true,
+          "hasWikiEnabled": false,
+          "hasDiscussionsEnabled": false,
+          "visibility": "PUBLIC",
+          "primaryLanguage": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          },
+          "languages": {
+            "totalCount": 3,
+            "totalSize": 7453,
+            "edges": [
+              {
+                "size": 538,
+                "node": {
+                  "name": "CSS",
+                  "color": "#663399"
+                }
+              },
+              {
+                "size": 6741,
+                "node": {
+                  "name": "TypeScript",
+                  "color": "#3178c6"
+                }
+              },
+              {
+                "size": 174,
+                "node": {
+                  "name": "JavaScript",
+                  "color": "#f1e05a"
+                }
+              }
+            ]
+          },
+          "repositoryTopics": {
+            "nodes": []
+          },
+          "watchers": {
+            "totalCount": 1
+          },
+          "releases": {
+            "totalCount": 0
+          },
+          "deployments": {
+            "totalCount": 9
+          },
+          "vulnerabilityAlerts": {
+            "totalCount": 0
+          },
+          "fundingLinks": [],
+          "_popularity_score": 1
+        },
+        {
+          "id": "R_kgDOJSmK0w",
+          "name": "nextjs-blog",
+          "nameWithOwner": "jackwilson323/nextjs-blog",
+          "description": null,
+          "url": "https://github.com/jackwilson323/nextjs-blog",
+          "createdAt": "2023-04-04T13:04:38Z",
+          "updatedAt": "2023-04-18T14:38:53Z",
+          "pushedAt": "2023-09-26T08:59:34Z",
+          "isPrivate": false,
+          "isFork": false,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "isArchived": false,
+          "isDisabled": false,
+          "isEmpty": false,
+          "isMirror": false,
+          "isTemplate": false,
+          "hasIssuesEnabled": true,
+          "hasProjectsEnabled": true,
+          "hasWikiEnabled": false,
+          "hasDiscussionsEnabled": false,
+          "visibility": "PUBLIC",
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "languages": {
+            "totalCount": 2,
+            "totalSize": 8034,
+            "edges": [
+              {
+                "size": 6814,
+                "node": {
+                  "name": "JavaScript",
+                  "color": "#f1e05a"
+                }
+              },
+              {
+                "size": 1220,
+                "node": {
+                  "name": "CSS",
+                  "color": "#663399"
+                }
+              }
+            ]
+          },
+          "repositoryTopics": {
+            "nodes": []
+          },
+          "watchers": {
+            "totalCount": 1
+          },
+          "releases": {
+            "totalCount": 0
+          },
+          "deployments": {
+            "totalCount": 14
+          },
+          "vulnerabilityAlerts": {
+            "totalCount": 0
+          },
+          "fundingLinks": [],
+          "_popularity_score": 1
+        }
+      ]
+    },
+    "forkedRepositories": {
+      "totalCount": 1,
+      "nodes": [
+        {
+          "id": "R_kgDOKEYkVw",
+          "name": "juice-shop",
+          "nameWithOwner": "jackwilson323/juice-shop",
+          "description": "OWASP Juice Shop: Probably the most modern and sophisticated insecure web application",
+          "url": "https://github.com/jackwilson323/juice-shop",
+          "createdAt": "2023-08-07T13:41:56Z",
+          "updatedAt": "2023-08-07T13:41:56Z",
+          "pushedAt": "2023-08-05T22:56:30Z",
+          "isPrivate": false,
+          "isFork": true,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          },
+          "parent": {
+            "nameWithOwner": "juice-shop/juice-shop",
+            "url": "https://github.com/juice-shop/juice-shop",
+            "owner": {
+              "login": "juice-shop"
+            },
+            "stargazerCount": 11343,
+            "forkCount": 13257
+          },
+          "_popularity_score": 0
+        }
+      ]
+    },
+    "starredRepositories": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "watching": {
+      "totalCount": 4,
+      "nodes": [
+        {
+          "id": "R_kgDON672Qg",
+          "name": "nextjs-boilerplate-2025-02-17",
+          "nameWithOwner": "jackwilson323/nextjs-boilerplate-2025-02-17",
+          "owner": {
+            "login": "jackwilson323"
+          },
+          "description": null,
+          "url": "https://github.com/jackwilson323/nextjs-boilerplate-2025-02-17",
+          "stargazerCount": 0,
+          "forkCount": 1,
+          "primaryLanguage": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          },
+          "createdAt": "2025-02-17T13:11:36Z",
+          "updatedAt": "2025-02-17T13:12:00Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "R_kgDOMvnNAw",
+          "name": "nextjs-boilerplate-2024-09-10",
+          "nameWithOwner": "jackwilson323/nextjs-boilerplate-2024-09-10",
+          "owner": {
+            "login": "jackwilson323"
+          },
+          "description": null,
+          "url": "https://github.com/jackwilson323/nextjs-boilerplate-2024-09-10",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          },
+          "createdAt": "2024-09-10T14:37:13Z",
+          "updatedAt": "2024-09-10T14:57:58Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "R_kgDOKU-bNw",
+          "name": "nextjs-boilerplate-2023-09-18",
+          "nameWithOwner": "jackwilson323/nextjs-boilerplate-2023-09-18",
+          "owner": {
+            "login": "jackwilson323"
+          },
+          "description": null,
+          "url": "https://github.com/jackwilson323/nextjs-boilerplate-2023-09-18",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          },
+          "createdAt": "2023-09-18T10:07:30Z",
+          "updatedAt": "2023-10-24T09:37:06Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "R_kgDOJSmK0w",
+          "name": "nextjs-blog",
+          "nameWithOwner": "jackwilson323/nextjs-blog",
+          "owner": {
+            "login": "jackwilson323"
+          },
+          "description": null,
+          "url": "https://github.com/jackwilson323/nextjs-blog",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "createdAt": "2023-04-04T13:04:38Z",
+          "updatedAt": "2023-04-18T14:38:53Z",
+          "isPrivate": false,
+          "isFork": false
+        }
+      ]
+    },
+    "gists": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "issues": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "pullRequests": {
+      "totalCount": 15,
+      "nodes": [
+        {
+          "id": "PR_kwDOBC3Cis6TdRTY",
+          "number": 78417,
+          "title": "Update Nissuer to alert for vulnerability reports",
+          "url": "https://github.com/vercel/next.js/pull/78417",
+          "createdAt": "2025-04-22T15:24:56Z",
+          "updatedAt": "2025-05-14T00:06:12Z",
+          "state": "MERGED",
+          "merged": true,
+          "mergedAt": "2025-04-29T17:32:58Z",
+          "closedAt": "2025-04-29T17:32:58Z",
+          "isDraft": false,
+          "repository": {
+            "name": "next.js",
+            "nameWithOwner": "vercel/next.js",
+            "owner": {
+              "login": "vercel"
+            }
+          },
+          "author": {
+            "login": "jackwilson323"
+          },
+          "comments": {
+            "totalCount": 1
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 2
+          },
+          "reviewRequests": {
+            "totalCount": 1
+          },
+          "reviews": {
+            "totalCount": 1
+          },
+          "commits": {
+            "totalCount": 2
+          },
+          "additions": 2,
+          "deletions": 0,
+          "changedFiles": 1
+        },
+        {
+          "id": "PR_kwDOBC3Cis6P4tmF",
+          "number": 77464,
+          "title": "Update README",
+          "url": "https://github.com/vercel/next.js/pull/77464",
+          "createdAt": "2025-03-24T15:02:20Z",
+          "updatedAt": "2025-04-10T00:05:41Z",
+          "state": "MERGED",
+          "merged": true,
+          "mergedAt": "2025-03-24T15:33:41Z",
+          "closedAt": "2025-03-24T15:33:41Z",
+          "isDraft": false,
+          "repository": {
+            "name": "next.js",
+            "nameWithOwner": "vercel/next.js",
+            "owner": {
+              "login": "vercel"
+            }
+          },
+          "author": {
+            "login": "jackwilson323"
+          },
+          "comments": {
+            "totalCount": 1
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 4
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 2
+          },
+          "commits": {
+            "totalCount": 2
+          },
+          "additions": 3,
+          "deletions": 1,
+          "changedFiles": 1
+        },
+        {
+          "id": "PR_kwDOG1IWlc6PubjX",
+          "number": 5389,
+          "title": "[GHSA-f82v-jwr5-mffw] Authorization Bypass in Next.js Middleware",
+          "url": "https://github.com/github/advisory-database/pull/5389",
+          "createdAt": "2025-03-22T15:17:49Z",
+          "updatedAt": "2025-03-24T14:40:26Z",
+          "state": "MERGED",
+          "merged": true,
+          "mergedAt": "2025-03-24T14:40:23Z",
+          "closedAt": "2025-03-24T14:40:23Z",
+          "isDraft": false,
+          "repository": {
+            "name": "advisory-database",
+            "nameWithOwner": "github/advisory-database",
+            "owner": {
+              "login": "github"
+            }
+          },
+          "author": {
+            "login": "jackwilson323"
+          },
+          "comments": {
+            "totalCount": 6
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 3
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 0
+          },
+          "commits": {
+            "totalCount": 3
+          },
+          "additions": 23,
+          "deletions": 4,
+          "changedFiles": 1
+        },
+        {
+          "id": "PR_kwDON672Qs6PncCY",
+          "number": 2,
+          "title": "Update page.tsx",
+          "url": "https://github.com/jackwilson323/nextjs-boilerplate-2025-02-17/pull/2",
+          "createdAt": "2025-03-21T13:07:32Z",
+          "updatedAt": "2025-03-21T13:09:02Z",
+          "state": "OPEN",
+          "merged": false,
+          "mergedAt": null,
+          "closedAt": null,
+          "isDraft": false,
+          "repository": {
+            "name": "nextjs-boilerplate-2025-02-17",
+            "nameWithOwner": "jackwilson323/nextjs-boilerplate-2025-02-17",
+            "owner": {
+              "login": "jackwilson323"
+            }
+          },
+          "author": {
+            "login": "jackwilson323"
+          },
+          "comments": {
+            "totalCount": 1
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 1
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 0
+          },
+          "commits": {
+            "totalCount": 1
+          },
+          "additions": 1,
+          "deletions": 1,
+          "changedFiles": 1
+        },
+        {
+          "id": "PR_kwDOBC3Cis54U28j",
+          "number": 68875,
+          "title": "Update Socket config",
+          "url": "https://github.com/vercel/next.js/pull/68875",
+          "createdAt": "2024-08-14T08:20:17Z",
+          "updatedAt": "2024-08-29T12:02:31Z",
+          "state": "MERGED",
+          "merged": true,
+          "mergedAt": "2024-08-14T13:05:42Z",
+          "closedAt": "2024-08-14T13:05:42Z",
+          "isDraft": false,
+          "repository": {
+            "name": "next.js",
+            "nameWithOwner": "vercel/next.js",
+            "owner": {
+              "login": "vercel"
+            }
+          },
+          "author": {
+            "login": "jackwilson323"
+          },
+          "comments": {
+            "totalCount": 4
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 3
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 1
+          },
+          "commits": {
+            "totalCount": 1
+          },
+          "additions": 6,
+          "deletions": 0,
+          "changedFiles": 1
+        },
+        {
+          "id": "PR_kwDOBAnUbs54XPY5",
+          "number": 11958,
+          "title": "Add Socket config",
+          "url": "https://github.com/vercel/vercel/pull/11958",
+          "createdAt": "2024-08-14T13:48:10Z",
+          "updatedAt": "2024-08-20T15:45:30Z",
+          "state": "OPEN",
+          "merged": false,
+          "mergedAt": null,
+          "closedAt": null,
+          "isDraft": false,
+          "repository": {
+            "name": "vercel",
+            "nameWithOwner": "vercel/vercel",
+            "owner": {
+              "login": "vercel"
+            }
+          },
+          "author": {
+            "login": "jackwilson323"
+          },
+          "comments": {
+            "totalCount": 1
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 3
+          },
+          "reviewRequests": {
+            "totalCount": 4
+          },
+          "reviews": {
+            "totalCount": 2
+          },
+          "commits": {
+            "totalCount": 3
+          },
+          "additions": 18,
+          "deletions": 0,
+          "changedFiles": 2
+        },
+        {
+          "id": "PR_kwDOJmmzGc54XIFe",
+          "number": 2668,
+          "title": "Add Socket config",
+          "url": "https://github.com/vercel/ai/pull/2668",
+          "createdAt": "2024-08-14T13:35:45Z",
+          "updatedAt": "2024-08-14T15:58:17Z",
+          "state": "MERGED",
+          "merged": true,
+          "mergedAt": "2024-08-14T15:58:15Z",
+          "closedAt": "2024-08-14T15:58:15Z",
+          "isDraft": false,
+          "repository": {
+            "name": "ai",
+            "nameWithOwner": "vercel/ai",
+            "owner": {
+              "login": "vercel"
+            }
+          },
+          "author": {
+            "login": "jackwilson323"
+          },
+          "comments": {
+            "totalCount": 0
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 2
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 1
+          },
+          "commits": {
+            "totalCount": 1
+          },
+          "additions": 12,
+          "deletions": 0,
+          "changedFiles": 1
+        },
+        {
+          "id": "PR_kwDOGKvm4854W6r8",
+          "number": 9005,
+          "title": "Update Socket config",
+          "url": "https://github.com/vercel/turborepo/pull/9005",
+          "createdAt": "2024-08-14T13:11:36Z",
+          "updatedAt": "2024-08-14T13:36:11Z",
+          "state": "MERGED",
+          "merged": true,
+          "mergedAt": "2024-08-14T13:36:09Z",
+          "closedAt": "2024-08-14T13:36:09Z",
+          "isDraft": false,
+          "repository": {
+            "name": "turborepo",
+            "nameWithOwner": "vercel/turborepo",
+            "owner": {
+              "login": "vercel"
+            }
+          },
+          "author": {
+            "login": "jackwilson323"
+          },
+          "comments": {
+            "totalCount": 3
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 3
+          },
+          "reviewRequests": {
+            "totalCount": 1
+          },
+          "reviews": {
+            "totalCount": 1
+          },
+          "commits": {
+            "totalCount": 1
+          },
+          "additions": 6,
+          "deletions": 0,
+          "changedFiles": 1
+        },
+        {
+          "id": "PR_kwDOKU-bN85gH0jD",
+          "number": 5,
+          "title": "update page.tsx",
+          "url": "https://github.com/jackwilson323/nextjs-boilerplate-2023-09-18/pull/5",
+          "createdAt": "2023-11-22T11:53:41Z",
+          "updatedAt": "2023-12-01T09:09:16Z",
+          "state": "OPEN",
+          "merged": false,
+          "mergedAt": null,
+          "closedAt": null,
+          "isDraft": false,
+          "repository": {
+            "name": "nextjs-boilerplate-2023-09-18",
+            "nameWithOwner": "jackwilson323/nextjs-boilerplate-2023-09-18",
+            "owner": {
+              "login": "jackwilson323"
+            }
+          },
+          "author": {
+            "login": "jackwilson323"
+          },
+          "comments": {
+            "totalCount": 2
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 1
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 0
+          },
+          "commits": {
+            "totalCount": 2
+          },
+          "additions": 2,
+          "deletions": 1,
+          "changedFiles": 2
+        },
+        {
+          "id": "PR_kwDOKU-bN85gC4zf",
+          "number": 4,
+          "title": "Preview suffix test",
+          "url": "https://github.com/jackwilson323/nextjs-boilerplate-2023-09-18/pull/4",
+          "createdAt": "2023-11-21T16:43:22Z",
+          "updatedAt": "2023-11-22T11:52:27Z",
+          "state": "OPEN",
+          "merged": false,
+          "mergedAt": null,
+          "closedAt": null,
+          "isDraft": false,
+          "repository": {
+            "name": "nextjs-boilerplate-2023-09-18",
+            "nameWithOwner": "jackwilson323/nextjs-boilerplate-2023-09-18",
+            "owner": {
+              "login": "jackwilson323"
+            }
+          },
+          "author": {
+            "login": "jackwilson323"
+          },
+          "comments": {
+            "totalCount": 1
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 1
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 0
+          },
+          "commits": {
+            "totalCount": 5
+          },
+          "additions": 3,
+          "deletions": 3,
+          "changedFiles": 1
+        }
+      ]
+    },
+    "issueComments": {
+      "totalCount": 6,
+      "nodes": [
+        {
+          "id": "IC_kwDOG1IWlc6j0Ef1",
+          "createdAt": "2025-03-24T14:32:19Z",
+          "updatedAt": "2025-03-24T14:32:19Z",
+          "author": {
+            "login": "jackwilson323"
+          },
+          "issue": {
+            "number": 5389,
+            "title": "[GHSA-f82v-jwr5-mffw] Authorization Bypass in Next.js Middleware",
+            "repository": {
+              "name": "advisory-database",
+              "nameWithOwner": "github/advisory-database"
+            }
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        },
+        {
+          "id": "IC_kwDOBC3Cis6IYmRP",
+          "createdAt": "2024-08-14T08:27:13Z",
+          "updatedAt": "2024-08-14T08:27:13Z",
+          "author": {
+            "login": "jackwilson323"
+          },
+          "issue": {
+            "number": 68875,
+            "title": "Update Socket config",
+            "repository": {
+              "name": "next.js",
+              "nameWithOwner": "vercel/next.js"
+            }
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        },
+        {
+          "id": "IC_kwDOG1IWlc6EObxa",
+          "createdAt": "2024-07-09T18:26:13Z",
+          "updatedAt": "2024-07-09T18:26:13Z",
+          "author": {
+            "login": "jackwilson323"
+          },
+          "issue": {
+            "number": 4458,
+            "title": "[GHSA-77r5-gw3j-2mpf] Next.js Vulnerable to HTTP Request Smuggling",
+            "repository": {
+              "name": "advisory-database",
+              "nameWithOwner": "github/advisory-database"
+            }
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        },
+        {
+          "id": "IC_kwDOG1IWlc6EI-sn",
+          "createdAt": "2024-07-09T08:32:20Z",
+          "updatedAt": "2024-07-09T08:32:20Z",
+          "author": {
+            "login": "jackwilson323"
+          },
+          "issue": {
+            "number": 4458,
+            "title": "[GHSA-77r5-gw3j-2mpf] Next.js Vulnerable to HTTP Request Smuggling",
+            "repository": {
+              "name": "advisory-database",
+              "nameWithOwner": "github/advisory-database"
+            }
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        },
+        {
+          "id": "IC_kwDOG1IWlc5-xw7C",
+          "createdAt": "2024-05-23T12:22:33Z",
+          "updatedAt": "2024-05-23T12:22:33Z",
+          "author": {
+            "login": "jackwilson323"
+          },
+          "issue": {
+            "number": 4458,
+            "title": "[GHSA-77r5-gw3j-2mpf] Next.js Vulnerable to HTTP Request Smuggling",
+            "repository": {
+              "name": "advisory-database",
+              "nameWithOwner": "github/advisory-database"
+            }
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        },
+        {
+          "id": "IC_kwDOBC3Cis5kvbIe",
+          "createdAt": "2023-08-23T15:16:57Z",
+          "updatedAt": "2023-08-23T15:16:57Z",
+          "author": {
+            "login": "jackwilson323"
+          },
+          "issue": {
+            "number": 54426,
+            "title": "chore(ci): add socket.yaml",
+            "repository": {
+              "name": "next.js",
+              "nameWithOwner": "vercel/next.js"
+            }
+          },
+          "reactions": {
+            "totalCount": 1
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        }
+      ]
+    },
+    "commitComments": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "gistComments": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "organizations": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "contributionsCollection": {
+      "totalCommitContributions": 15,
+      "totalIssueContributions": 0,
+      "totalPullRequestContributions": 8,
+      "totalPullRequestReviewContributions": 2,
+      "totalRepositoryContributions": 3,
+      "hasAnyContributions": true,
+      "hasActivityInThePast": true,
+      "hasAnyRestrictedContributions": false,
+      "contributionCalendar": {
+        "totalContributions": 28,
+        "colors": [
+          "#9be9a8",
+          "#40c463",
+          "#30a14e",
+          "#216e39"
+        ],
+        "months": [
+          {
+            "name": "Jun",
+            "year": 2024,
+            "firstDay": "2024-06-01",
+            "totalWeeks": 3
+          },
+          {
+            "name": "Jul",
+            "year": 2024,
+            "firstDay": "2024-07-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Aug",
+            "year": 2024,
+            "firstDay": "2024-08-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Sep",
+            "year": 2024,
+            "firstDay": "2024-09-01",
+            "totalWeeks": 5
+          },
+          {
+            "name": "Oct",
+            "year": 2024,
+            "firstDay": "2024-10-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Nov",
+            "year": 2024,
+            "firstDay": "2024-11-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Dec",
+            "year": 2024,
+            "firstDay": "2024-12-01",
+            "totalWeeks": 5
+          },
+          {
+            "name": "Jan",
+            "year": 2025,
+            "firstDay": "2025-01-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Feb",
+            "year": 2025,
+            "firstDay": "2025-02-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Mar",
+            "year": 2025,
+            "firstDay": "2025-03-01",
+            "totalWeeks": 5
+          },
+          {
+            "name": "Apr",
+            "year": 2025,
+            "firstDay": "2025-04-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "May",
+            "year": 2025,
+            "firstDay": "2025-05-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Jun",
+            "year": 2025,
+            "firstDay": "2025-06-01",
+            "totalWeeks": 3
+          }
+        ],
+        "weeks": [
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-16",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-17",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-18",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-19",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-20",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-21",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-22",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-23",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-24",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-25",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-26",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-27",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-28",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-29",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-30",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-01",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-02",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-03",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-04",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-05",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-06",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-07",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-08",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-09",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-10",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-11",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-12",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-13",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-14",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-15",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-16",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-17",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-18",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-19",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-20",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-21",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-22",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-23",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-24",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-25",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-26",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-27",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-28",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-29",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-30",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-07-31",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-01",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-02",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-03",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-04",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-05",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-06",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-07",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-08",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-09",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-10",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-11",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-12",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-13",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 7,
+                "contributionLevel": "FOURTH_QUARTILE",
+                "date": "2024-08-14",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-15",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-16",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-17",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-18",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-19",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-20",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-21",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-22",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-23",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-24",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-25",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-26",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-27",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-28",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-29",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-30",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-31",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-01",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-02",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-03",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-04",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-05",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-06",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-07",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-08",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-09",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 4,
+                "contributionLevel": "FOURTH_QUARTILE",
+                "date": "2024-09-10",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-11",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-12",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-13",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-14",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-15",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-16",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-17",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-18",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-19",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-20",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-21",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-22",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-23",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-24",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-25",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-26",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-27",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-28",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-29",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-30",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-01",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-02",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-03",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-04",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-05",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-06",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-07",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-08",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-09",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-10",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-11",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-12",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-13",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-14",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-15",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-16",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-17",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-18",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-19",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-20",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-21",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-22",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-23",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-24",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-25",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-26",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-27",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-28",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-29",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-30",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-31",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-01",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-02",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-03",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-04",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-05",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-06",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-07",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-08",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-09",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-10",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-11",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-12",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-13",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-14",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-15",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-16",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-17",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-18",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-19",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-20",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-21",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-22",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-23",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-24",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-25",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-26",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-27",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-28",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-29",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-30",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-01",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-02",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-03",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-04",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-05",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-06",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-07",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-08",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-09",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-10",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-11",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-12",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-13",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-14",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-15",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-16",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-17",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-18",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-19",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-20",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-21",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-22",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-23",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-24",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-25",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-26",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-27",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-28",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-29",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-30",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-31",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-01",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-02",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-03",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-04",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-05",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-06",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-07",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-08",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-09",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-10",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-11",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-12",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-13",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-14",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-15",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-16",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-17",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-18",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-19",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-20",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-21",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-22",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-23",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-24",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-25",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-26",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-27",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-28",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-29",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-30",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-31",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-01",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-02",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-03",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-04",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-05",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-06",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-07",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-08",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-09",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-10",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-11",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-12",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-13",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-14",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-15",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-16",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-02-17",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-18",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-19",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-20",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-21",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-22",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-23",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-24",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-25",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-26",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-27",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-28",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-01",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-02",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-03",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-04",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-05",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-06",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-07",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-08",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-09",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-10",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-11",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-12",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-13",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-14",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-15",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-16",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-17",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-18",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-19",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-20",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-03-21",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-03-22",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-23",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 5,
+                "contributionLevel": "FOURTH_QUARTILE",
+                "date": "2025-03-24",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-25",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-26",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-27",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-28",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-29",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-30",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-31",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-01",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-02",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-03",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-04",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-05",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-06",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-07",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-08",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-09",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-10",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-11",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-12",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-13",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-14",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-15",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-16",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-17",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-18",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-19",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-20",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-21",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-04-22",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-23",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-24",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-25",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-26",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-27",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-28",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-04-29",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-30",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-01",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-02",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-03",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-04",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-05",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-06",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-07",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-08",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-09",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-10",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-11",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-12",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-13",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-14",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-15",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-16",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-17",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-18",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-19",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-20",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-21",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-22",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-23",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-24",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-25",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-26",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-05-27",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-28",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-29",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-30",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-31",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-01",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-02",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-03",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-04",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-05",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-06",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-07",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-08",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-09",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-06-10",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-11",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-12",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-13",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-14",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-15",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-16",
+                "weekday": 1
+              }
+            ]
+          }
+        ]
+      },
+      "commitContributionsByRepository": [
+        {
+          "repository": {
+            "name": ".github",
+            "nameWithOwner": "vercel/.github",
+            "owner": {
+              "login": "vercel"
+            },
+            "url": "https://github.com/vercel/.github",
+            "primaryLanguage": null
+          },
+          "contributions": {
+            "totalCount": 4,
+            "nodes": [
+              {
+                "occurredAt": "2025-06-10T07:00:00Z",
+                "commitCount": 1
+              },
+              {
+                "occurredAt": "2025-03-24T07:00:00Z",
+                "commitCount": 3
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "next.js",
+            "nameWithOwner": "vercel/next.js",
+            "owner": {
+              "login": "vercel"
+            },
+            "url": "https://github.com/vercel/next.js",
+            "primaryLanguage": {
+              "name": "JavaScript",
+              "color": "#f1e05a"
+            }
+          },
+          "contributions": {
+            "totalCount": 3,
+            "nodes": [
+              {
+                "occurredAt": "2025-04-29T07:00:00Z",
+                "commitCount": 1
+              },
+              {
+                "occurredAt": "2025-03-24T07:00:00Z",
+                "commitCount": 1
+              },
+              {
+                "occurredAt": "2024-08-14T07:00:00Z",
+                "commitCount": 1
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "nextjs-boilerplate-2024-09-10",
+            "nameWithOwner": "jackwilson323/nextjs-boilerplate-2024-09-10",
+            "owner": {
+              "login": "jackwilson323"
+            },
+            "url": "https://github.com/jackwilson323/nextjs-boilerplate-2024-09-10",
+            "primaryLanguage": {
+              "name": "TypeScript",
+              "color": "#3178c6"
+            }
+          },
+          "contributions": {
+            "totalCount": 3,
+            "nodes": [
+              {
+                "occurredAt": "2024-09-10T07:00:00Z",
+                "commitCount": 3
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "nextjs-boilerplate-2025-05-27",
+            "nameWithOwner": "jackwilson323/nextjs-boilerplate-2025-05-27",
+            "owner": {
+              "login": "jackwilson323"
+            },
+            "url": "https://github.com/jackwilson323/nextjs-boilerplate-2025-05-27",
+            "primaryLanguage": {
+              "name": "TypeScript",
+              "color": "#3178c6"
+            }
+          },
+          "contributions": {
+            "totalCount": 1,
+            "nodes": [
+              {
+                "occurredAt": "2025-05-27T07:00:00Z",
+                "commitCount": 1
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "nextjs-boilerplate-2025-04-29",
+            "nameWithOwner": "vercel-security/nextjs-boilerplate-2025-04-29",
+            "owner": {
+              "login": "vercel-security"
+            },
+            "url": "https://github.com/vercel-security/nextjs-boilerplate-2025-04-29",
+            "primaryLanguage": {
+              "name": "TypeScript",
+              "color": "#3178c6"
+            }
+          },
+          "contributions": {
+            "totalCount": 1,
+            "nodes": [
+              {
+                "occurredAt": "2025-04-29T07:00:00Z",
+                "commitCount": 1
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "nextjs-boilerplate-2025-02-17",
+            "nameWithOwner": "jackwilson323/nextjs-boilerplate-2025-02-17",
+            "owner": {
+              "login": "jackwilson323"
+            },
+            "url": "https://github.com/jackwilson323/nextjs-boilerplate-2025-02-17",
+            "primaryLanguage": {
+              "name": "TypeScript",
+              "color": "#3178c6"
+            }
+          },
+          "contributions": {
+            "totalCount": 1,
+            "nodes": [
+              {
+                "occurredAt": "2025-02-17T08:00:00Z",
+                "commitCount": 1
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "ai",
+            "nameWithOwner": "vercel/ai",
+            "owner": {
+              "login": "vercel"
+            },
+            "url": "https://github.com/vercel/ai",
+            "primaryLanguage": {
+              "name": "TypeScript",
+              "color": "#3178c6"
+            }
+          },
+          "contributions": {
+            "totalCount": 1,
+            "nodes": [
+              {
+                "occurredAt": "2024-08-14T07:00:00Z",
+                "commitCount": 1
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "turborepo",
+            "nameWithOwner": "vercel/turborepo",
+            "owner": {
+              "login": "vercel"
+            },
+            "url": "https://github.com/vercel/turborepo",
+            "primaryLanguage": {
+              "name": "Rust",
+              "color": "#dea584"
+            }
+          },
+          "contributions": {
+            "totalCount": 1,
+            "nodes": [
+              {
+                "occurredAt": "2024-08-14T07:00:00Z",
+                "commitCount": 1
+              }
+            ]
+          }
+        }
+      ],
+      "issueContributionsByRepository": [],
+      "pullRequestContributionsByRepository": [
+        {
+          "repository": {
+            "name": "next.js",
+            "nameWithOwner": "vercel/next.js",
+            "owner": {
+              "login": "vercel"
+            }
+          },
+          "contributions": {
+            "totalCount": 3,
+            "nodes": [
+              {
+                "occurredAt": "2025-04-22T15:24:56Z"
+              },
+              {
+                "occurredAt": "2025-03-24T15:02:19Z"
+              },
+              {
+                "occurredAt": "2024-08-14T08:20:17Z"
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "advisory-database",
+            "nameWithOwner": "github/advisory-database",
+            "owner": {
+              "login": "github"
+            }
+          },
+          "contributions": {
+            "totalCount": 1,
+            "nodes": [
+              {
+                "occurredAt": "2025-03-22T15:17:49Z"
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "nextjs-boilerplate-2025-02-17",
+            "nameWithOwner": "jackwilson323/nextjs-boilerplate-2025-02-17",
+            "owner": {
+              "login": "jackwilson323"
+            }
+          },
+          "contributions": {
+            "totalCount": 1,
+            "nodes": [
+              {
+                "occurredAt": "2025-03-21T13:07:32Z"
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "vercel",
+            "nameWithOwner": "vercel/vercel",
+            "owner": {
+              "login": "vercel"
+            }
+          },
+          "contributions": {
+            "totalCount": 1,
+            "nodes": [
+              {
+                "occurredAt": "2024-08-14T13:48:10Z"
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "ai",
+            "nameWithOwner": "vercel/ai",
+            "owner": {
+              "login": "vercel"
+            }
+          },
+          "contributions": {
+            "totalCount": 1,
+            "nodes": [
+              {
+                "occurredAt": "2024-08-14T13:35:45Z"
+              }
+            ]
+          }
+        }
+      ],
+      "pullRequestReviewContributionsByRepository": [
+        {
+          "repository": {
+            "name": "next.js",
+            "nameWithOwner": "vercel/next.js",
+            "owner": {
+              "login": "vercel"
+            }
+          },
+          "contributions": {
+            "totalCount": 1,
+            "nodes": [
+              {
+                "occurredAt": "2024-12-17T12:53:56Z"
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "ai-chatbot",
+            "nameWithOwner": "vercel/ai-chatbot",
+            "owner": {
+              "login": "vercel"
+            }
+          },
+          "contributions": {
+            "totalCount": 1,
+            "nodes": [
+              {
+                "occurredAt": "2024-07-31T14:40:42Z"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "recentCommits": {
+      "nodes": [
+        {
+          "name": "nextjs-boilerplate-2025-05-27",
+          "nameWithOwner": "jackwilson323/nextjs-boilerplate-2025-05-27",
+          "url": "https://github.com/jackwilson323/nextjs-boilerplate-2025-05-27",
+          "primaryLanguage": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          },
+          "defaultBranchRef": {
+            "target": {
+              "history": {
+                "nodes": [
+                  {
+                    "messageHeadline": "Initial commit",
+                    "message": "Initial commit\n\nCreated from https://vercel.com/new",
+                    "committedDate": "2025-05-27T14:24:10Z",
+                    "authoredDate": "2025-05-27T14:24:10Z",
+                    "url": "https://github.com/jackwilson323/nextjs-boilerplate-2025-05-27/commit/6bb05d862723fb31e701365b9c4c2ea1b48493fb",
+                    "additions": 1866,
+                    "deletions": 0,
+                    "changedFiles": 16,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "name": "nextjs-boilerplate-2025-02-17",
+          "nameWithOwner": "jackwilson323/nextjs-boilerplate-2025-02-17",
+          "url": "https://github.com/jackwilson323/nextjs-boilerplate-2025-02-17",
+          "primaryLanguage": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          },
+          "defaultBranchRef": {
+            "target": {
+              "history": {
+                "nodes": [
+                  {
+                    "messageHeadline": "Initial commit",
+                    "message": "Initial commit\n\nCreated from https://vercel.com/new",
+                    "committedDate": "2025-02-17T13:11:45Z",
+                    "authoredDate": "2025-02-17T13:11:45Z",
+                    "url": "https://github.com/jackwilson323/nextjs-boilerplate-2025-02-17/commit/72aff7aac3c82447cc3463c59f87dd0262edab24",
+                    "additions": 6236,
+                    "deletions": 0,
+                    "changedFiles": 18,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "name": "nextjs-boilerplate-2024-09-10",
+          "nameWithOwner": "jackwilson323/nextjs-boilerplate-2024-09-10",
+          "url": "https://github.com/jackwilson323/nextjs-boilerplate-2024-09-10",
+          "primaryLanguage": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          },
+          "defaultBranchRef": {
+            "target": {
+              "history": {
+                "nodes": [
+                  {
+                    "messageHeadline": "add empty vercel.json",
+                    "message": "add empty vercel.json",
+                    "committedDate": "2024-09-10T14:45:59Z",
+                    "authoredDate": "2024-09-10T14:45:59Z",
+                    "url": "https://github.com/jackwilson323/nextjs-boilerplate-2024-09-10/commit/d198ca452ea792e013a8944a2c1ae4170274e40f",
+                    "additions": 0,
+                    "deletions": 0,
+                    "changedFiles": 1,
+                    "signature": {
+                      "isValid": true,
+                      "state": "VALID"
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "add .env",
+                    "message": "add .env",
+                    "committedDate": "2024-09-10T14:40:24Z",
+                    "authoredDate": "2024-09-10T14:40:24Z",
+                    "url": "https://github.com/jackwilson323/nextjs-boilerplate-2024-09-10/commit/d58af031917d3cc7971688571fd4e03ddb3d9857",
+                    "additions": 1,
+                    "deletions": 0,
+                    "changedFiles": 1,
+                    "signature": {
+                      "isValid": true,
+                      "state": "VALID"
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Initial commit",
+                    "message": "Initial commit\n\nCreated from https://vercel.com/new",
+                    "committedDate": "2024-09-10T14:37:21Z",
+                    "authoredDate": "2024-09-10T14:37:21Z",
+                    "url": "https://github.com/jackwilson323/nextjs-boilerplate-2024-09-10/commit/e36a21d2ab3eb03218089fe92617195ebe79efe0",
+                    "additions": 5340,
+                    "deletions": 0,
+                    "changedFiles": 15,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "name": "nextjs-boilerplate-2023-09-18",
+          "nameWithOwner": "jackwilson323/nextjs-boilerplate-2023-09-18",
+          "url": "https://github.com/jackwilson323/nextjs-boilerplate-2023-09-18",
+          "primaryLanguage": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          },
+          "defaultBranchRef": {
+            "target": {
+              "history": {
+                "nodes": [
+                  {
+                    "messageHeadline": "Merge pull request #1 from jw-vercel/update-page.txt",
+                    "message": "Merge pull request #1 from jw-vercel/update-page.txt\n\nUpdate app/page.txt",
+                    "committedDate": "2023-09-18T10:39:06Z",
+                    "authoredDate": "2023-09-18T10:39:06Z",
+                    "url": "https://github.com/jackwilson323/nextjs-boilerplate-2023-09-18/commit/1f0e54a9b8296b7ed5f559fa5e99682f5ad61e56",
+                    "additions": 1,
+                    "deletions": 1,
+                    "changedFiles": 1,
+                    "signature": {
+                      "isValid": true,
+                      "state": "VALID"
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 1,
+                      "nodes": [
+                        {
+                          "number": 1,
+                          "title": "Update app/page.txt",
+                          "url": "https://github.com/jackwilson323/nextjs-boilerplate-2023-09-18/pull/1"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "messageHeadline": "Update app/page.txt",
+                    "message": "Update app/page.txt",
+                    "committedDate": "2023-09-18T10:10:22Z",
+                    "authoredDate": "2023-09-18T10:10:22Z",
+                    "url": "https://github.com/jackwilson323/nextjs-boilerplate-2023-09-18/commit/995c19c0351f414063a82afbe6f7f9880c98d30d",
+                    "additions": 1,
+                    "deletions": 1,
+                    "changedFiles": 1,
+                    "signature": {
+                      "isValid": true,
+                      "state": "VALID"
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 1,
+                      "nodes": [
+                        {
+                          "number": 1,
+                          "title": "Update app/page.txt",
+                          "url": "https://github.com/jackwilson323/nextjs-boilerplate-2023-09-18/pull/1"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "messageHeadline": "Initial commit",
+                    "message": "Initial commit\n\nCreated from https://vercel.com/new",
+                    "committedDate": "2023-09-18T10:07:39Z",
+                    "authoredDate": "2023-09-18T10:07:39Z",
+                    "url": "https://github.com/jackwilson323/nextjs-boilerplate-2023-09-18/commit/08f6e7a745cd15531aaa2bd66f56a8e4b4600795",
+                    "additions": 4310,
+                    "deletions": 0,
+                    "changedFiles": 15,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "name": "nextjs-blog",
+          "nameWithOwner": "jackwilson323/nextjs-blog",
+          "url": "https://github.com/jackwilson323/nextjs-blog",
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "defaultBranchRef": {
+            "target": {
+              "history": {
+                "nodes": [
+                  {
+                    "messageHeadline": "add vercel.json",
+                    "message": "add vercel.json",
+                    "committedDate": "2023-09-26T08:55:19Z",
+                    "authoredDate": "2023-09-26T08:55:19Z",
+                    "url": "https://github.com/jackwilson323/nextjs-blog/commit/e6ae77f97ca12af9eb3efd7d0f0a76ce8fc49ead",
+                    "additions": 8,
+                    "deletions": 0,
+                    "changedFiles": 1,
+                    "signature": {
+                      "isValid": true,
+                      "state": "VALID"
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "init",
+                    "message": "init",
+                    "committedDate": "2023-04-04T13:05:49Z",
+                    "authoredDate": "2023-04-04T13:05:49Z",
+                    "url": "https://github.com/jackwilson323/nextjs-blog/commit/66d9b021ab69108b718c420035c14fd3f309cef7",
+                    "additions": 2102,
+                    "deletions": 0,
+                    "changedFiles": 18,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sponsors": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "sponsoring": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "sponsorshipsAsSponsor": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "sponsorshipsAsMaintainer": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "totalCommitComments": {
+      "totalCount": 0
+    },
+    "totalGistComments": {
+      "totalCount": 0
+    },
+    "totalIssueComments": {
+      "totalCount": 6
+    },
+    "totalDiscussionComments": {
+      "totalCount": 0
+    },
+    "pinnedItems": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "publicKeys": {
+      "totalCount": 1,
+      "nodes": [
+        {
+          "id": "PK_kwDOB7LxPM4E6fnE",
+          "key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIM5jQoO9bGoOuEzETsXcXWzOWykTM4er9AJF4TiGbqM6",
+          "fingerprint": "SHA256:4fZaWfmXZAkDY4u5sEaaCtnDBWc4z30U/u1Ejm8JUOk",
+          "createdAt": null
+        }
+      ]
+    }
+  },
+  "repo_features": [
+    {
+      "id": "R_kgDON672Qg",
+      "name": "nextjs-boilerplate-2025-02-17",
+      "nameWithOwner": "jackwilson323/nextjs-boilerplate-2025-02-17",
+      "description": null,
+      "url": "https://github.com/jackwilson323/nextjs-boilerplate-2025-02-17",
+      "createdAt": "2025-02-17T13:11:36Z",
+      "updatedAt": "2025-02-17T13:12:00Z",
+      "pushedAt": "2025-03-21T13:07:29Z",
+      "isPrivate": false,
+      "isFork": false,
+      "stargazerCount": 0,
+      "forkCount": 1,
+      "isArchived": false,
+      "isDisabled": false,
+      "isEmpty": false,
+      "isMirror": false,
+      "isTemplate": false,
+      "hasIssuesEnabled": true,
+      "hasProjectsEnabled": true,
+      "hasWikiEnabled": true,
+      "hasDiscussionsEnabled": false,
+      "visibility": "PUBLIC",
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": {
+        "totalCount": 3,
+        "totalSize": 5980,
+        "edges": [
+          {
+            "size": 345,
+            "node": {
+              "name": "CSS",
+              "color": "#663399"
+            }
+          },
+          {
+            "size": 5107,
+            "node": {
+              "name": "TypeScript",
+              "color": "#3178c6"
+            }
+          },
+          {
+            "size": 528,
+            "node": {
+              "name": "JavaScript",
+              "color": "#f1e05a"
+            }
+          }
+        ]
+      },
+      "repositoryTopics": {
+        "nodes": []
+      },
+      "watchers": {
+        "totalCount": 1
+      },
+      "releases": {
+        "totalCount": 0
+      },
+      "deployments": {
+        "totalCount": 2
+      },
+      "vulnerabilityAlerts": {
+        "totalCount": 0
+      },
+      "fundingLinks": [],
+      "_popularity_score": 3,
+      "recency_months": 7.266666666666667,
+      "recency_boost": 0.12096774193548389,
+      "owner_boost": 1,
+      "desc_len_norm": 0.0,
+      "popularity_extra": 3,
+      "stars": 0,
+      "forks": 1,
+      "score": 0.5721172383743144
+    },
+    {
+      "id": "R_kgDOMvnNAw",
+      "name": "nextjs-boilerplate-2024-09-10",
+      "nameWithOwner": "jackwilson323/nextjs-boilerplate-2024-09-10",
+      "description": null,
+      "url": "https://github.com/jackwilson323/nextjs-boilerplate-2024-09-10",
+      "createdAt": "2024-09-10T14:37:13Z",
+      "updatedAt": "2024-09-10T14:57:58Z",
+      "pushedAt": "2024-09-10T14:46:05Z",
+      "isPrivate": false,
+      "isFork": false,
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "isArchived": false,
+      "isDisabled": false,
+      "isEmpty": false,
+      "isMirror": false,
+      "isTemplate": false,
+      "hasIssuesEnabled": true,
+      "hasProjectsEnabled": true,
+      "hasWikiEnabled": false,
+      "hasDiscussionsEnabled": false,
+      "visibility": "PUBLIC",
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": {
+        "totalCount": 3,
+        "totalSize": 5801,
+        "edges": [
+          {
+            "size": 413,
+            "node": {
+              "name": "CSS",
+              "color": "#663399"
+            }
+          },
+          {
+            "size": 5161,
+            "node": {
+              "name": "TypeScript",
+              "color": "#3178c6"
+            }
+          },
+          {
+            "size": 227,
+            "node": {
+              "name": "JavaScript",
+              "color": "#f1e05a"
+            }
+          }
+        ]
+      },
+      "repositoryTopics": {
+        "nodes": []
+      },
+      "watchers": {
+        "totalCount": 1
+      },
+      "releases": {
+        "totalCount": 0
+      },
+      "deployments": {
+        "totalCount": 6
+      },
+      "vulnerabilityAlerts": {
+        "totalCount": 0
+      },
+      "fundingLinks": [],
+      "_popularity_score": 1,
+      "recency_months": 12.6,
+      "recency_boost": 0.07352941176470588,
+      "owner_boost": 1,
+      "desc_len_norm": 0.0,
+      "popularity_extra": 1,
+      "stars": 0,
+      "forks": 0,
+      "score": 0.26102941176470584
+    },
+    {
+      "id": "R_kgDOKU-bNw",
+      "name": "nextjs-boilerplate-2023-09-18",
+      "nameWithOwner": "jackwilson323/nextjs-boilerplate-2023-09-18",
+      "description": null,
+      "url": "https://github.com/jackwilson323/nextjs-boilerplate-2023-09-18",
+      "createdAt": "2023-09-18T10:07:30Z",
+      "updatedAt": "2023-10-24T09:37:06Z",
+      "pushedAt": "2023-11-22T13:29:28Z",
+      "isPrivate": false,
+      "isFork": false,
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "isArchived": false,
+      "isDisabled": false,
+      "isEmpty": false,
+      "isMirror": false,
+      "isTemplate": false,
+      "hasIssuesEnabled": true,
+      "hasProjectsEnabled": true,
+      "hasWikiEnabled": false,
+      "hasDiscussionsEnabled": false,
+      "visibility": "PUBLIC",
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": {
+        "totalCount": 3,
+        "totalSize": 7453,
+        "edges": [
+          {
+            "size": 538,
+            "node": {
+              "name": "CSS",
+              "color": "#663399"
+            }
+          },
+          {
+            "size": 6741,
+            "node": {
+              "name": "TypeScript",
+              "color": "#3178c6"
+            }
+          },
+          {
+            "size": 174,
+            "node": {
+              "name": "JavaScript",
+              "color": "#f1e05a"
+            }
+          }
+        ]
+      },
+      "repositoryTopics": {
+        "nodes": []
+      },
+      "watchers": {
+        "totalCount": 1
+      },
+      "releases": {
+        "totalCount": 0
+      },
+      "deployments": {
+        "totalCount": 9
+      },
+      "vulnerabilityAlerts": {
+        "totalCount": 0
+      },
+      "fundingLinks": [],
+      "_popularity_score": 1,
+      "recency_months": 23.366666666666667,
+      "recency_boost": 0.04103967168262654,
+      "owner_boost": 1,
+      "desc_len_norm": 0.0,
+      "popularity_extra": 1,
+      "stars": 0,
+      "forks": 0,
+      "score": 0.25615595075239395
+    },
+    {
+      "id": "R_kgDOJSmK0w",
+      "name": "nextjs-blog",
+      "nameWithOwner": "jackwilson323/nextjs-blog",
+      "description": null,
+      "url": "https://github.com/jackwilson323/nextjs-blog",
+      "createdAt": "2023-04-04T13:04:38Z",
+      "updatedAt": "2023-04-18T14:38:53Z",
+      "pushedAt": "2023-09-26T08:59:34Z",
+      "isPrivate": false,
+      "isFork": false,
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "isArchived": false,
+      "isDisabled": false,
+      "isEmpty": false,
+      "isMirror": false,
+      "isTemplate": false,
+      "hasIssuesEnabled": true,
+      "hasProjectsEnabled": true,
+      "hasWikiEnabled": false,
+      "hasDiscussionsEnabled": false,
+      "visibility": "PUBLIC",
+      "primaryLanguage": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "languages": {
+        "totalCount": 2,
+        "totalSize": 8034,
+        "edges": [
+          {
+            "size": 6814,
+            "node": {
+              "name": "JavaScript",
+              "color": "#f1e05a"
+            }
+          },
+          {
+            "size": 1220,
+            "node": {
+              "name": "CSS",
+              "color": "#663399"
+            }
+          }
+        ]
+      },
+      "repositoryTopics": {
+        "nodes": []
+      },
+      "watchers": {
+        "totalCount": 1
+      },
+      "releases": {
+        "totalCount": 0
+      },
+      "deployments": {
+        "totalCount": 14
+      },
+      "vulnerabilityAlerts": {
+        "totalCount": 0
+      },
+      "fundingLinks": [],
+      "_popularity_score": 1,
+      "recency_months": 29.633333333333333,
+      "recency_boost": 0.03264417845484222,
+      "owner_boost": 1,
+      "desc_len_norm": 0.0,
+      "popularity_extra": 1,
+      "stars": 0,
+      "forks": 0,
+      "score": 0.25489662676822633
+    },
+    {
+      "id": "R_kgDOOxcohQ",
+      "name": "nextjs-boilerplate-2025-05-27",
+      "nameWithOwner": "jackwilson323/nextjs-boilerplate-2025-05-27",
+      "description": null,
+      "url": "https://github.com/jackwilson323/nextjs-boilerplate-2025-05-27",
+      "createdAt": "2025-05-27T14:24:02Z",
+      "updatedAt": "2025-05-27T14:25:15Z",
+      "pushedAt": "2025-05-27T14:24:10Z",
+      "isPrivate": false,
+      "isFork": false,
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "isArchived": false,
+      "isDisabled": false,
+      "isEmpty": false,
+      "isMirror": false,
+      "isTemplate": false,
+      "hasIssuesEnabled": true,
+      "hasProjectsEnabled": true,
+      "hasWikiEnabled": false,
+      "hasDiscussionsEnabled": false,
+      "visibility": "PUBLIC",
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": {
+        "totalCount": 3,
+        "totalSize": 5473,
+        "edges": [
+          {
+            "size": 488,
+            "node": {
+              "name": "CSS",
+              "color": "#663399"
+            }
+          },
+          {
+            "size": 4904,
+            "node": {
+              "name": "TypeScript",
+              "color": "#3178c6"
+            }
+          },
+          {
+            "size": 81,
+            "node": {
+              "name": "JavaScript",
+              "color": "#f1e05a"
+            }
+          }
+        ]
+      },
+      "repositoryTopics": {
+        "nodes": []
+      },
+      "watchers": {
+        "totalCount": 0
+      },
+      "releases": {
+        "totalCount": 0
+      },
+      "deployments": {
+        "totalCount": 1
+      },
+      "vulnerabilityAlerts": {
+        "totalCount": 0
+      },
+      "fundingLinks": [],
+      "_popularity_score": 0,
+      "recency_months": 3.966666666666667,
+      "recency_boost": 0.20134228187919462,
+      "owner_boost": 1,
+      "desc_len_norm": 0.0,
+      "popularity_extra": 0,
+      "stars": 0,
+      "forks": 0,
+      "score": 0.18020134228187917
+    }
+  ],
+  "user_features": {
+    "collaboration_index": 0.4,
+    "work_rhythm_cv": 0.5,
+    "focus_hhi": 0.5134630437608908,
+    "stability_score": 0.8,
+    "communication_rate": 0.75,
+    "lang_shares": {
+      "CSS": 0.09175040469136557,
+      "TypeScript": 0.669283161784918,
+      "JavaScript": 0.23896643352371644
+    },
+    "total_commits": 15,
+    "total_prs": 8,
+    "total_reviews": 2,
+    "total_issues": 0,
+    "total_issue_comments": 6
+  },
+  "labels": {
+    "top_projects": [
+      "nextjs-boilerplate-2025-02-17",
+      "nextjs-boilerplate-2024-09-10",
+      "nextjs-boilerplate-2023-09-18",
+      "nextjs-blog",
+      "nextjs-boilerplate-2025-05-27"
+    ],
+    "skills": [
+      "TypeScript",
+      "JavaScript",
+      "CSS"
+    ],
+    "behavior_profile": {
+      "collaboration_style": "maintainer",
+      "work_rhythm": "sporadic",
+      "focus": "specialist",
+      "stability": "long-term projects",
+      "communication": "high PR/issue engagement"
+    }
+  }
+}

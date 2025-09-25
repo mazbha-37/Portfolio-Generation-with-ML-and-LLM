@@ -1,0 +1,93 @@
+{
+  "name": "Jeffrey Zutt",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/248906?u=1f676218eed91a43cc36e8896e2116b4d318f7dc&v=4",
+  "headline": "Jeffrey-Zutt - Developer specializing in Python",
+  "summary": "Jeffrey Zutt is a specialist developer with 4 commits and 14 followers.",
+  "location": "Amsterdam",
+  "websiteUrl": "http://www.jeffreyzutt.nl",
+  "skills": [
+    "Python"
+  ],
+  "strengths": [
+    "Strong in Python"
+  ],
+  "behavior_profile": {
+    "focus": "specialist",
+    "collaboration_style": "maintainer",
+    "work_rhythm": "sporadic",
+    "stability": "long-term projects",
+    "communication": "high PR/issue engagement"
+  },
+  "top_projects": [
+    {
+      "name": "graphql-codegen-faker-fixtures",
+      "url": "https://github.com/Jeffrey-Zutt/graphql-codegen-faker-fixtures",
+      "tech": [
+        "JavaScript",
+        "TypeScript",
+        "Shell"
+      ],
+      "highlights": [
+        "4 stars, updated 13.6 months ago"
+      ],
+      "impact": "Popular repo with 4 stars",
+      "stars": 4,
+      "role": "owner",
+      "timeline": "2023-07-11 to 2024-08-13",
+      "commits": 0,
+      "forks": 1,
+      "description": "Generate Faker fixtures for your GraphQL Fragments using GraphQL codegen",
+      "primaryLanguage": "TypeScript"
+    },
+    {
+      "name": "mach-composer-plugin-vercel",
+      "url": "https://github.com/Jeffrey-Zutt/mach-composer-plugin-vercel",
+      "tech": [
+        "Go"
+      ],
+      "highlights": [
+        "6 stars, updated 4.6 months ago"
+      ],
+      "impact": "Popular repo with 6 stars",
+      "stars": 6,
+      "role": "owner",
+      "timeline": "2022-12-02 to 2025-05-09",
+      "commits": 4,
+      "forks": 1,
+      "description": "Vercel plugin for Mach Composer",
+      "primaryLanguage": "Go"
+    },
+    {
+      "name": "amsterdam-react-final-form",
+      "url": "https://github.com/Jeffrey-Zutt/amsterdam-react-final-form",
+      "tech": [
+        "JavaScript",
+        "HTML",
+        "TypeScript"
+      ],
+      "highlights": [
+        "0 stars, updated 58.3 months ago"
+      ],
+      "impact": "Popular repo with 0 stars",
+      "stars": 0,
+      "role": "owner",
+      "timeline": "2020-04-28 to 2020-12-08",
+      "commits": 0,
+      "forks": 0,
+      "description": null,
+      "primaryLanguage": "TypeScript"
+    }
+  ],
+  "total_stats": {
+    "followers": 14,
+    "total_stars": 10,
+    "total_forks": 2,
+    "total_commits": 4,
+    "total_pr_reviews": 0,
+    "total_issues_solved": 32
+  },
+  "meta": {
+    "github_username": "Jeffrey-Zutt",
+    "generated_at": "2025-09-24T13:12:35.628948"
+  }
+}

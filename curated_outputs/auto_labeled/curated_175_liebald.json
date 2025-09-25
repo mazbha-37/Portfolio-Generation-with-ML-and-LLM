@@ -1,0 +1,4124 @@
+{
+  "user_data": {
+    "login": "liebald",
+    "name": "Benjamin Liebald",
+    "email": "",
+    "bio": "VP Eng @harveyai, formerly @figma, @google, @youtube, @BranchIntl",
+    "company": "@HarveyAI",
+    "location": "San Francisco, United States",
+    "websiteUrl": "http://www.benliebald.com",
+    "twitterUsername": "benjaminliebald",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/829322?v=4",
+    "url": "https://github.com/liebald",
+    "createdAt": "2011-06-04T12:56:43Z",
+    "updatedAt": "2025-05-26T16:48:06Z",
+    "followers": {
+      "totalCount": 8,
+      "nodes": [
+        {
+          "login": "stutipandey20",
+          "name": "Stuti Pandey",
+          "email": "",
+          "bio": "I am a graduate student at Arizona State University, majoring in Information Technology, graduating in May'25.",
+          "company": "Ex- Walmart ",
+          "location": "USA",
+          "websiteUrl": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/52338472?u=bbfc35ab7cf4e983a387cadabea47079cf4e5fa8&v=4",
+          "url": "https://github.com/stutipandey20",
+          "createdAt": "2019-06-29T02:25:24Z",
+          "updatedAt": "2025-05-26T02:17:48Z",
+          "followers": {
+            "totalCount": 6
+          },
+          "following": {
+            "totalCount": 26
+          }
+        },
+        {
+          "login": "standardgalactic",
+          "name": "Cogito Ergo Sum",
+          "email": "",
+          "bio": "  \r\nStandard Galactic Alphabet",
+          "company": "Xanadu",
+          "location": "Canada",
+          "websiteUrl": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/43516554?u=0742b59e476f52f7c2e298c5954afcc50b5b7738&v=4",
+          "url": "https://github.com/standardgalactic",
+          "createdAt": "2018-09-23T12:40:35Z",
+          "updatedAt": "2025-06-15T19:57:58Z",
+          "followers": {
+            "totalCount": 9158
+          },
+          "following": {
+            "totalCount": 503101
+          }
+        },
+        {
+          "login": "OfficialCodeVoyage",
+          "name": "Pavlo Bondarenko",
+          "email": "",
+          "bio": "Product Manager / Software Engineer / Cloud Engineer / IT Enthusiast ",
+          "company": null,
+          "location": "Denver, CO",
+          "websiteUrl": "https://www.pavlobondarenko.net/",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/72575602?u=2847049c39542b42c79465c099c0e2eee6e9acb2&v=4",
+          "url": "https://github.com/OfficialCodeVoyage",
+          "createdAt": "2020-10-08T18:59:10Z",
+          "updatedAt": "2025-06-02T12:14:51Z",
+          "followers": {
+            "totalCount": 7285
+          },
+          "following": {
+            "totalCount": 955894
+          }
+        },
+        {
+          "login": "yannnnnnnnnnnni",
+          "name": "yanni giannaros",
+          "email": "",
+          "bio": "",
+          "company": null,
+          "location": "san francisco, ca",
+          "websiteUrl": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/149630313?u=1b991bb01123b2dd6811e00dccc222c6ab9390f0&v=4",
+          "url": "https://github.com/yannnnnnnnnnnni",
+          "createdAt": "2023-11-01T21:50:49Z",
+          "updatedAt": "2024-09-24T23:28:39Z",
+          "followers": {
+            "totalCount": 0
+          },
+          "following": {
+            "totalCount": 22
+          }
+        },
+        {
+          "login": "devanandp",
+          "name": null,
+          "email": "",
+          "bio": null,
+          "company": null,
+          "location": null,
+          "websiteUrl": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/24209814?u=2d9373c5d9357846fe4bce6ae7e9fa280df0c5b9&v=4",
+          "url": "https://github.com/devanandp",
+          "createdAt": "2016-11-27T17:00:03Z",
+          "updatedAt": "2025-06-03T11:46:21Z",
+          "followers": {
+            "totalCount": 2
+          },
+          "following": {
+            "totalCount": 17
+          }
+        },
+        {
+          "login": "nileshtrivedi",
+          "name": "Nilesh",
+          "email": "",
+          "bio": "",
+          "company": "Snowmountain AI",
+          "location": "Bengaluru, India",
+          "websiteUrl": "https://nilesh.trivedi.link/",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/19304?u=74ef22c0df91615618f610e0d08986c239e96fea&v=4",
+          "url": "https://github.com/nileshtrivedi",
+          "createdAt": "2008-08-02T00:14:10Z",
+          "updatedAt": "2025-06-04T08:43:55Z",
+          "followers": {
+            "totalCount": 257
+          },
+          "following": {
+            "totalCount": 196
+          }
+        },
+        {
+          "login": "raymondrouf",
+          "name": null,
+          "email": "",
+          "bio": null,
+          "company": null,
+          "location": null,
+          "websiteUrl": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/10967007?v=4",
+          "url": "https://github.com/raymondrouf",
+          "createdAt": "2015-02-11T22:23:30Z",
+          "updatedAt": "2022-01-06T16:22:16Z",
+          "followers": {
+            "totalCount": 2
+          },
+          "following": {
+            "totalCount": 24
+          }
+        },
+        {
+          "login": "Brentophillips",
+          "name": "Brent Phillips",
+          "email": "",
+          "bio": "Organizer and Project Manager: Humanitarian AI Meetup groups, producer of the Humanitarian AI Today podcast series and former UN staffer.",
+          "company": "Humanitarian AI",
+          "location": "Cambridge",
+          "websiteUrl": "http://linkedin.com/in/brentophillips",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/12879657?u=4b469142eff7d4eb4e36c1be78050b8b8e8aba28&v=4",
+          "url": "https://github.com/Brentophillips",
+          "createdAt": "2015-06-14T06:42:51Z",
+          "updatedAt": "2025-04-16T01:07:29Z",
+          "followers": {
+            "totalCount": 12
+          },
+          "following": {
+            "totalCount": 63
+          }
+        }
+      ]
+    },
+    "following": {
+      "totalCount": 1,
+      "nodes": [
+        {
+          "login": "miguelgrinberg",
+          "name": "Miguel Grinberg",
+          "email": "",
+          "bio": "",
+          "company": "Elastic",
+          "location": "Ireland",
+          "websiteUrl": "https://blog.miguelgrinberg.com",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/2715854?v=4",
+          "url": "https://github.com/miguelgrinberg",
+          "createdAt": "2012-11-03T16:29:31Z",
+          "updatedAt": "2025-05-22T00:29:46Z",
+          "followers": {
+            "totalCount": 12703
+          },
+          "following": {
+            "totalCount": 0
+          }
+        }
+      ]
+    },
+    "pronouns": "he/him",
+    "socialAccounts": {
+      "totalCount": 1,
+      "nodes": [
+        {
+          "displayName": "@benjaminliebald",
+          "provider": "TWITTER",
+          "url": "https://twitter.com/benjaminliebald"
+        }
+      ]
+    },
+    "status": null,
+    "databaseId": 829322,
+    "resourcePath": "/liebald",
+    "anyPinnableItems": true,
+    "repositories": {
+      "totalCount": 3,
+      "nodes": [
+        {
+          "id": "R_kgDOLayA_g",
+          "name": "local-llm-crash-course",
+          "nameWithOwner": "liebald/local-llm-crash-course",
+          "description": null,
+          "url": "https://github.com/liebald/local-llm-crash-course",
+          "createdAt": "2024-03-02T20:28:23Z",
+          "updatedAt": "2024-03-02T20:28:28Z",
+          "pushedAt": "2024-03-02T20:28:24Z",
+          "isPrivate": false,
+          "isFork": false,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "isArchived": false,
+          "isDisabled": false,
+          "isEmpty": false,
+          "isMirror": false,
+          "isTemplate": false,
+          "hasIssuesEnabled": true,
+          "hasProjectsEnabled": true,
+          "hasWikiEnabled": true,
+          "hasDiscussionsEnabled": false,
+          "visibility": "PUBLIC",
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "languages": {
+            "totalCount": 1,
+            "totalSize": 10612,
+            "edges": [
+              {
+                "size": 10612,
+                "node": {
+                  "name": "Python",
+                  "color": "#3572A5"
+                }
+              }
+            ]
+          },
+          "repositoryTopics": {
+            "nodes": []
+          },
+          "watchers": {
+            "totalCount": 1
+          },
+          "releases": {
+            "totalCount": 0
+          },
+          "deployments": {
+            "totalCount": 0
+          },
+          "vulnerabilityAlerts": {
+            "totalCount": 0
+          },
+          "fundingLinks": [],
+          "_popularity_score": 1
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnk3OTE3NzE0OQ==",
+          "name": "liebald.github.io",
+          "nameWithOwner": "liebald/liebald.github.io",
+          "description": "GH Pages repo",
+          "url": "https://github.com/liebald/liebald.github.io",
+          "createdAt": "2017-01-17T01:50:39Z",
+          "updatedAt": "2018-06-11T17:16:44Z",
+          "pushedAt": "2018-06-11T17:16:43Z",
+          "isPrivate": false,
+          "isFork": false,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "isArchived": false,
+          "isDisabled": false,
+          "isEmpty": false,
+          "isMirror": false,
+          "isTemplate": false,
+          "hasIssuesEnabled": true,
+          "hasProjectsEnabled": true,
+          "hasWikiEnabled": true,
+          "hasDiscussionsEnabled": false,
+          "visibility": "PUBLIC",
+          "primaryLanguage": {
+            "name": "HTML",
+            "color": "#e34c26"
+          },
+          "languages": {
+            "totalCount": 2,
+            "totalSize": 3183,
+            "edges": [
+              {
+                "size": 2696,
+                "node": {
+                  "name": "HTML",
+                  "color": "#e34c26"
+                }
+              },
+              {
+                "size": 487,
+                "node": {
+                  "name": "CSS",
+                  "color": "#663399"
+                }
+              }
+            ]
+          },
+          "repositoryTopics": {
+            "nodes": []
+          },
+          "watchers": {
+            "totalCount": 1
+          },
+          "releases": {
+            "totalCount": 0
+          },
+          "deployments": {
+            "totalCount": 16
+          },
+          "vulnerabilityAlerts": {
+            "totalCount": 0
+          },
+          "fundingLinks": [],
+          "_popularity_score": 1
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkyMDE3MzkwNg==",
+          "name": "imagetools",
+          "nameWithOwner": "liebald/imagetools",
+          "description": "Command line tools and python modules for manipulating folders of images. Basically a bunch of handy scripts that I wrote over time for my own needs.",
+          "url": "https://github.com/liebald/imagetools",
+          "createdAt": "2014-05-26T04:24:48Z",
+          "updatedAt": "2014-06-16T05:37:45Z",
+          "pushedAt": "2014-06-16T05:37:44Z",
+          "isPrivate": false,
+          "isFork": false,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "isArchived": false,
+          "isDisabled": false,
+          "isEmpty": false,
+          "isMirror": false,
+          "isTemplate": false,
+          "hasIssuesEnabled": true,
+          "hasProjectsEnabled": true,
+          "hasWikiEnabled": true,
+          "hasDiscussionsEnabled": false,
+          "visibility": "PUBLIC",
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "languages": {
+            "totalCount": 1,
+            "totalSize": 15651,
+            "edges": [
+              {
+                "size": 15651,
+                "node": {
+                  "name": "Python",
+                  "color": "#3572A5"
+                }
+              }
+            ]
+          },
+          "repositoryTopics": {
+            "nodes": []
+          },
+          "watchers": {
+            "totalCount": 1
+          },
+          "releases": {
+            "totalCount": 0
+          },
+          "deployments": {
+            "totalCount": 0
+          },
+          "vulnerabilityAlerts": {
+            "totalCount": 0
+          },
+          "fundingLinks": [],
+          "_popularity_score": 1
+        }
+      ]
+    },
+    "forkedRepositories": {
+      "totalCount": 4,
+      "nodes": [
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkzNzIwMzI1ODc=",
+          "name": "minimal",
+          "nameWithOwner": "liebald/minimal",
+          "description": "Personal blog theme powered by Hugo",
+          "url": "https://github.com/liebald/minimal",
+          "createdAt": "2021-05-29T17:26:08Z",
+          "updatedAt": "2021-05-31T22:24:26Z",
+          "pushedAt": "2021-05-31T22:24:24Z",
+          "isPrivate": false,
+          "isFork": true,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "HTML",
+            "color": "#e34c26"
+          },
+          "parent": {
+            "nameWithOwner": "calintat/minimal",
+            "url": "https://github.com/calintat/minimal",
+            "owner": {
+              "login": "calintat"
+            },
+            "stargazerCount": 402,
+            "forkCount": 221
+          },
+          "_popularity_score": 0
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnk3MjY3Nzc3NA==",
+          "name": "flask",
+          "nameWithOwner": "liebald/flask",
+          "description": "A microframework based on Werkzeug, Jinja2 and good intentions",
+          "url": "https://github.com/liebald/flask",
+          "createdAt": "2016-11-02T20:17:50Z",
+          "updatedAt": "2018-08-02T21:17:40Z",
+          "pushedAt": "2017-04-30T15:20:49Z",
+          "isPrivate": false,
+          "isFork": true,
+          "stargazerCount": 1,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "parent": {
+            "nameWithOwner": "pallets/flask",
+            "url": "https://github.com/pallets/flask",
+            "owner": {
+              "login": "pallets"
+            },
+            "stargazerCount": 69756,
+            "forkCount": 16473
+          },
+          "_popularity_score": 1
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnk0OTc0NzU4NQ==",
+          "name": "blog",
+          "nameWithOwner": "liebald/blog",
+          "description": "Roon theme for Jekyll",
+          "url": "https://github.com/liebald/blog",
+          "createdAt": "2016-01-15T22:05:04Z",
+          "updatedAt": "2016-01-15T22:05:30Z",
+          "pushedAt": "2016-01-15T22:49:12Z",
+          "isPrivate": false,
+          "isFork": true,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "CSS",
+            "color": "#663399"
+          },
+          "parent": {
+            "nameWithOwner": "vormwald/joon",
+            "url": "https://github.com/vormwald/joon",
+            "owner": {
+              "login": "vormwald"
+            },
+            "stargazerCount": 38,
+            "forkCount": 30
+          },
+          "_popularity_score": 0
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnk0ODg1NTE2Ng==",
+          "name": "react-shortcuts",
+          "nameWithOwner": "liebald/react-shortcuts",
+          "description": "Manage keyboard shortcuts from one place",
+          "url": "https://github.com/liebald/react-shortcuts",
+          "createdAt": "2015-12-31T16:20:18Z",
+          "updatedAt": "2015-12-31T16:20:19Z",
+          "pushedAt": "2015-12-31T16:21:11Z",
+          "isPrivate": false,
+          "isFork": true,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "CoffeeScript",
+            "color": "#244776"
+          },
+          "parent": {
+            "nameWithOwner": "avocode/react-shortcuts",
+            "url": "https://github.com/avocode/react-shortcuts",
+            "owner": {
+              "login": "avocode"
+            },
+            "stargazerCount": 329,
+            "forkCount": 37
+          },
+          "_popularity_score": 0
+        }
+      ]
+    },
+    "starredRepositories": {
+      "totalCount": 1,
+      "nodes": [
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkxNjY2MjA5NA==",
+          "name": "Flask-SocketIO",
+          "nameWithOwner": "miguelgrinberg/Flask-SocketIO",
+          "owner": {
+            "login": "miguelgrinberg"
+          },
+          "description": "Socket.IO integration for Flask applications.",
+          "url": "https://github.com/miguelgrinberg/Flask-SocketIO",
+          "stargazerCount": 5460,
+          "forkCount": 900,
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "createdAt": "2014-02-09T07:22:50Z",
+          "updatedAt": "2025-06-12T04:56:48Z",
+          "isPrivate": false,
+          "isFork": false
+        }
+      ]
+    },
+    "watching": {
+      "totalCount": 7,
+      "nodes": [
+        {
+          "id": "R_kgDOMnjrhg",
+          "name": "biglaw-bench",
+          "nameWithOwner": "harveyai/biglaw-bench",
+          "owner": {
+            "login": "harveyai"
+          },
+          "description": null,
+          "url": "https://github.com/harveyai/biglaw-bench",
+          "stargazerCount": 72,
+          "forkCount": 8,
+          "primaryLanguage": null,
+          "createdAt": "2024-08-24T00:39:48Z",
+          "updatedAt": "2025-06-13T19:22:20Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "R_kgDOLayA_g",
+          "name": "local-llm-crash-course",
+          "nameWithOwner": "liebald/local-llm-crash-course",
+          "owner": {
+            "login": "liebald"
+          },
+          "description": null,
+          "url": "https://github.com/liebald/local-llm-crash-course",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "createdAt": "2024-03-02T20:28:23Z",
+          "updatedAt": "2024-03-02T20:28:28Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnk3OTE3NzE0OQ==",
+          "name": "liebald.github.io",
+          "nameWithOwner": "liebald/liebald.github.io",
+          "owner": {
+            "login": "liebald"
+          },
+          "description": "GH Pages repo",
+          "url": "https://github.com/liebald/liebald.github.io",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "HTML",
+            "color": "#e34c26"
+          },
+          "createdAt": "2017-01-17T01:50:39Z",
+          "updatedAt": "2018-06-11T17:16:44Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnk3MjY3Nzc3NA==",
+          "name": "flask",
+          "nameWithOwner": "liebald/flask",
+          "owner": {
+            "login": "liebald"
+          },
+          "description": "A microframework based on Werkzeug, Jinja2 and good intentions",
+          "url": "https://github.com/liebald/flask",
+          "stargazerCount": 1,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "createdAt": "2016-11-02T20:17:50Z",
+          "updatedAt": "2018-08-02T21:17:40Z",
+          "isPrivate": false,
+          "isFork": true
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnk0OTc0NzU4NQ==",
+          "name": "blog",
+          "nameWithOwner": "liebald/blog",
+          "owner": {
+            "login": "liebald"
+          },
+          "description": "Roon theme for Jekyll",
+          "url": "https://github.com/liebald/blog",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "CSS",
+            "color": "#663399"
+          },
+          "createdAt": "2016-01-15T22:05:04Z",
+          "updatedAt": "2016-01-15T22:05:30Z",
+          "isPrivate": false,
+          "isFork": true
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnk0ODg1NTE2Ng==",
+          "name": "react-shortcuts",
+          "nameWithOwner": "liebald/react-shortcuts",
+          "owner": {
+            "login": "liebald"
+          },
+          "description": "Manage keyboard shortcuts from one place",
+          "url": "https://github.com/liebald/react-shortcuts",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "CoffeeScript",
+            "color": "#244776"
+          },
+          "createdAt": "2015-12-31T16:20:18Z",
+          "updatedAt": "2015-12-31T16:20:19Z",
+          "isPrivate": false,
+          "isFork": true
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkyMDE3MzkwNg==",
+          "name": "imagetools",
+          "nameWithOwner": "liebald/imagetools",
+          "owner": {
+            "login": "liebald"
+          },
+          "description": "Command line tools and python modules for manipulating folders of images. Basically a bunch of handy scripts that I wrote over time for my own needs.",
+          "url": "https://github.com/liebald/imagetools",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "createdAt": "2014-05-26T04:24:48Z",
+          "updatedAt": "2014-06-16T05:37:45Z",
+          "isPrivate": false,
+          "isFork": false
+        }
+      ]
+    },
+    "gists": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "issues": {
+      "totalCount": 4,
+      "nodes": [
+        {
+          "id": "MDU6SXNzdWUyNjAwNDU0OTg=",
+          "number": 6,
+          "title": "paging doesn't work with custom types in ordering",
+          "url": "https://github.com/djrobstep/sqlakeyset/issues/6",
+          "createdAt": "2017-09-23T23:28:53Z",
+          "updatedAt": "2020-07-17T03:45:30Z",
+          "state": "CLOSED",
+          "stateReason": "COMPLETED",
+          "closed": true,
+          "closedAt": "2020-07-17T03:45:30Z",
+          "repository": {
+            "name": "sqlakeyset",
+            "nameWithOwner": "djrobstep/sqlakeyset",
+            "owner": {
+              "login": "djrobstep"
+            }
+          },
+          "author": {
+            "login": "liebald"
+          },
+          "comments": {
+            "totalCount": 1
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 2
+          }
+        },
+        {
+          "id": "MDU6SXNzdWUxNDA0NjE1MDI=",
+          "number": 260,
+          "title": "6.0rc3 IP messaging broken: Access token JWT encoding incompatibility",
+          "url": "https://github.com/twilio/twilio-python/issues/260",
+          "createdAt": "2016-03-13T07:37:19Z",
+          "updatedAt": "2016-08-23T21:32:42Z",
+          "state": "CLOSED",
+          "stateReason": "COMPLETED",
+          "closed": true,
+          "closedAt": "2016-08-23T21:32:42Z",
+          "repository": {
+            "name": "twilio-python",
+            "nameWithOwner": "twilio/twilio-python",
+            "owner": {
+              "login": "twilio"
+            }
+          },
+          "author": {
+            "login": "liebald"
+          },
+          "comments": {
+            "totalCount": 1
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 2
+          }
+        },
+        {
+          "id": "MDU6SXNzdWUxMjg0NjkyNzM=",
+          "number": 587,
+          "title": "yann.lecun.com is down --> examples/mnist.py does not work",
+          "url": "https://github.com/Lasagne/Lasagne/issues/587",
+          "createdAt": "2016-01-25T05:57:43Z",
+          "updatedAt": "2016-01-26T17:26:53Z",
+          "state": "OPEN",
+          "stateReason": null,
+          "closed": false,
+          "closedAt": null,
+          "repository": {
+            "name": "Lasagne",
+            "nameWithOwner": "Lasagne/Lasagne",
+            "owner": {
+              "login": "Lasagne"
+            }
+          },
+          "author": {
+            "login": "liebald"
+          },
+          "comments": {
+            "totalCount": 4
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 4
+          }
+        },
+        {
+          "id": "MDU6SXNzdWUxMjQ0NDA3MjE=",
+          "number": 5,
+          "title": "npm install fails when not in git repo",
+          "url": "https://github.com/avocode/react-shortcuts/issues/5",
+          "createdAt": "2015-12-31T07:06:33Z",
+          "updatedAt": "2016-01-05T00:33:49Z",
+          "state": "CLOSED",
+          "stateReason": "COMPLETED",
+          "closed": true,
+          "closedAt": "2016-01-04T14:31:04Z",
+          "repository": {
+            "name": "react-shortcuts",
+            "nameWithOwner": "avocode/react-shortcuts",
+            "owner": {
+              "login": "avocode"
+            }
+          },
+          "author": {
+            "login": "liebald"
+          },
+          "comments": {
+            "totalCount": 2
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 2
+          }
+        }
+      ]
+    },
+    "pullRequests": {
+      "totalCount": 1,
+      "nodes": [
+        {
+          "id": "MDExOlB1bGxSZXF1ZXN0OTIwNTA0ODA=",
+          "number": 2077,
+          "title": "Mention existence of register_error_handler in errorpages.rst",
+          "url": "https://github.com/pallets/flask/pull/2077",
+          "createdAt": "2016-11-02T20:37:55Z",
+          "updatedAt": "2020-11-14T04:09:35Z",
+          "state": "MERGED",
+          "merged": true,
+          "mergedAt": "2017-04-30T15:48:23Z",
+          "closedAt": "2017-04-30T15:48:23Z",
+          "isDraft": false,
+          "repository": {
+            "name": "flask",
+            "nameWithOwner": "pallets/flask",
+            "owner": {
+              "login": "pallets"
+            }
+          },
+          "author": {
+            "login": "liebald"
+          },
+          "comments": {
+            "totalCount": 0
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 2
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 0
+          },
+          "commits": {
+            "totalCount": 2
+          },
+          "additions": 35,
+          "deletions": 19,
+          "changedFiles": 1
+        }
+      ]
+    },
+    "issueComments": {
+      "totalCount": 7,
+      "nodes": [
+        {
+          "id": "MDEyOklzc3VlQ29tbWVudDI1Nzk5MjU2Nw==",
+          "createdAt": "2016-11-02T20:42:26Z",
+          "updatedAt": "2016-11-02T20:42:26Z",
+          "author": {
+            "login": "liebald"
+          },
+          "issue": {
+            "number": 1837,
+            "title": "Setting error handler for unknown code fails",
+            "repository": {
+              "name": "flask",
+              "nameWithOwner": "pallets/flask"
+            }
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        },
+        {
+          "id": "MDEyOklzc3VlQ29tbWVudDI1NzkzMzI0Nw==",
+          "createdAt": "2016-11-02T17:14:35Z",
+          "updatedAt": "2016-11-02T17:14:35Z",
+          "author": {
+            "login": "liebald"
+          },
+          "issue": {
+            "number": 1837,
+            "title": "Setting error handler for unknown code fails",
+            "repository": {
+              "name": "flask",
+              "nameWithOwner": "pallets/flask"
+            }
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        },
+        {
+          "id": "MDEyOklzc3VlQ29tbWVudDI1NzQ5MjY0NQ==",
+          "createdAt": "2016-11-01T05:35:38Z",
+          "updatedAt": "2016-11-01T05:35:38Z",
+          "author": {
+            "login": "liebald"
+          },
+          "issue": {
+            "number": 1837,
+            "title": "Setting error handler for unknown code fails",
+            "repository": {
+              "name": "flask",
+              "nameWithOwner": "pallets/flask"
+            }
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        },
+        {
+          "id": "MDEyOklzc3VlQ29tbWVudDIxMDkwNjMwMA==",
+          "createdAt": "2016-04-16T21:38:40Z",
+          "updatedAt": "2016-04-16T21:39:43Z",
+          "author": {
+            "login": "liebald"
+          },
+          "issue": {
+            "number": 235,
+            "title": "message queue doesn't work",
+            "repository": {
+              "name": "Flask-SocketIO",
+              "nameWithOwner": "miguelgrinberg/Flask-SocketIO"
+            }
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        },
+        {
+          "id": "MDEyOklzc3VlQ29tbWVudDE3NTEyODg2Ng==",
+          "createdAt": "2016-01-26T17:26:53Z",
+          "updatedAt": "2016-01-26T17:26:53Z",
+          "author": {
+            "login": "liebald"
+          },
+          "issue": {
+            "number": 587,
+            "title": "yann.lecun.com is down --> examples/mnist.py does not work",
+            "repository": {
+              "name": "Lasagne",
+              "nameWithOwner": "Lasagne/Lasagne"
+            }
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        },
+        {
+          "id": "MDEyOklzc3VlQ29tbWVudDE3NTEyNzg2Ng==",
+          "createdAt": "2016-01-26T17:23:40Z",
+          "updatedAt": "2016-01-26T17:23:40Z",
+          "author": {
+            "login": "liebald"
+          },
+          "issue": {
+            "number": 589,
+            "title": "Try alternative URLs for MNIST dataset download",
+            "repository": {
+              "name": "Lasagne",
+              "nameWithOwner": "Lasagne/Lasagne"
+            }
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        },
+        {
+          "id": "MDEyOklzc3VlQ29tbWVudDE2ODg1NDA5NA==",
+          "createdAt": "2016-01-05T00:33:49Z",
+          "updatedAt": "2016-01-05T00:33:49Z",
+          "author": {
+            "login": "liebald"
+          },
+          "issue": {
+            "number": 5,
+            "title": "npm install fails when not in git repo",
+            "repository": {
+              "name": "react-shortcuts",
+              "nameWithOwner": "avocode/react-shortcuts"
+            }
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        }
+      ]
+    },
+    "commitComments": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "gistComments": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "organizations": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "contributionsCollection": {
+      "totalCommitContributions": 0,
+      "totalIssueContributions": 0,
+      "totalPullRequestContributions": 0,
+      "totalPullRequestReviewContributions": 0,
+      "totalRepositoryContributions": 0,
+      "hasAnyContributions": false,
+      "hasActivityInThePast": true,
+      "hasAnyRestrictedContributions": false,
+      "contributionCalendar": {
+        "totalContributions": 0,
+        "colors": [
+          "#9be9a8",
+          "#40c463",
+          "#30a14e",
+          "#216e39"
+        ],
+        "months": [
+          {
+            "name": "Jun",
+            "year": 2024,
+            "firstDay": "2024-06-01",
+            "totalWeeks": 3
+          },
+          {
+            "name": "Jul",
+            "year": 2024,
+            "firstDay": "2024-07-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Aug",
+            "year": 2024,
+            "firstDay": "2024-08-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Sep",
+            "year": 2024,
+            "firstDay": "2024-09-01",
+            "totalWeeks": 5
+          },
+          {
+            "name": "Oct",
+            "year": 2024,
+            "firstDay": "2024-10-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Nov",
+            "year": 2024,
+            "firstDay": "2024-11-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Dec",
+            "year": 2024,
+            "firstDay": "2024-12-01",
+            "totalWeeks": 5
+          },
+          {
+            "name": "Jan",
+            "year": 2025,
+            "firstDay": "2025-01-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Feb",
+            "year": 2025,
+            "firstDay": "2025-02-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Mar",
+            "year": 2025,
+            "firstDay": "2025-03-01",
+            "totalWeeks": 5
+          },
+          {
+            "name": "Apr",
+            "year": 2025,
+            "firstDay": "2025-04-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "May",
+            "year": 2025,
+            "firstDay": "2025-05-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Jun",
+            "year": 2025,
+            "firstDay": "2025-06-01",
+            "totalWeeks": 3
+          }
+        ],
+        "weeks": [
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-16",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-17",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-18",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-19",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-20",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-21",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-22",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-23",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-24",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-25",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-26",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-27",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-28",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-29",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-30",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-01",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-02",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-03",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-04",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-05",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-06",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-07",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-08",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-09",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-10",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-11",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-12",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-13",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-14",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-15",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-16",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-17",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-18",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-19",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-20",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-21",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-22",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-23",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-24",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-25",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-26",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-27",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-28",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-29",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-30",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-31",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-01",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-02",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-03",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-04",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-05",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-06",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-07",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-08",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-09",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-10",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-11",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-12",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-13",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-14",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-15",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-16",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-17",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-18",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-19",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-20",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-21",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-22",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-23",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-24",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-25",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-26",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-27",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-28",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-29",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-30",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-31",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-01",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-02",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-03",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-04",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-05",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-06",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-07",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-08",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-09",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-10",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-11",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-12",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-13",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-14",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-15",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-16",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-17",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-18",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-19",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-20",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-21",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-22",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-23",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-24",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-25",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-26",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-27",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-28",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-29",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-30",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-01",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-02",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-03",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-04",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-05",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-06",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-07",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-08",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-09",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-10",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-11",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-12",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-13",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-14",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-15",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-16",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-17",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-18",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-19",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-20",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-21",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-22",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-23",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-24",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-25",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-26",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-27",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-28",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-29",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-30",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-31",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-01",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-02",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-03",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-04",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-05",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-06",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-07",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-08",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-09",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-10",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-11",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-12",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-13",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-14",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-15",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-16",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-17",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-18",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-19",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-20",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-21",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-22",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-23",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-24",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-25",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-26",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-27",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-28",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-29",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-30",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-01",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-02",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-03",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-04",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-05",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-06",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-07",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-08",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-09",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-10",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-11",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-12",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-13",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-14",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-15",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-16",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-17",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-18",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-19",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-20",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-21",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-22",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-23",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-24",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-25",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-26",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-27",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-28",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-29",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-30",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-31",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-01",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-02",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-03",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-04",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-05",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-06",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-07",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-08",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-09",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-10",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-11",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-12",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-13",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-14",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-15",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-16",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-17",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-18",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-19",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-20",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-21",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-22",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-23",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-24",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-25",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-26",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-27",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-28",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-29",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-30",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-31",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-01",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-02",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-03",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-04",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-05",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-06",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-07",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-08",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-09",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-10",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-11",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-12",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-13",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-14",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-15",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-16",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-17",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-18",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-19",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-20",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-21",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-22",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-23",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-24",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-25",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-26",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-27",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-28",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-01",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-02",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-03",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-04",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-05",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-06",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-07",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-08",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-09",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-10",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-11",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-12",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-13",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-14",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-15",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-16",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-17",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-18",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-19",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-20",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-21",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-22",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-23",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-24",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-25",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-26",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-27",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-28",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-29",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-30",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-31",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-01",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-02",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-03",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-04",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-05",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-06",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-07",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-08",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-09",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-10",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-11",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-12",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-13",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-14",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-15",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-16",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-17",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-18",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-19",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-20",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-21",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-22",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-23",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-24",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-25",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-26",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-27",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-28",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-29",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-30",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-01",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-02",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-03",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-04",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-05",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-06",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-07",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-08",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-09",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-10",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-11",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-12",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-13",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-14",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-15",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-16",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-17",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-18",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-19",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-20",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-21",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-22",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-23",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-24",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-25",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-26",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-27",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-28",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-29",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-30",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-31",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-01",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-02",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-03",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-04",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-05",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-06",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-07",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-08",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-09",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-10",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-11",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-12",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-13",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-14",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-15",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-16",
+                "weekday": 1
+              }
+            ]
+          }
+        ]
+      },
+      "commitContributionsByRepository": [],
+      "issueContributionsByRepository": [],
+      "pullRequestContributionsByRepository": [],
+      "pullRequestReviewContributionsByRepository": []
+    },
+    "recentCommits": {
+      "nodes": [
+        {
+          "name": "local-llm-crash-course",
+          "nameWithOwner": "liebald/local-llm-crash-course",
+          "url": "https://github.com/liebald/local-llm-crash-course",
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "defaultBranchRef": {
+            "target": {
+              "history": {
+                "nodes": [
+                  {
+                    "messageHeadline": "Initial commit",
+                    "message": "Initial commit",
+                    "committedDate": "2024-03-02T20:28:24Z",
+                    "authoredDate": "2024-03-02T20:28:24Z",
+                    "url": "https://github.com/liebald/local-llm-crash-course/commit/927d3f9196373113183d1b1264eb27c84c81ce22",
+                    "additions": 1304,
+                    "deletions": 0,
+                    "changedFiles": 20,
+                    "signature": {
+                      "isValid": true,
+                      "state": "VALID"
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "name": "liebald.github.io",
+          "nameWithOwner": "liebald/liebald.github.io",
+          "url": "https://github.com/liebald/liebald.github.io",
+          "primaryLanguage": {
+            "name": "HTML",
+            "color": "#e34c26"
+          },
+          "defaultBranchRef": {
+            "target": {
+              "history": {
+                "nodes": [
+                  {
+                    "messageHeadline": "Empty commit to trigger rebuild",
+                    "message": "Empty commit to trigger rebuild",
+                    "committedDate": "2018-06-11T17:16:35Z",
+                    "authoredDate": "2018-06-11T17:16:35Z",
+                    "url": "https://github.com/liebald/liebald.github.io/commit/f572a9e05159de3d8f4a815fcf01066a794a8320",
+                    "additions": 0,
+                    "deletions": 0,
+                    "changedFiles": 0,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Set theme jekyll-theme-minimal",
+                    "message": "Set theme jekyll-theme-minimal",
+                    "committedDate": "2018-06-10T15:20:01Z",
+                    "authoredDate": "2018-06-10T15:20:01Z",
+                    "url": "https://github.com/liebald/liebald.github.io/commit/6d34ff6e24ebc1a1e6c06107d3f9ca2e9d35266e",
+                    "additions": 1,
+                    "deletions": 1,
+                    "changedFiles": 1,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Set theme jekyll-theme-architect",
+                    "message": "Set theme jekyll-theme-architect",
+                    "committedDate": "2018-06-10T06:05:12Z",
+                    "authoredDate": "2018-06-10T06:05:12Z",
+                    "url": "https://github.com/liebald/liebald.github.io/commit/c75ce3e141191a1c262faf3dbc83d5bb634e867a",
+                    "additions": 1,
+                    "deletions": 1,
+                    "changedFiles": 1,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Set theme jekyll-theme-minimal",
+                    "message": "Set theme jekyll-theme-minimal",
+                    "committedDate": "2018-06-10T06:04:46Z",
+                    "authoredDate": "2018-06-10T06:04:46Z",
+                    "url": "https://github.com/liebald/liebald.github.io/commit/3881b627a6b0e59017c7122d739eff6ab8bcc6f6",
+                    "additions": 0,
+                    "deletions": 0,
+                    "changedFiles": 0,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Update configuration: Include name, description, and GA tracking code",
+                    "message": "Update configuration: Include name, description, and GA tracking code",
+                    "committedDate": "2017-01-17T05:49:14Z",
+                    "authoredDate": "2017-01-17T05:49:14Z",
+                    "url": "https://github.com/liebald/liebald.github.io/commit/9ee149374a80b74b01b828f047bafae20bf788b8",
+                    "additions": 4,
+                    "deletions": 1,
+                    "changedFiles": 1,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Move test.md to index.md, and backup index.html -> index_old.html",
+                    "message": "Move test.md to index.md, and backup index.html -> index_old.html",
+                    "committedDate": "2017-01-17T05:44:22Z",
+                    "authoredDate": "2017-01-17T05:44:22Z",
+                    "url": "https://github.com/liebald/liebald.github.io/commit/33d78cf6c0c70c1a1cca9502f638857f982f5ebd",
+                    "additions": 0,
+                    "deletions": 0,
+                    "changedFiles": 2,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Port homepage to markdown",
+                    "message": "Port homepage to markdown",
+                    "committedDate": "2017-01-17T05:42:04Z",
+                    "authoredDate": "2017-01-17T05:42:04Z",
+                    "url": "https://github.com/liebald/liebald.github.io/commit/31dd4097902e032281b6b3a2e25c1934cbe894e7",
+                    "additions": 13,
+                    "deletions": 2,
+                    "changedFiles": 1,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Add _config.yml",
+                    "message": "Add _config.yml",
+                    "committedDate": "2017-01-17T05:37:05Z",
+                    "authoredDate": "2017-01-17T05:37:05Z",
+                    "url": "https://github.com/liebald/liebald.github.io/commit/d6f9cbb1277418400b0b6e7576f681f9555b1e6b",
+                    "additions": 1,
+                    "deletions": 0,
+                    "changedFiles": 1,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Add test.md",
+                    "message": "Add test.md",
+                    "committedDate": "2017-01-17T05:36:30Z",
+                    "authoredDate": "2017-01-17T05:36:30Z",
+                    "url": "https://github.com/liebald/liebald.github.io/commit/94b1cb120bd2015eb480d0831c78b0eacae23d37",
+                    "additions": 2,
+                    "deletions": 0,
+                    "changedFiles": 1,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Set theme jekyll-theme-minimal",
+                    "message": "Set theme jekyll-theme-minimal",
+                    "committedDate": "2017-01-17T05:28:49Z",
+                    "authoredDate": "2017-01-17T05:28:49Z",
+                    "url": "https://github.com/liebald/liebald.github.io/commit/a18d5241b09a48ba656efe2a75ab159186dfbbb4",
+                    "additions": 1,
+                    "deletions": 0,
+                    "changedFiles": 1,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "name": "imagetools",
+          "nameWithOwner": "liebald/imagetools",
+          "url": "https://github.com/liebald/imagetools",
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "defaultBranchRef": {
+            "target": {
+              "history": {
+                "nodes": [
+                  {
+                    "messageHeadline": "Make sure output directory exists",
+                    "message": "Make sure output directory exists",
+                    "committedDate": "2014-06-16T05:37:29Z",
+                    "authoredDate": "2014-06-16T05:37:29Z",
+                    "url": "https://github.com/liebald/imagetools/commit/3cbdaa1bd344360d34fd050a3c76b71640e5c3a5",
+                    "additions": 1,
+                    "deletions": 1,
+                    "changedFiles": 1,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Use exifread instead of PIL to read EXIF tags, since PIL doesn't unde…",
+                    "message": "Use exifread instead of PIL to read EXIF tags, since PIL doesn't understand RAW files",
+                    "committedDate": "2014-06-16T05:37:03Z",
+                    "authoredDate": "2014-06-16T05:37:03Z",
+                    "url": "https://github.com/liebald/imagetools/commit/1862687c03cdc1a99c1edc5766e6157d9fa6582e",
+                    "additions": 15,
+                    "deletions": 2,
+                    "changedFiles": 1,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Merge branch 'master' of https://github.com/liebald/imagetools",
+                    "message": "Merge branch 'master' of https://github.com/liebald/imagetools\n\nMerge README.md and LICENSE files from remote into master",
+                    "committedDate": "2014-05-26T04:29:32Z",
+                    "authoredDate": "2014-05-26T04:29:32Z",
+                    "url": "https://github.com/liebald/imagetools/commit/bd0643dc2832a50bff329807a6ec8c9943d2f42f",
+                    "additions": 205,
+                    "deletions": 0,
+                    "changedFiles": 2,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "First commit",
+                    "message": "First commit",
+                    "committedDate": "2014-05-26T04:27:40Z",
+                    "authoredDate": "2014-05-26T04:27:40Z",
+                    "url": "https://github.com/liebald/imagetools/commit/e02cc6708a18a4d9b682aa1cceffe9f70da9fb68",
+                    "additions": 574,
+                    "deletions": 0,
+                    "changedFiles": 10,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Initial commit",
+                    "message": "Initial commit",
+                    "committedDate": "2014-05-26T04:24:48Z",
+                    "authoredDate": "2014-05-26T04:24:48Z",
+                    "url": "https://github.com/liebald/imagetools/commit/43b487c3bbceabb3bd90db400b22414223206c8a",
+                    "additions": 205,
+                    "deletions": 0,
+                    "changedFiles": 2,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sponsors": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "sponsoring": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "sponsorshipsAsSponsor": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "sponsorshipsAsMaintainer": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "totalCommitComments": {
+      "totalCount": 0
+    },
+    "totalGistComments": {
+      "totalCount": 0
+    },
+    "totalIssueComments": {
+      "totalCount": 7
+    },
+    "totalDiscussionComments": {
+      "totalCount": 0
+    },
+    "pinnedItems": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "publicKeys": {
+      "totalCount": 1,
+      "nodes": [
+        {
+          "id": "PK_kwDOAAynis4G4l8v",
+          "key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILlvIbn04Ggd52qe2xn+P11yJEIbd2fQWUeDnKDa3bqj",
+          "fingerprint": "SHA256:cFujcg3D5rpxHNMxQUq4A5hfTiQ6V1eTzMT+JTUvRiQ",
+          "createdAt": null
+        }
+      ]
+    }
+  },
+  "repo_features": [
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkyMDE3MzkwNg==",
+      "name": "imagetools",
+      "nameWithOwner": "liebald/imagetools",
+      "description": "Command line tools and python modules for manipulating folders of images. Basically a bunch of handy scripts that I wrote over time for my own needs.",
+      "url": "https://github.com/liebald/imagetools",
+      "createdAt": "2014-05-26T04:24:48Z",
+      "updatedAt": "2014-06-16T05:37:45Z",
+      "pushedAt": "2014-06-16T05:37:44Z",
+      "isPrivate": false,
+      "isFork": false,
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "isArchived": false,
+      "isDisabled": false,
+      "isEmpty": false,
+      "isMirror": false,
+      "isTemplate": false,
+      "hasIssuesEnabled": true,
+      "hasProjectsEnabled": true,
+      "hasWikiEnabled": true,
+      "hasDiscussionsEnabled": false,
+      "visibility": "PUBLIC",
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": {
+        "totalCount": 1,
+        "totalSize": 15651,
+        "edges": [
+          {
+            "size": 15651,
+            "node": {
+              "name": "Python",
+              "color": "#3572A5"
+            }
+          }
+        ]
+      },
+      "repositoryTopics": {
+        "nodes": []
+      },
+      "watchers": {
+        "totalCount": 1
+      },
+      "releases": {
+        "totalCount": 0
+      },
+      "deployments": {
+        "totalCount": 0
+      },
+      "vulnerabilityAlerts": {
+        "totalCount": 0
+      },
+      "fundingLinks": [],
+      "_popularity_score": 1,
+      "recency_months": 137.26666666666668,
+      "recency_boost": 0.007232401157184184,
+      "owner_boost": 1,
+      "desc_len_norm": 0.745,
+      "popularity_extra": 1,
+      "stars": 0,
+      "forks": 0,
+      "score": 0.3255848601735776
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnk3OTE3NzE0OQ==",
+      "name": "liebald.github.io",
+      "nameWithOwner": "liebald/liebald.github.io",
+      "description": "GH Pages repo",
+      "url": "https://github.com/liebald/liebald.github.io",
+      "createdAt": "2017-01-17T01:50:39Z",
+      "updatedAt": "2018-06-11T17:16:44Z",
+      "pushedAt": "2018-06-11T17:16:43Z",
+      "isPrivate": false,
+      "isFork": false,
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "isArchived": false,
+      "isDisabled": false,
+      "isEmpty": false,
+      "isMirror": false,
+      "isTemplate": false,
+      "hasIssuesEnabled": true,
+      "hasProjectsEnabled": true,
+      "hasWikiEnabled": true,
+      "hasDiscussionsEnabled": false,
+      "visibility": "PUBLIC",
+      "primaryLanguage": {
+        "name": "HTML",
+        "color": "#e34c26"
+      },
+      "languages": {
+        "totalCount": 2,
+        "totalSize": 3183,
+        "edges": [
+          {
+            "size": 2696,
+            "node": {
+              "name": "HTML",
+              "color": "#e34c26"
+            }
+          },
+          {
+            "size": 487,
+            "node": {
+              "name": "CSS",
+              "color": "#663399"
+            }
+          }
+        ]
+      },
+      "repositoryTopics": {
+        "nodes": []
+      },
+      "watchers": {
+        "totalCount": 1
+      },
+      "releases": {
+        "totalCount": 0
+      },
+      "deployments": {
+        "totalCount": 16
+      },
+      "vulnerabilityAlerts": {
+        "totalCount": 0
+      },
+      "fundingLinks": [],
+      "_popularity_score": 1,
+      "recency_months": 88.7,
+      "recency_boost": 0.011148272017837234,
+      "owner_boost": 1,
+      "desc_len_norm": 0.065,
+      "popularity_extra": 1,
+      "stars": 0,
+      "forks": 0,
+      "score": 0.2581722408026756
+    },
+    {
+      "id": "R_kgDOLayA_g",
+      "name": "local-llm-crash-course",
+      "nameWithOwner": "liebald/local-llm-crash-course",
+      "description": null,
+      "url": "https://github.com/liebald/local-llm-crash-course",
+      "createdAt": "2024-03-02T20:28:23Z",
+      "updatedAt": "2024-03-02T20:28:28Z",
+      "pushedAt": "2024-03-02T20:28:24Z",
+      "isPrivate": false,
+      "isFork": false,
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "isArchived": false,
+      "isDisabled": false,
+      "isEmpty": false,
+      "isMirror": false,
+      "isTemplate": false,
+      "hasIssuesEnabled": true,
+      "hasProjectsEnabled": true,
+      "hasWikiEnabled": true,
+      "hasDiscussionsEnabled": false,
+      "visibility": "PUBLIC",
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": {
+        "totalCount": 1,
+        "totalSize": 10612,
+        "edges": [
+          {
+            "size": 10612,
+            "node": {
+              "name": "Python",
+              "color": "#3572A5"
+            }
+          }
+        ]
+      },
+      "repositoryTopics": {
+        "nodes": []
+      },
+      "watchers": {
+        "totalCount": 1
+      },
+      "releases": {
+        "totalCount": 0
+      },
+      "deployments": {
+        "totalCount": 0
+      },
+      "vulnerabilityAlerts": {
+        "totalCount": 0
+      },
+      "fundingLinks": [],
+      "_popularity_score": 1,
+      "recency_months": 19.0,
+      "recency_boost": 0.05,
+      "owner_boost": 1,
+      "desc_len_norm": 0.0,
+      "popularity_extra": 1,
+      "stars": 0,
+      "forks": 0,
+      "score": 0.2575
+    }
+  ],
+  "user_features": {
+    "collaboration_index": 0.0,
+    "work_rhythm_cv": 0.5,
+    "focus_hhi": 0.8041487238569717,
+    "stability_score": 0.8,
+    "communication_rate": 7.0,
+    "lang_shares": {
+      "Python": 0.8919038239489234,
+      "HTML": 0.09155742715479183,
+      "CSS": 0.016538748896284726
+    },
+    "total_commits": 0,
+    "total_prs": 0,
+    "total_reviews": 0,
+    "total_issues": 0,
+    "total_issue_comments": 7
+  },
+  "labels": {
+    "top_projects": [
+      "imagetools",
+      "liebald.github.io",
+      "local-llm-crash-course"
+    ],
+    "skills": [
+      "Python",
+      "HTML"
+    ],
+    "behavior_profile": {
+      "collaboration_style": "maintainer",
+      "work_rhythm": "sporadic",
+      "focus": "specialist",
+      "stability": "long-term projects",
+      "communication": "high PR/issue engagement"
+    }
+  }
+}

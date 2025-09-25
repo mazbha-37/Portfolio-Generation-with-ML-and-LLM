@@ -1,0 +1,91 @@
+{
+  "name": "Liulan Zheng",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/37808313?u=d33d64870944496f9be87cd0248c44252f665744&v=4",
+  "headline": "liulanz - Developer specializing in Python",
+  "summary": "Liulan Zheng is a generalist developer with 0 commits and 19 followers.",
+  "location": null,
+  "websiteUrl": "https://www.linkedin.com/in/liulanzheng/",
+  "skills": [
+    "Python"
+  ],
+  "strengths": [
+    "Strong in Python"
+  ],
+  "behavior_profile": {
+    "focus": "generalist",
+    "collaboration_style": "maintainer",
+    "work_rhythm": "sporadic",
+    "stability": "long-term projects",
+    "communication": "high PR/issue engagement"
+  },
+  "top_projects": [
+    {
+      "name": "Inter-Process-Communication",
+      "url": "https://github.com/liulanz/Inter-Process-Communication",
+      "tech": [
+        "C++",
+        "Makefile",
+        "Rust"
+      ],
+      "highlights": [
+        "5 stars, updated 12.1 months ago"
+      ],
+      "impact": "Popular repo with 5 stars",
+      "stars": 5,
+      "role": "owner",
+      "timeline": "2020-10-11 to 2024-09-25",
+      "commits": 0,
+      "forks": 0,
+      "description": "C/C++ programs that simulate interprocess communications",
+      "primaryLanguage": "C++"
+    },
+    {
+      "name": "java-notes",
+      "url": "https://github.com/liulanz/java-notes",
+      "tech": [],
+      "highlights": [
+        "0 stars, updated 49.5 months ago"
+      ],
+      "impact": "Popular repo with 0 stars",
+      "stars": 0,
+      "role": "owner",
+      "timeline": "2021-06-09 to 2021-08-29",
+      "commits": 0,
+      "forks": 1,
+      "description": null,
+      "primaryLanguage": ""
+    },
+    {
+      "name": "Recycling-VR-Game-in-School-Hallway",
+      "url": "https://github.com/liulanz/Recycling-VR-Game-in-School-Hallway",
+      "tech": [
+        "C#",
+        "ShaderLab",
+        "GLSL"
+      ],
+      "highlights": [
+        "0 stars, updated 19.5 months ago"
+      ],
+      "impact": "Popular repo with 0 stars",
+      "stars": 0,
+      "role": "owner",
+      "timeline": "2021-03-26 to 2024-02-17",
+      "commits": 0,
+      "forks": 0,
+      "description": "A virtual reality game that is build on Android using google cardboard sdk",
+      "primaryLanguage": "C#"
+    }
+  ],
+  "total_stats": {
+    "followers": 19,
+    "total_stars": 11,
+    "total_forks": 4,
+    "total_commits": 0,
+    "total_pr_reviews": 0,
+    "total_issues_solved": 18
+  },
+  "meta": {
+    "github_username": "liulanz",
+    "generated_at": "2025-09-24T13:12:31.644888"
+  }
+}

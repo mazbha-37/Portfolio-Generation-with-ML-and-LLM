@@ -1,0 +1,5988 @@
+{
+  "user_data": {
+    "login": "RaHus",
+    "name": "RamiC",
+    "email": "",
+    "bio": "",
+    "company": null,
+    "location": "Greece",
+    "websiteUrl": "https://github.com/RaHus",
+    "twitterUsername": null,
+    "avatarUrl": "https://avatars.githubusercontent.com/u/505789?v=4",
+    "url": "https://github.com/RaHus",
+    "createdAt": "2010-12-01T23:13:44Z",
+    "updatedAt": "2025-05-22T10:28:37Z",
+    "followers": {
+      "totalCount": 3,
+      "nodes": [
+        {
+          "login": "OfficialCodeVoyage",
+          "name": "Pavlo Bondarenko",
+          "email": "",
+          "bio": "Product Manager / Software Engineer / Cloud Engineer / IT Enthusiast ",
+          "company": null,
+          "location": "Denver, CO",
+          "websiteUrl": "https://www.pavlobondarenko.net/",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/72575602?u=2847049c39542b42c79465c099c0e2eee6e9acb2&v=4",
+          "url": "https://github.com/OfficialCodeVoyage",
+          "createdAt": "2020-10-08T18:59:10Z",
+          "updatedAt": "2025-06-02T12:14:51Z",
+          "followers": {
+            "totalCount": 7286
+          },
+          "following": {
+            "totalCount": 955895
+          }
+        },
+        {
+          "login": "AbdelwahabAdam",
+          "name": "Abdelwahab Osama",
+          "email": "",
+          "bio": "",
+          "company": null,
+          "location": null,
+          "websiteUrl": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/63171603?u=fc167486025c0438bacdfbb93f200874730abcfe&v=4",
+          "url": "https://github.com/AbdelwahabAdam",
+          "createdAt": "2020-04-04T22:22:56Z",
+          "updatedAt": "2025-06-13T13:41:16Z",
+          "followers": {
+            "totalCount": 2
+          },
+          "following": {
+            "totalCount": 7
+          }
+        },
+        {
+          "login": "johnnyWalnut",
+          "name": null,
+          "email": "",
+          "bio": null,
+          "company": null,
+          "location": null,
+          "websiteUrl": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/14013389?v=4",
+          "url": "https://github.com/johnnyWalnut",
+          "createdAt": "2015-08-28T09:11:57Z",
+          "updatedAt": "2025-03-03T14:02:12Z",
+          "followers": {
+            "totalCount": 2
+          },
+          "following": {
+            "totalCount": 1
+          }
+        }
+      ]
+    },
+    "following": {
+      "totalCount": 1,
+      "nodes": [
+        {
+          "login": "johnnyWalnut",
+          "name": null,
+          "email": "",
+          "bio": null,
+          "company": null,
+          "location": null,
+          "websiteUrl": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/14013389?v=4",
+          "url": "https://github.com/johnnyWalnut",
+          "createdAt": "2015-08-28T09:11:57Z",
+          "updatedAt": "2025-03-03T14:02:12Z",
+          "followers": {
+            "totalCount": 2
+          },
+          "following": {
+            "totalCount": 1
+          }
+        }
+      ]
+    },
+    "pronouns": "he/him",
+    "socialAccounts": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "status": {
+      "emoji": ":rocket:",
+      "message": "Vrrrooooommm!",
+      "indicatesLimitedAvailability": false,
+      "createdAt": "2022-02-08T17:01:44Z",
+      "updatedAt": "2022-02-08T17:01:59Z",
+      "expiresAt": null
+    },
+    "databaseId": 505789,
+    "resourcePath": "/RaHus",
+    "anyPinnableItems": true,
+    "repositories": {
+      "totalCount": 9,
+      "nodes": [
+        {
+          "id": "R_kgDONffsqA",
+          "name": "RaHus",
+          "nameWithOwner": "RaHus/RaHus",
+          "description": "Readme Repo",
+          "url": "https://github.com/RaHus/RaHus",
+          "createdAt": "2024-12-18T20:43:04Z",
+          "updatedAt": "2025-05-29T12:35:47Z",
+          "pushedAt": "2025-05-29T12:35:43Z",
+          "isPrivate": false,
+          "isFork": false,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "isArchived": false,
+          "isDisabled": false,
+          "isEmpty": false,
+          "isMirror": false,
+          "isTemplate": false,
+          "hasIssuesEnabled": true,
+          "hasProjectsEnabled": true,
+          "hasWikiEnabled": true,
+          "hasDiscussionsEnabled": false,
+          "visibility": "PUBLIC",
+          "primaryLanguage": null,
+          "languages": {
+            "totalCount": 0,
+            "totalSize": 0,
+            "edges": []
+          },
+          "repositoryTopics": {
+            "nodes": []
+          },
+          "watchers": {
+            "totalCount": 1
+          },
+          "releases": {
+            "totalCount": 0
+          },
+          "deployments": {
+            "totalCount": 0
+          },
+          "vulnerabilityAlerts": {
+            "totalCount": 0
+          },
+          "fundingLinks": [],
+          "_popularity_score": 1
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkyNTc1MzU2",
+          "name": "sqlfs",
+          "nameWithOwner": "RaHus/sqlfs",
+          "description": "map a database to a filesystem directory.",
+          "url": "https://github.com/RaHus/sqlfs",
+          "createdAt": "2011-10-14T09:45:05Z",
+          "updatedAt": "2023-03-18T03:01:26Z",
+          "pushedAt": "2012-02-09T16:26:33Z",
+          "isPrivate": false,
+          "isFork": false,
+          "stargazerCount": 7,
+          "forkCount": 0,
+          "isArchived": false,
+          "isDisabled": false,
+          "isEmpty": false,
+          "isMirror": false,
+          "isTemplate": false,
+          "hasIssuesEnabled": true,
+          "hasProjectsEnabled": true,
+          "hasWikiEnabled": true,
+          "hasDiscussionsEnabled": false,
+          "visibility": "PUBLIC",
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "languages": {
+            "totalCount": 1,
+            "totalSize": 22266,
+            "edges": [
+              {
+                "size": 22266,
+                "node": {
+                  "name": "Python",
+                  "color": "#3572A5"
+                }
+              }
+            ]
+          },
+          "repositoryTopics": {
+            "nodes": []
+          },
+          "watchers": {
+            "totalCount": 1
+          },
+          "releases": {
+            "totalCount": 0
+          },
+          "deployments": {
+            "totalCount": 0
+          },
+          "vulnerabilityAlerts": {
+            "totalCount": 0
+          },
+          "fundingLinks": [],
+          "_popularity_score": 8
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkyNTYyMTA0",
+          "name": "wpaws",
+          "nameWithOwner": "RaHus/wpaws",
+          "description": "Wordpress Awstats integration",
+          "url": "https://github.com/RaHus/wpaws",
+          "createdAt": "2011-10-12T12:12:32Z",
+          "updatedAt": "2019-02-02T01:08:23Z",
+          "pushedAt": "2011-10-20T12:25:39Z",
+          "isPrivate": false,
+          "isFork": false,
+          "stargazerCount": 1,
+          "forkCount": 1,
+          "isArchived": false,
+          "isDisabled": false,
+          "isEmpty": false,
+          "isMirror": false,
+          "isTemplate": false,
+          "hasIssuesEnabled": true,
+          "hasProjectsEnabled": true,
+          "hasWikiEnabled": true,
+          "hasDiscussionsEnabled": false,
+          "visibility": "PUBLIC",
+          "primaryLanguage": {
+            "name": "PHP",
+            "color": "#4F5D95"
+          },
+          "languages": {
+            "totalCount": 3,
+            "totalSize": 5716,
+            "edges": [
+              {
+                "size": 2541,
+                "node": {
+                  "name": "PHP",
+                  "color": "#4F5D95"
+                }
+              },
+              {
+                "size": 725,
+                "node": {
+                  "name": "Shell",
+                  "color": "#89e051"
+                }
+              },
+              {
+                "size": 2450,
+                "node": {
+                  "name": "Python",
+                  "color": "#3572A5"
+                }
+              }
+            ]
+          },
+          "repositoryTopics": {
+            "nodes": []
+          },
+          "watchers": {
+            "totalCount": 1
+          },
+          "releases": {
+            "totalCount": 0
+          },
+          "deployments": {
+            "totalCount": 0
+          },
+          "vulnerabilityAlerts": {
+            "totalCount": 0
+          },
+          "fundingLinks": [],
+          "_popularity_score": 4
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnk0MDg0Nzc0",
+          "name": "wp-nginx",
+          "nameWithOwner": "RaHus/wp-nginx",
+          "description": "nginx conf for wordpress with supercache",
+          "url": "https://github.com/RaHus/wp-nginx",
+          "createdAt": "2012-04-20T09:00:52Z",
+          "updatedAt": "2019-01-17T18:05:47Z",
+          "pushedAt": "2012-08-22T13:21:08Z",
+          "isPrivate": false,
+          "isFork": false,
+          "stargazerCount": 1,
+          "forkCount": 0,
+          "isArchived": false,
+          "isDisabled": false,
+          "isEmpty": false,
+          "isMirror": false,
+          "isTemplate": false,
+          "hasIssuesEnabled": true,
+          "hasProjectsEnabled": true,
+          "hasWikiEnabled": true,
+          "hasDiscussionsEnabled": false,
+          "visibility": "PUBLIC",
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "languages": {
+            "totalCount": 1,
+            "totalSize": 1075,
+            "edges": [
+              {
+                "size": 1075,
+                "node": {
+                  "name": "Python",
+                  "color": "#3572A5"
+                }
+              }
+            ]
+          },
+          "repositoryTopics": {
+            "nodes": []
+          },
+          "watchers": {
+            "totalCount": 1
+          },
+          "releases": {
+            "totalCount": 0
+          },
+          "deployments": {
+            "totalCount": 0
+          },
+          "vulnerabilityAlerts": {
+            "totalCount": 0
+          },
+          "fundingLinks": [],
+          "_popularity_score": 2
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkxNTI0NzQ0Nzg=",
+          "name": "japy",
+          "nameWithOwner": "RaHus/japy",
+          "description": "A JSON-API serializer for sqlalchemy orm",
+          "url": "https://github.com/RaHus/japy",
+          "createdAt": "2018-10-10T18:58:35Z",
+          "updatedAt": "2018-10-10T18:58:38Z",
+          "pushedAt": "2018-10-10T18:58:37Z",
+          "isPrivate": false,
+          "isFork": false,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "isArchived": false,
+          "isDisabled": false,
+          "isEmpty": false,
+          "isMirror": false,
+          "isTemplate": false,
+          "hasIssuesEnabled": true,
+          "hasProjectsEnabled": true,
+          "hasWikiEnabled": true,
+          "hasDiscussionsEnabled": false,
+          "visibility": "PUBLIC",
+          "primaryLanguage": null,
+          "languages": {
+            "totalCount": 0,
+            "totalSize": 0,
+            "edges": []
+          },
+          "repositoryTopics": {
+            "nodes": []
+          },
+          "watchers": {
+            "totalCount": 1
+          },
+          "releases": {
+            "totalCount": 0
+          },
+          "deployments": {
+            "totalCount": 0
+          },
+          "vulnerabilityAlerts": {
+            "totalCount": 0
+          },
+          "fundingLinks": [],
+          "_popularity_score": 1
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkyMTE2MTYzNw==",
+          "name": "tmxparser-android",
+          "nameWithOwner": "RaHus/tmxparser-android",
+          "description": "tmxparser for android",
+          "url": "https://github.com/RaHus/tmxparser-android",
+          "createdAt": "2014-06-24T11:02:54Z",
+          "updatedAt": "2017-11-13T14:52:07Z",
+          "pushedAt": "2014-06-24T11:06:55Z",
+          "isPrivate": false,
+          "isFork": false,
+          "stargazerCount": 3,
+          "forkCount": 0,
+          "isArchived": false,
+          "isDisabled": false,
+          "isEmpty": false,
+          "isMirror": false,
+          "isTemplate": false,
+          "hasIssuesEnabled": true,
+          "hasProjectsEnabled": true,
+          "hasWikiEnabled": true,
+          "hasDiscussionsEnabled": false,
+          "visibility": "PUBLIC",
+          "primaryLanguage": {
+            "name": "C",
+            "color": "#555555"
+          },
+          "languages": {
+            "totalCount": 3,
+            "totalSize": 725833,
+            "edges": [
+              {
+                "size": 457832,
+                "node": {
+                  "name": "C",
+                  "color": "#555555"
+                }
+              },
+              {
+                "size": 228228,
+                "node": {
+                  "name": "C++",
+                  "color": "#f34b7d"
+                }
+              },
+              {
+                "size": 39773,
+                "node": {
+                  "name": "Objective-C",
+                  "color": "#438eff"
+                }
+              }
+            ]
+          },
+          "repositoryTopics": {
+            "nodes": []
+          },
+          "watchers": {
+            "totalCount": 2
+          },
+          "releases": {
+            "totalCount": 0
+          },
+          "deployments": {
+            "totalCount": 0
+          },
+          "vulnerabilityAlerts": {
+            "totalCount": 0
+          },
+          "fundingLinks": [],
+          "_popularity_score": 5
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnk2MTE0OTkxMw==",
+          "name": "assignment_aa",
+          "nameWithOwner": "RaHus/assignment_aa",
+          "description": "A sample form web application in Python Pyramid framework",
+          "url": "https://github.com/RaHus/assignment_aa",
+          "createdAt": "2016-06-14T19:25:23Z",
+          "updatedAt": "2016-07-07T13:23:19Z",
+          "pushedAt": "2016-06-20T08:11:38Z",
+          "isPrivate": false,
+          "isFork": false,
+          "stargazerCount": 2,
+          "forkCount": 0,
+          "isArchived": false,
+          "isDisabled": false,
+          "isEmpty": false,
+          "isMirror": false,
+          "isTemplate": false,
+          "hasIssuesEnabled": true,
+          "hasProjectsEnabled": true,
+          "hasWikiEnabled": true,
+          "hasDiscussionsEnabled": false,
+          "visibility": "PUBLIC",
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "languages": {
+            "totalCount": 4,
+            "totalSize": 23304,
+            "edges": [
+              {
+                "size": 18088,
+                "node": {
+                  "name": "Python",
+                  "color": "#3572A5"
+                }
+              },
+              {
+                "size": 1955,
+                "node": {
+                  "name": "JavaScript",
+                  "color": "#f1e05a"
+                }
+              },
+              {
+                "size": 2984,
+                "node": {
+                  "name": "CSS",
+                  "color": "#663399"
+                }
+              },
+              {
+                "size": 277,
+                "node": {
+                  "name": "Makefile",
+                  "color": "#427819"
+                }
+              }
+            ]
+          },
+          "repositoryTopics": {
+            "nodes": []
+          },
+          "watchers": {
+            "totalCount": 1
+          },
+          "releases": {
+            "totalCount": 0
+          },
+          "deployments": {
+            "totalCount": 0
+          },
+          "vulnerabilityAlerts": {
+            "totalCount": 0
+          },
+          "fundingLinks": [],
+          "_popularity_score": 3
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkyNTc1NDEw",
+          "name": "fwscript",
+          "nameWithOwner": "RaHus/fwscript",
+          "description": "Init.d ready script that sets up a iptables/ipset firewall",
+          "url": "https://github.com/RaHus/fwscript",
+          "createdAt": "2011-10-14T09:57:49Z",
+          "updatedAt": "2016-05-27T18:48:20Z",
+          "pushedAt": "2011-10-14T09:58:06Z",
+          "isPrivate": false,
+          "isFork": false,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "isArchived": false,
+          "isDisabled": false,
+          "isEmpty": false,
+          "isMirror": false,
+          "isTemplate": false,
+          "hasIssuesEnabled": true,
+          "hasProjectsEnabled": true,
+          "hasWikiEnabled": true,
+          "hasDiscussionsEnabled": false,
+          "visibility": "PUBLIC",
+          "primaryLanguage": {
+            "name": "Shell",
+            "color": "#89e051"
+          },
+          "languages": {
+            "totalCount": 1,
+            "totalSize": 3045,
+            "edges": [
+              {
+                "size": 3045,
+                "node": {
+                  "name": "Shell",
+                  "color": "#89e051"
+                }
+              }
+            ]
+          },
+          "repositoryTopics": {
+            "nodes": []
+          },
+          "watchers": {
+            "totalCount": 1
+          },
+          "releases": {
+            "totalCount": 0
+          },
+          "deployments": {
+            "totalCount": 0
+          },
+          "vulnerabilityAlerts": {
+            "totalCount": 0
+          },
+          "fundingLinks": [],
+          "_popularity_score": 1
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnk0NTU1NTk4Nw==",
+          "name": "sortinplace",
+          "nameWithOwner": "RaHus/sortinplace",
+          "description": null,
+          "url": "https://github.com/RaHus/sortinplace",
+          "createdAt": "2015-11-04T17:38:04Z",
+          "updatedAt": "2015-11-21T15:45:16Z",
+          "pushedAt": "2015-11-04T17:41:26Z",
+          "isPrivate": false,
+          "isFork": false,
+          "stargazerCount": 2,
+          "forkCount": 0,
+          "isArchived": false,
+          "isDisabled": false,
+          "isEmpty": false,
+          "isMirror": false,
+          "isTemplate": false,
+          "hasIssuesEnabled": true,
+          "hasProjectsEnabled": true,
+          "hasWikiEnabled": true,
+          "hasDiscussionsEnabled": false,
+          "visibility": "PUBLIC",
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "languages": {
+            "totalCount": 1,
+            "totalSize": 1949,
+            "edges": [
+              {
+                "size": 1949,
+                "node": {
+                  "name": "Python",
+                  "color": "#3572A5"
+                }
+              }
+            ]
+          },
+          "repositoryTopics": {
+            "nodes": []
+          },
+          "watchers": {
+            "totalCount": 1
+          },
+          "releases": {
+            "totalCount": 0
+          },
+          "deployments": {
+            "totalCount": 0
+          },
+          "vulnerabilityAlerts": {
+            "totalCount": 0
+          },
+          "fundingLinks": [],
+          "_popularity_score": 3
+        }
+      ]
+    },
+    "forkedRepositories": {
+      "totalCount": 17,
+      "nodes": [
+        {
+          "id": "R_kgDONsXniw",
+          "name": "tinymce-plugins",
+          "nameWithOwner": "RaHus/tinymce-plugins",
+          "description": "tinymce premium plugins ",
+          "url": "https://github.com/RaHus/tinymce-plugins",
+          "createdAt": "2025-01-19T09:30:18Z",
+          "updatedAt": "2025-01-19T09:30:18Z",
+          "pushedAt": "2024-03-21T21:22:41Z",
+          "isPrivate": false,
+          "isFork": true,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "parent": {
+            "nameWithOwner": "GamerGirlandCo/fuck-you-tinymce",
+            "url": "https://github.com/GamerGirlandCo/fuck-you-tinymce",
+            "owner": {
+              "login": "GamerGirlandCo"
+            },
+            "stargazerCount": 38,
+            "forkCount": 8
+          },
+          "_popularity_score": 0
+        },
+        {
+          "id": "R_kgDOHpGkHQ",
+          "name": "reactstrap",
+          "nameWithOwner": "RaHus/reactstrap",
+          "description": "Simple React Bootstrap 5 components",
+          "url": "https://github.com/RaHus/reactstrap",
+          "createdAt": "2022-07-11T18:06:00Z",
+          "updatedAt": "2022-07-11T11:18:20Z",
+          "pushedAt": "2022-07-08T02:30:48Z",
+          "isPrivate": false,
+          "isFork": true,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "parent": {
+            "nameWithOwner": "reactstrap/reactstrap",
+            "url": "https://github.com/reactstrap/reactstrap",
+            "owner": {
+              "login": "reactstrap"
+            },
+            "stargazerCount": 10565,
+            "forkCount": 1299
+          },
+          "_popularity_score": 0
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkxNjU0ODM3ODY=",
+          "name": "pyramid_mako",
+          "nameWithOwner": "RaHus/pyramid_mako",
+          "description": "Mako templating system bindings for the Pyramid web framework",
+          "url": "https://github.com/RaHus/pyramid_mako",
+          "createdAt": "2019-01-13T08:43:06Z",
+          "updatedAt": "2019-01-13T08:43:09Z",
+          "pushedAt": "2016-11-28T21:00:09Z",
+          "isPrivate": false,
+          "isFork": true,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "parent": {
+            "nameWithOwner": "Pylons/pyramid_mako",
+            "url": "https://github.com/Pylons/pyramid_mako",
+            "owner": {
+              "login": "Pylons"
+            },
+            "stargazerCount": 23,
+            "forkCount": 24
+          },
+          "_popularity_score": 0
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkxMDc3NTk4NzI=",
+          "name": "pyramid_mailer",
+          "nameWithOwner": "RaHus/pyramid_mailer",
+          "description": "A package for sending email from your Pyramid application",
+          "url": "https://github.com/RaHus/pyramid_mailer",
+          "createdAt": "2017-10-21T07:15:23Z",
+          "updatedAt": "2017-10-21T07:15:25Z",
+          "pushedAt": "2017-10-21T20:17:42Z",
+          "isPrivate": false,
+          "isFork": true,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "parent": {
+            "nameWithOwner": "Pylons/pyramid_mailer",
+            "url": "https://github.com/Pylons/pyramid_mailer",
+            "owner": {
+              "login": "Pylons"
+            },
+            "stargazerCount": 50,
+            "forkCount": 40
+          },
+          "_popularity_score": 0
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkxMDQxMTgwNDA=",
+          "name": "cpython",
+          "nameWithOwner": "RaHus/cpython",
+          "description": "The Python programming language",
+          "url": "https://github.com/RaHus/cpython",
+          "createdAt": "2017-09-19T19:19:49Z",
+          "updatedAt": "2017-09-19T19:20:15Z",
+          "pushedAt": "2017-09-19T19:10:50Z",
+          "isPrivate": false,
+          "isFork": true,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "parent": {
+            "nameWithOwner": "python/cpython",
+            "url": "https://github.com/python/cpython",
+            "owner": {
+              "login": "python"
+            },
+            "stargazerCount": 67519,
+            "forkCount": 32158
+          },
+          "_popularity_score": 0
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnk4MjMxNzI1Mw==",
+          "name": "pyramid_uwsgi_sessions",
+          "nameWithOwner": "RaHus/pyramid_uwsgi_sessions",
+          "description": "Pyramid web framework session factory backed by UWSGI Cache",
+          "url": "https://github.com/RaHus/pyramid_uwsgi_sessions",
+          "createdAt": "2017-02-17T16:41:14Z",
+          "updatedAt": "2017-02-17T16:42:53Z",
+          "pushedAt": "2017-02-06T20:38:05Z",
+          "isPrivate": false,
+          "isFork": true,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "parent": {
+            "nameWithOwner": "ericrasmussen/pyramid_redis_sessions",
+            "url": "https://github.com/ericrasmussen/pyramid_redis_sessions",
+            "owner": {
+              "login": "ericrasmussen"
+            },
+            "stargazerCount": 43,
+            "forkCount": 26
+          },
+          "_popularity_score": 0
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnk3ODMzMDc1Mw==",
+          "name": "quotient-filter",
+          "nameWithOwner": "RaHus/quotient-filter",
+          "description": "a quotient filter written in C",
+          "url": "https://github.com/RaHus/quotient-filter",
+          "createdAt": "2017-01-08T08:30:02Z",
+          "updatedAt": "2017-01-08T08:30:05Z",
+          "pushedAt": "2015-01-08T07:45:41Z",
+          "isPrivate": false,
+          "isFork": true,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "C",
+            "color": "#555555"
+          },
+          "parent": {
+            "nameWithOwner": "vedantk/quotient-filter",
+            "url": "https://github.com/vedantk/quotient-filter",
+            "owner": {
+              "login": "vedantk"
+            },
+            "stargazerCount": 84,
+            "forkCount": 19
+          },
+          "_popularity_score": 0
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnk3ODIzOTE4MQ==",
+          "name": "pyramid-jsonapi",
+          "nameWithOwner": "RaHus/pyramid-jsonapi",
+          "description": "Auto-build JSON API from sqlalchemy models using the pyramid framework",
+          "url": "https://github.com/RaHus/pyramid-jsonapi",
+          "createdAt": "2017-01-06T21:12:02Z",
+          "updatedAt": "2017-01-06T21:12:04Z",
+          "pushedAt": "2016-08-23T22:56:51Z",
+          "isPrivate": false,
+          "isFork": true,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "parent": {
+            "nameWithOwner": "colinhiggs/pyramid-jsonapi",
+            "url": "https://github.com/colinhiggs/pyramid-jsonapi",
+            "owner": {
+              "login": "colinhiggs"
+            },
+            "stargazerCount": 27,
+            "forkCount": 15
+          },
+          "_popularity_score": 0
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnk2MTUyNzcyNQ==",
+          "name": "sphinx-markdown-test",
+          "nameWithOwner": "RaHus/sphinx-markdown-test",
+          "description": "Repo for testing Sphinx with RST & Markdown",
+          "url": "https://github.com/RaHus/sphinx-markdown-test",
+          "createdAt": "2016-06-20T08:00:39Z",
+          "updatedAt": "2016-06-20T08:00:40Z",
+          "pushedAt": "2015-10-16T18:46:32Z",
+          "isPrivate": false,
+          "isFork": true,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "parent": {
+            "nameWithOwner": "ericholscher/sphinx-markdown-test",
+            "url": "https://github.com/ericholscher/sphinx-markdown-test",
+            "owner": {
+              "login": "ericholscher"
+            },
+            "stargazerCount": 25,
+            "forkCount": 84
+          },
+          "_popularity_score": 0
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnk2MDE2MjIxNg==",
+          "name": "flask",
+          "nameWithOwner": "RaHus/flask",
+          "description": "A microframework based on Werkzeug, Jinja2 and good intentions",
+          "url": "https://github.com/RaHus/flask",
+          "createdAt": "2016-06-01T09:10:17Z",
+          "updatedAt": "2016-06-01T09:10:19Z",
+          "pushedAt": "2016-06-08T10:00:14Z",
+          "isPrivate": false,
+          "isFork": true,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "parent": {
+            "nameWithOwner": "pallets/flask",
+            "url": "https://github.com/pallets/flask",
+            "owner": {
+              "login": "pallets"
+            },
+            "stargazerCount": 69756,
+            "forkCount": 16473
+          },
+          "_popularity_score": 0
+        }
+      ]
+    },
+    "starredRepositories": {
+      "totalCount": 19,
+      "nodes": [
+        {
+          "id": "R_kgDOLF7cpQ",
+          "name": "ec2-action-builder",
+          "nameWithOwner": "NextChapterSoftware/ec2-action-builder",
+          "owner": {
+            "login": "NextChapterSoftware"
+          },
+          "description": "This is a custom GitHub action to provision and manage self-hosted runners using AWS EC2 On-Demand and/or Spot instances.",
+          "url": "https://github.com/NextChapterSoftware/ec2-action-builder",
+          "stargazerCount": 19,
+          "forkCount": 10,
+          "primaryLanguage": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          },
+          "createdAt": "2024-01-17T08:53:38Z",
+          "updatedAt": "2025-06-11T09:11:33Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnk3NzY3NTU4Nw==",
+          "name": "json-api-react-redux-example",
+          "nameWithOwner": "yury-dymov/json-api-react-redux-example",
+          "owner": {
+            "login": "yury-dymov"
+          },
+          "description": "React Application With Redux And JSON API",
+          "url": "https://github.com/yury-dymov/json-api-react-redux-example",
+          "stargazerCount": 25,
+          "forkCount": 8,
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "createdAt": "2016-12-30T09:15:36Z",
+          "updatedAt": "2021-05-09T07:51:21Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnk4NTYzNDE0NA==",
+          "name": "smart-contracts",
+          "nameWithOwner": "TokenMarketNet/smart-contracts",
+          "owner": {
+            "login": "TokenMarketNet"
+          },
+          "description": "Ethereum smart contracts for security and utility tokens",
+          "url": "https://github.com/TokenMarketNet/smart-contracts",
+          "stargazerCount": 1340,
+          "forkCount": 563,
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "createdAt": "2017-03-20T22:36:58Z",
+          "updatedAt": "2025-06-14T16:42:55Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkzNDkyMTExNg==",
+          "name": "bcc",
+          "nameWithOwner": "iovisor/bcc",
+          "owner": {
+            "login": "iovisor"
+          },
+          "description": "BCC - Tools for BPF-based Linux IO analysis, networking, monitoring, and more",
+          "url": "https://github.com/iovisor/bcc",
+          "stargazerCount": 21474,
+          "forkCount": 3969,
+          "primaryLanguage": {
+            "name": "C",
+            "color": "#555555"
+          },
+          "createdAt": "2015-05-01T19:52:32Z",
+          "updatedAt": "2025-06-16T10:56:14Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnk2MTE0OTkxMw==",
+          "name": "assignment_aa",
+          "nameWithOwner": "RaHus/assignment_aa",
+          "owner": {
+            "login": "RaHus"
+          },
+          "description": "A sample form web application in Python Pyramid framework",
+          "url": "https://github.com/RaHus/assignment_aa",
+          "stargazerCount": 2,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "createdAt": "2016-06-14T19:25:23Z",
+          "updatedAt": "2016-07-07T13:23:19Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnk0MjQwNDkxMQ==",
+          "name": "mist.io",
+          "nameWithOwner": "johnnyWalnut/mist.io",
+          "owner": {
+            "login": "johnnyWalnut"
+          },
+          "description": "Cloud management in your pocket",
+          "url": "https://github.com/johnnyWalnut/mist.io",
+          "stargazerCount": 1,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "createdAt": "2015-09-13T17:11:48Z",
+          "updatedAt": "2016-06-01T17:26:01Z",
+          "isPrivate": false,
+          "isFork": true
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkyMTE2MTYzNw==",
+          "name": "tmxparser-android",
+          "nameWithOwner": "RaHus/tmxparser-android",
+          "owner": {
+            "login": "RaHus"
+          },
+          "description": "tmxparser for android",
+          "url": "https://github.com/RaHus/tmxparser-android",
+          "stargazerCount": 3,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "C",
+            "color": "#555555"
+          },
+          "createdAt": "2014-06-24T11:02:54Z",
+          "updatedAt": "2017-11-13T14:52:07Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnk0NTU1NTk4Nw==",
+          "name": "sortinplace",
+          "nameWithOwner": "RaHus/sortinplace",
+          "owner": {
+            "login": "RaHus"
+          },
+          "description": null,
+          "url": "https://github.com/RaHus/sortinplace",
+          "stargazerCount": 2,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "createdAt": "2015-11-04T17:38:04Z",
+          "updatedAt": "2015-11-21T15:45:16Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkxMDIwNjM5",
+          "name": "pyramid",
+          "nameWithOwner": "Pylons/pyramid",
+          "owner": {
+            "login": "Pylons"
+          },
+          "description": "Pyramid - A Python web framework",
+          "url": "https://github.com/Pylons/pyramid",
+          "stargazerCount": 4031,
+          "forkCount": 887,
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "createdAt": "2010-10-24T22:00:35Z",
+          "updatedAt": "2025-06-14T01:56:49Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkxMzg0MzY1NA==",
+          "name": "glitch-overlays",
+          "nameWithOwner": "tinyspeck/glitch-overlays",
+          "owner": {
+            "login": "tinyspeck"
+          },
+          "description": "Overlays (like max quoin rainbows and achievement badges) from Glitch",
+          "url": "https://github.com/tinyspeck/glitch-overlays",
+          "stargazerCount": 97,
+          "forkCount": 80,
+          "primaryLanguage": null,
+          "createdAt": "2013-10-24T20:36:28Z",
+          "updatedAt": "2025-03-15T03:00:15Z",
+          "isPrivate": false,
+          "isFork": false
+        }
+      ]
+    },
+    "watching": {
+      "totalCount": 24,
+      "nodes": [
+        {
+          "id": "R_kgDONffsqA",
+          "name": "RaHus",
+          "nameWithOwner": "RaHus/RaHus",
+          "owner": {
+            "login": "RaHus"
+          },
+          "description": "Readme Repo",
+          "url": "https://github.com/RaHus/RaHus",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": null,
+          "createdAt": "2024-12-18T20:43:04Z",
+          "updatedAt": "2025-05-29T12:35:47Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkxNjU0ODM3ODY=",
+          "name": "pyramid_mako",
+          "nameWithOwner": "RaHus/pyramid_mako",
+          "owner": {
+            "login": "RaHus"
+          },
+          "description": "Mako templating system bindings for the Pyramid web framework",
+          "url": "https://github.com/RaHus/pyramid_mako",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "createdAt": "2019-01-13T08:43:06Z",
+          "updatedAt": "2019-01-13T08:43:09Z",
+          "isPrivate": false,
+          "isFork": true
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkxNTI0NzQ0Nzg=",
+          "name": "japy",
+          "nameWithOwner": "RaHus/japy",
+          "owner": {
+            "login": "RaHus"
+          },
+          "description": "A JSON-API serializer for sqlalchemy orm",
+          "url": "https://github.com/RaHus/japy",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": null,
+          "createdAt": "2018-10-10T18:58:35Z",
+          "updatedAt": "2018-10-10T18:58:38Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkxMDc3NTk4NzI=",
+          "name": "pyramid_mailer",
+          "nameWithOwner": "RaHus/pyramid_mailer",
+          "owner": {
+            "login": "RaHus"
+          },
+          "description": "A package for sending email from your Pyramid application",
+          "url": "https://github.com/RaHus/pyramid_mailer",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "createdAt": "2017-10-21T07:15:23Z",
+          "updatedAt": "2017-10-21T07:15:25Z",
+          "isPrivate": false,
+          "isFork": true
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkxMDQxMTgwNDA=",
+          "name": "cpython",
+          "nameWithOwner": "RaHus/cpython",
+          "owner": {
+            "login": "RaHus"
+          },
+          "description": "The Python programming language",
+          "url": "https://github.com/RaHus/cpython",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "createdAt": "2017-09-19T19:19:49Z",
+          "updatedAt": "2017-09-19T19:20:15Z",
+          "isPrivate": false,
+          "isFork": true
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnk4MjMxNzI1Mw==",
+          "name": "pyramid_uwsgi_sessions",
+          "nameWithOwner": "RaHus/pyramid_uwsgi_sessions",
+          "owner": {
+            "login": "RaHus"
+          },
+          "description": "Pyramid web framework session factory backed by UWSGI Cache",
+          "url": "https://github.com/RaHus/pyramid_uwsgi_sessions",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "createdAt": "2017-02-17T16:41:14Z",
+          "updatedAt": "2017-02-17T16:42:53Z",
+          "isPrivate": false,
+          "isFork": true
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnk3ODMzMDc1Mw==",
+          "name": "quotient-filter",
+          "nameWithOwner": "RaHus/quotient-filter",
+          "owner": {
+            "login": "RaHus"
+          },
+          "description": "a quotient filter written in C",
+          "url": "https://github.com/RaHus/quotient-filter",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "C",
+            "color": "#555555"
+          },
+          "createdAt": "2017-01-08T08:30:02Z",
+          "updatedAt": "2017-01-08T08:30:05Z",
+          "isPrivate": false,
+          "isFork": true
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnk3ODIzOTE4MQ==",
+          "name": "pyramid-jsonapi",
+          "nameWithOwner": "RaHus/pyramid-jsonapi",
+          "owner": {
+            "login": "RaHus"
+          },
+          "description": "Auto-build JSON API from sqlalchemy models using the pyramid framework",
+          "url": "https://github.com/RaHus/pyramid-jsonapi",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "createdAt": "2017-01-06T21:12:02Z",
+          "updatedAt": "2017-01-06T21:12:04Z",
+          "isPrivate": false,
+          "isFork": true
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnk2MTUyNzcyNQ==",
+          "name": "sphinx-markdown-test",
+          "nameWithOwner": "RaHus/sphinx-markdown-test",
+          "owner": {
+            "login": "RaHus"
+          },
+          "description": "Repo for testing Sphinx with RST & Markdown",
+          "url": "https://github.com/RaHus/sphinx-markdown-test",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "createdAt": "2016-06-20T08:00:39Z",
+          "updatedAt": "2016-06-20T08:00:40Z",
+          "isPrivate": false,
+          "isFork": true
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnk2MTE0OTkxMw==",
+          "name": "assignment_aa",
+          "nameWithOwner": "RaHus/assignment_aa",
+          "owner": {
+            "login": "RaHus"
+          },
+          "description": "A sample form web application in Python Pyramid framework",
+          "url": "https://github.com/RaHus/assignment_aa",
+          "stargazerCount": 2,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "createdAt": "2016-06-14T19:25:23Z",
+          "updatedAt": "2016-07-07T13:23:19Z",
+          "isPrivate": false,
+          "isFork": false
+        }
+      ]
+    },
+    "gists": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "issues": {
+      "totalCount": 7,
+      "nodes": [
+        {
+          "id": "I_kwDOIWuq586WqE-W",
+          "number": 16039,
+          "title": "[Question]: llama-parse + GoogleDriveReader",
+          "url": "https://github.com/run-llama/llama_index/issues/16039",
+          "createdAt": "2024-09-16T06:30:42Z",
+          "updatedAt": "2025-04-19T16:00:42Z",
+          "state": "CLOSED",
+          "stateReason": "NOT_PLANNED",
+          "closed": true,
+          "closedAt": "2025-04-19T16:00:41Z",
+          "repository": {
+            "name": "llama_index",
+            "nameWithOwner": "run-llama/llama_index",
+            "owner": {
+              "login": "run-llama"
+            }
+          },
+          "author": {
+            "login": "RaHus"
+          },
+          "comments": {
+            "totalCount": 1
+          },
+          "reactions": {
+            "totalCount": 1
+          },
+          "participants": {
+            "totalCount": 1
+          }
+        },
+        {
+          "id": "I_kwDOIWuq586WOGNM",
+          "number": 15964,
+          "title": "[Question]: how to Integrate SmartPDFLoader with SimpleDirectoryReader?",
+          "url": "https://github.com/run-llama/llama_index/issues/15964",
+          "createdAt": "2024-09-11T17:08:07Z",
+          "updatedAt": "2025-04-11T02:49:26Z",
+          "state": "CLOSED",
+          "stateReason": "COMPLETED",
+          "closed": true,
+          "closedAt": "2025-04-11T02:49:26Z",
+          "repository": {
+            "name": "llama_index",
+            "nameWithOwner": "run-llama/llama_index",
+            "owner": {
+              "login": "run-llama"
+            }
+          },
+          "author": {
+            "login": "RaHus"
+          },
+          "comments": {
+            "totalCount": 8
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 2
+          }
+        },
+        {
+          "id": "I_kwDOIWuq586Zqvo2",
+          "number": 16484,
+          "title": "[Question]: example QueryPipeline with custom component that supports history",
+          "url": "https://github.com/run-llama/llama_index/issues/16484",
+          "createdAt": "2024-10-10T08:47:55Z",
+          "updatedAt": "2024-10-10T21:03:49Z",
+          "state": "CLOSED",
+          "stateReason": "COMPLETED",
+          "closed": true,
+          "closedAt": "2024-10-10T21:03:49Z",
+          "repository": {
+            "name": "llama_index",
+            "nameWithOwner": "run-llama/llama_index",
+            "owner": {
+              "login": "run-llama"
+            }
+          },
+          "author": {
+            "login": "RaHus"
+          },
+          "comments": {
+            "totalCount": 1
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 2
+          }
+        },
+        {
+          "id": "I_kwDOAH47AM6EMt1B",
+          "number": 735,
+          "title": "Issue updating aggregate when setting foreign key to Null",
+          "url": "https://github.com/kvesteri/sqlalchemy-utils/issues/735",
+          "createdAt": "2024-04-01T09:42:04Z",
+          "updatedAt": "2024-04-22T08:33:51Z",
+          "state": "OPEN",
+          "stateReason": null,
+          "closed": false,
+          "closedAt": null,
+          "repository": {
+            "name": "sqlalchemy-utils",
+            "nameWithOwner": "kvesteri/sqlalchemy-utils",
+            "owner": {
+              "login": "kvesteri"
+            }
+          },
+          "author": {
+            "login": "RaHus"
+          },
+          "comments": {
+            "totalCount": 1
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 1
+          }
+        },
+        {
+          "id": "MDU6SXNzdWUyNjU4MjA5NjQ=",
+          "number": 86,
+          "title": "bcc field visibility with `pyramid_mailer debug` ",
+          "url": "https://github.com/Pylons/pyramid_mailer/issues/86",
+          "createdAt": "2017-10-16T15:54:22Z",
+          "updatedAt": "2018-05-30T17:27:58Z",
+          "state": "CLOSED",
+          "stateReason": "COMPLETED",
+          "closed": true,
+          "closedAt": "2018-05-29T17:01:45Z",
+          "repository": {
+            "name": "pyramid_mailer",
+            "nameWithOwner": "Pylons/pyramid_mailer",
+            "owner": {
+              "login": "Pylons"
+            }
+          },
+          "author": {
+            "login": "RaHus"
+          },
+          "comments": {
+            "totalCount": 14
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 5
+          }
+        },
+        {
+          "id": "MDU6SXNzdWUxMTQ3Njg1ODI=",
+          "number": 2071,
+          "title": "Tox tests for python 2.6 fail due to WebTest requiring OrderedDict",
+          "url": "https://github.com/Pylons/pyramid/issues/2071",
+          "createdAt": "2015-11-03T08:37:12Z",
+          "updatedAt": "2015-11-03T15:04:19Z",
+          "state": "CLOSED",
+          "stateReason": "COMPLETED",
+          "closed": true,
+          "closedAt": "2015-11-03T15:04:19Z",
+          "repository": {
+            "name": "pyramid",
+            "nameWithOwner": "Pylons/pyramid",
+            "owner": {
+              "login": "Pylons"
+            }
+          },
+          "author": {
+            "login": "RaHus"
+          },
+          "comments": {
+            "totalCount": 5
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 2
+          }
+        },
+        {
+          "id": "MDU6SXNzdWUxODcyNjk4",
+          "number": 7,
+          "title": "regex slowness",
+          "url": "https://github.com/axiak/pyre2/issues/7",
+          "createdAt": "2011-10-11T08:32:23Z",
+          "updatedAt": "2012-11-08T22:19:24Z",
+          "state": "OPEN",
+          "stateReason": null,
+          "closed": false,
+          "closedAt": null,
+          "repository": {
+            "name": "pyre2",
+            "nameWithOwner": "axiak/pyre2",
+            "owner": {
+              "login": "axiak"
+            }
+          },
+          "author": {
+            "login": "RaHus"
+          },
+          "comments": {
+            "totalCount": 2
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 3
+          }
+        }
+      ]
+    },
+    "pullRequests": {
+      "totalCount": 8,
+      "nodes": [
+        {
+          "id": "MDExOlB1bGxSZXF1ZXN0NzIzMjY2OTA=",
+          "number": 1848,
+          "title": "Add version switch to flask cli",
+          "url": "https://github.com/pallets/flask/pull/1848",
+          "createdAt": "2016-06-02T10:59:01Z",
+          "updatedAt": "2020-11-14T04:52:48Z",
+          "state": "MERGED",
+          "merged": true,
+          "mergedAt": "2016-06-02T11:53:13Z",
+          "closedAt": "2016-06-02T11:53:13Z",
+          "isDraft": false,
+          "repository": {
+            "name": "flask",
+            "nameWithOwner": "pallets/flask",
+            "owner": {
+              "login": "pallets"
+            }
+          },
+          "author": {
+            "login": "RaHus"
+          },
+          "comments": {
+            "totalCount": 0
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 2
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 0
+          },
+          "commits": {
+            "totalCount": 2
+          },
+          "additions": 26,
+          "deletions": 3,
+          "changedFiles": 1
+        },
+        {
+          "id": "MDExOlB1bGxSZXF1ZXN0NzMwOTA4ODA=",
+          "number": 1898,
+          "title": "Per blueprint jsoncoding #1710",
+          "url": "https://github.com/pallets/flask/pull/1898",
+          "createdAt": "2016-06-08T17:51:06Z",
+          "updatedAt": "2020-11-14T03:43:25Z",
+          "state": "MERGED",
+          "merged": true,
+          "mergedAt": "2017-04-24T17:16:21Z",
+          "closedAt": "2017-04-24T17:16:21Z",
+          "isDraft": false,
+          "repository": {
+            "name": "flask",
+            "nameWithOwner": "pallets/flask",
+            "owner": {
+              "login": "pallets"
+            }
+          },
+          "author": {
+            "login": "RaHus"
+          },
+          "comments": {
+            "totalCount": 0
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 3
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 0
+          },
+          "commits": {
+            "totalCount": 2
+          },
+          "additions": 53,
+          "deletions": 2,
+          "changedFiles": 3
+        },
+        {
+          "id": "MDExOlB1bGxSZXF1ZXN0NzIxNjM5MTY=",
+          "number": 1843,
+          "title": "Mention the template name conflict issue in blueprint templates docs",
+          "url": "https://github.com/pallets/flask/pull/1843",
+          "createdAt": "2016-06-01T11:25:18Z",
+          "updatedAt": "2018-10-23T17:43:49Z",
+          "state": "MERGED",
+          "merged": true,
+          "mergedAt": "2016-06-04T06:25:16Z",
+          "closedAt": "2016-06-04T06:25:16Z",
+          "isDraft": false,
+          "repository": {
+            "name": "flask",
+            "nameWithOwner": "pallets/flask",
+            "owner": {
+              "login": "pallets"
+            }
+          },
+          "author": {
+            "login": "RaHus"
+          },
+          "comments": {
+            "totalCount": 4
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 4
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 0
+          },
+          "commits": {
+            "totalCount": 2
+          },
+          "additions": 15,
+          "deletions": 6,
+          "changedFiles": 1
+        },
+        {
+          "id": "MDExOlB1bGxSZXF1ZXN0MTQ3OTYxMjky",
+          "number": 87,
+          "title": "`DebugMailer` optionally include bcc information on send",
+          "url": "https://github.com/Pylons/pyramid_mailer/pull/87",
+          "createdAt": "2017-10-21T20:27:45Z",
+          "updatedAt": "2017-10-22T16:30:10Z",
+          "state": "MERGED",
+          "merged": true,
+          "mergedAt": "2017-10-22T06:22:08Z",
+          "closedAt": "2017-10-22T06:22:08Z",
+          "isDraft": false,
+          "repository": {
+            "name": "pyramid_mailer",
+            "nameWithOwner": "Pylons/pyramid_mailer",
+            "owner": {
+              "login": "Pylons"
+            }
+          },
+          "author": {
+            "login": "RaHus"
+          },
+          "comments": {
+            "totalCount": 7
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 3
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 0
+          },
+          "commits": {
+            "totalCount": 1
+          },
+          "additions": 27,
+          "deletions": 4,
+          "changedFiles": 4
+        },
+        {
+          "id": "MDExOlB1bGxSZXF1ZXN0NzIxMzUyMDk=",
+          "number": 39,
+          "title": "fix script_location in docs to show a placeholder value",
+          "url": "https://github.com/ergo/ziggurat_foundations/pull/39",
+          "createdAt": "2016-06-01T07:38:15Z",
+          "updatedAt": "2016-06-03T16:45:35Z",
+          "state": "CLOSED",
+          "merged": false,
+          "mergedAt": null,
+          "closedAt": "2016-06-03T16:45:17Z",
+          "isDraft": false,
+          "repository": {
+            "name": "ziggurat_foundations",
+            "nameWithOwner": "ergo/ziggurat_foundations",
+            "owner": {
+              "login": "ergo"
+            }
+          },
+          "author": {
+            "login": "RaHus"
+          },
+          "comments": {
+            "totalCount": 6
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 2
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 0
+          },
+          "commits": {
+            "totalCount": 1
+          },
+          "additions": 1,
+          "deletions": 1,
+          "changedFiles": 1
+        },
+        {
+          "id": "MDExOlB1bGxSZXF1ZXN0NDkwNTg0MjY=",
+          "number": 2050,
+          "title": "Convert timeout argument to int values when applicable",
+          "url": "https://github.com/Pylons/pyramid/pull/2050",
+          "createdAt": "2015-10-28T19:56:53Z",
+          "updatedAt": "2015-11-13T05:52:38Z",
+          "state": "CLOSED",
+          "merged": false,
+          "mergedAt": null,
+          "closedAt": "2015-11-13T04:53:30Z",
+          "isDraft": false,
+          "repository": {
+            "name": "pyramid",
+            "nameWithOwner": "Pylons/pyramid",
+            "owner": {
+              "login": "Pylons"
+            }
+          },
+          "author": {
+            "login": "RaHus"
+          },
+          "comments": {
+            "totalCount": 14
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 5
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 0
+          },
+          "commits": {
+            "totalCount": 7
+          },
+          "additions": 106,
+          "deletions": 8,
+          "changedFiles": 6
+        },
+        {
+          "id": "MDExOlB1bGxSZXF1ZXN0NDk1MzQ4NjA=",
+          "number": 2075,
+          "title": "Include backported ordereddict package from PYPI when using python 2.…",
+          "url": "https://github.com/Pylons/pyramid/pull/2075",
+          "createdAt": "2015-11-03T09:43:21Z",
+          "updatedAt": "2015-11-03T13:29:05Z",
+          "state": "CLOSED",
+          "merged": false,
+          "mergedAt": null,
+          "closedAt": "2015-11-03T13:29:05Z",
+          "isDraft": false,
+          "repository": {
+            "name": "pyramid",
+            "nameWithOwner": "Pylons/pyramid",
+            "owner": {
+              "login": "Pylons"
+            }
+          },
+          "author": {
+            "login": "RaHus"
+          },
+          "comments": {
+            "totalCount": 3
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 2
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 0
+          },
+          "commits": {
+            "totalCount": 1
+          },
+          "additions": 3,
+          "deletions": 0,
+          "changedFiles": 1
+        },
+        {
+          "id": "MDExOlB1bGxSZXF1ZXN0NDg5NzUzNDY=",
+          "number": 2045,
+          "title": "Convert timeout argument to int values when applicable",
+          "url": "https://github.com/Pylons/pyramid/pull/2045",
+          "createdAt": "2015-10-28T08:14:11Z",
+          "updatedAt": "2015-10-28T18:07:52Z",
+          "state": "CLOSED",
+          "merged": false,
+          "mergedAt": null,
+          "closedAt": "2015-10-28T15:36:33Z",
+          "isDraft": false,
+          "repository": {
+            "name": "pyramid",
+            "nameWithOwner": "Pylons/pyramid",
+            "owner": {
+              "login": "Pylons"
+            }
+          },
+          "author": {
+            "login": "RaHus"
+          },
+          "comments": {
+            "totalCount": 2
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 2
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 0
+          },
+          "commits": {
+            "totalCount": 1
+          },
+          "additions": 18,
+          "deletions": 1,
+          "changedFiles": 3
+        }
+      ]
+    },
+    "issueComments": {
+      "totalCount": 44,
+      "nodes": [
+        {
+          "id": "IC_kwDOJYd5Dc6qIHl5",
+          "createdAt": "2025-05-06T11:39:39Z",
+          "updatedAt": "2025-05-06T11:39:39Z",
+          "author": {
+            "login": "RaHus"
+          },
+          "issue": {
+            "number": 7343,
+            "title": "Sorry, you have exhausted the agent mode usage limit. Please switch to ask mode and try again later.",
+            "repository": {
+              "name": "vscode-copilot-release",
+              "nameWithOwner": "microsoft/vscode-copilot-release"
+            }
+          },
+          "reactions": {
+            "totalCount": 1
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        },
+        {
+          "id": "IC_kwDOJYd5Dc6pjTGR",
+          "createdAt": "2025-05-01T10:22:16Z",
+          "updatedAt": "2025-05-01T10:26:29Z",
+          "author": {
+            "login": "RaHus"
+          },
+          "issue": {
+            "number": 3629,
+            "title": "generating edits so slow with Github Copilot Edits",
+            "repository": {
+              "name": "vscode-copilot-release",
+              "nameWithOwner": "microsoft/vscode-copilot-release"
+            }
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        },
+        {
+          "id": "IC_kwDOIWuq586LvAwg",
+          "createdAt": "2024-09-11T18:10:27Z",
+          "updatedAt": "2024-09-11T18:10:27Z",
+          "author": {
+            "login": "RaHus"
+          },
+          "issue": {
+            "number": 15964,
+            "title": "[Question]: how to Integrate SmartPDFLoader with SimpleDirectoryReader?",
+            "repository": {
+              "name": "llama_index",
+              "nameWithOwner": "run-llama/llama_index"
+            }
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        },
+        {
+          "id": "IC_kwDOIWuq586Lum0o",
+          "createdAt": "2024-09-11T17:14:31Z",
+          "updatedAt": "2024-09-11T17:14:31Z",
+          "author": {
+            "login": "RaHus"
+          },
+          "issue": {
+            "number": 15964,
+            "title": "[Question]: how to Integrate SmartPDFLoader with SimpleDirectoryReader?",
+            "repository": {
+              "name": "llama_index",
+              "nameWithOwner": "run-llama/llama_index"
+            }
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        },
+        {
+          "id": "IC_kwDOIWuq586LukyN",
+          "createdAt": "2024-09-11T17:10:20Z",
+          "updatedAt": "2024-09-11T17:10:20Z",
+          "author": {
+            "login": "RaHus"
+          },
+          "issue": {
+            "number": 15964,
+            "title": "[Question]: how to Integrate SmartPDFLoader with SimpleDirectoryReader?",
+            "repository": {
+              "name": "llama_index",
+              "nameWithOwner": "run-llama/llama_index"
+            }
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        },
+        {
+          "id": "IC_kwDOAH47AM57T4p4",
+          "createdAt": "2024-04-22T08:33:50Z",
+          "updatedAt": "2024-04-22T08:33:50Z",
+          "author": {
+            "login": "RaHus"
+          },
+          "issue": {
+            "number": 735,
+            "title": "Issue updating aggregate when setting foreign key to Null",
+            "repository": {
+              "name": "sqlalchemy-utils",
+              "nameWithOwner": "kvesteri/sqlalchemy-utils"
+            }
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        },
+        {
+          "id": "IC_kwDOB80qGM47O4SH",
+          "createdAt": "2021-12-14T16:48:41Z",
+          "updatedAt": "2021-12-14T16:48:41Z",
+          "author": {
+            "login": "RaHus"
+          },
+          "issue": {
+            "number": 477,
+            "title": "TypeError: val.substr is not a function",
+            "repository": {
+              "name": "PhenogenCloud",
+              "nameWithOwner": "TabakoffLab/PhenogenCloud"
+            }
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        },
+        {
+          "id": "MDEyOklzc3VlQ29tbWVudDM5Mjg1NTA5MQ==",
+          "createdAt": "2018-05-29T17:01:45Z",
+          "updatedAt": "2018-05-29T17:01:45Z",
+          "author": {
+            "login": "RaHus"
+          },
+          "issue": {
+            "number": 86,
+            "title": "bcc field visibility with `pyramid_mailer debug` ",
+            "repository": {
+              "name": "pyramid_mailer",
+              "nameWithOwner": "Pylons/pyramid_mailer"
+            }
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        },
+        {
+          "id": "MDEyOklzc3VlQ29tbWVudDM5MjczOTkxNA==",
+          "createdAt": "2018-05-29T11:12:55Z",
+          "updatedAt": "2018-05-29T11:12:55Z",
+          "author": {
+            "login": "RaHus"
+          },
+          "issue": {
+            "number": 86,
+            "title": "bcc field visibility with `pyramid_mailer debug` ",
+            "repository": {
+              "name": "pyramid_mailer",
+              "nameWithOwner": "Pylons/pyramid_mailer"
+            }
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        },
+        {
+          "id": "MDEyOklzc3VlQ29tbWVudDM2MDQzNjM1NA==",
+          "createdAt": "2018-01-25T11:11:21Z",
+          "updatedAt": "2018-01-25T11:11:21Z",
+          "author": {
+            "login": "RaHus"
+          },
+          "issue": {
+            "number": 5,
+            "title": "The MIT license only has *one* condition…",
+            "repository": {
+              "name": "mdb-react-ui-kit",
+              "nameWithOwner": "mdbootstrap/mdb-react-ui-kit"
+            }
+          },
+          "reactions": {
+            "totalCount": 2
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        }
+      ]
+    },
+    "commitComments": {
+      "totalCount": 2,
+      "nodes": [
+        {
+          "id": "MDEzOkNvbW1pdENvbW1lbnQxNzc4NDM0Mg==",
+          "createdAt": "2016-06-08T09:13:19Z",
+          "author": {
+            "login": "RaHus"
+          },
+          "commit": {
+            "oid": "501b8590dd8b262c93d52c92ab4b743af1f5d317",
+            "repository": {
+              "name": "flask",
+              "nameWithOwner": "RaHus/flask"
+            }
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "position": 5,
+          "path": "flask/json.py"
+        },
+        {
+          "id": "MDEzOkNvbW1pdENvbW1lbnQxNzc4NDM1Nw==",
+          "createdAt": "2016-06-08T09:14:40Z",
+          "author": {
+            "login": "RaHus"
+          },
+          "commit": {
+            "oid": "501b8590dd8b262c93d52c92ab4b743af1f5d317",
+            "repository": {
+              "name": "flask",
+              "nameWithOwner": "RaHus/flask"
+            }
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "position": 5,
+          "path": "tests/test_helpers.py"
+        }
+      ]
+    },
+    "gistComments": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "organizations": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "contributionsCollection": {
+      "totalCommitContributions": 6,
+      "totalIssueContributions": 3,
+      "totalPullRequestContributions": 0,
+      "totalPullRequestReviewContributions": 0,
+      "totalRepositoryContributions": 2,
+      "hasAnyContributions": true,
+      "hasActivityInThePast": true,
+      "hasAnyRestrictedContributions": true,
+      "contributionCalendar": {
+        "totalContributions": 1079,
+        "colors": [
+          "#9be9a8",
+          "#40c463",
+          "#30a14e",
+          "#216e39"
+        ],
+        "months": [
+          {
+            "name": "Jun",
+            "year": 2024,
+            "firstDay": "2024-06-01",
+            "totalWeeks": 3
+          },
+          {
+            "name": "Jul",
+            "year": 2024,
+            "firstDay": "2024-07-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Aug",
+            "year": 2024,
+            "firstDay": "2024-08-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Sep",
+            "year": 2024,
+            "firstDay": "2024-09-01",
+            "totalWeeks": 5
+          },
+          {
+            "name": "Oct",
+            "year": 2024,
+            "firstDay": "2024-10-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Nov",
+            "year": 2024,
+            "firstDay": "2024-11-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Dec",
+            "year": 2024,
+            "firstDay": "2024-12-01",
+            "totalWeeks": 5
+          },
+          {
+            "name": "Jan",
+            "year": 2025,
+            "firstDay": "2025-01-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Feb",
+            "year": 2025,
+            "firstDay": "2025-02-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Mar",
+            "year": 2025,
+            "firstDay": "2025-03-01",
+            "totalWeeks": 5
+          },
+          {
+            "name": "Apr",
+            "year": 2025,
+            "firstDay": "2025-04-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "May",
+            "year": 2025,
+            "firstDay": "2025-05-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Jun",
+            "year": 2025,
+            "firstDay": "2025-06-01",
+            "totalWeeks": 3
+          }
+        ],
+        "weeks": [
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-16",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-17",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-18",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-06-19",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-06-20",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-21",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 25,
+                "contributionLevel": "FOURTH_QUARTILE",
+                "date": "2024-06-22",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-23",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-06-24",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-25",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 5,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-06-26",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-06-27",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-06-28",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-29",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-30",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-01",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-02",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-07-03",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-07-04",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-05",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-06",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-07",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-08",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-09",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 5,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-07-10",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-07-11",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-12",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-13",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-14",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-15",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-07-16",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-07-17",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 36,
+                "contributionLevel": "FOURTH_QUARTILE",
+                "date": "2024-07-18",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 21,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-07-19",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-20",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-21",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-22",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-23",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-07-24",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-25",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-07-26",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-27",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-28",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-29",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-30",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-31",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 5,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-08-01",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-08-02",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-03",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-04",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-05",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-08-06",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-07",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-08-08",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-09",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-10",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 5,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-08-11",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-08-12",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-13",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-14",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-15",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-16",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-17",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-18",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-19",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-20",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-21",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 10,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-08-22",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 18,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-08-23",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-24",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-25",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 7,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-08-26",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 13,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-08-27",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-08-28",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 6,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-08-29",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-30",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-31",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-01",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-02",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-09-03",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 9,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-09-04",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 5,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-09-05",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-06",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-07",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-08",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-09-09",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 6,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-09-10",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-09-11",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 4,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-09-12",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-09-13",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-14",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-15",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 10,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-09-16",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-09-17",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-09-18",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 4,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-09-19",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-09-20",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-21",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-22",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-09-23",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-24",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 5,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-09-25",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 5,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-09-26",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-27",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-28",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-29",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 4,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-09-30",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-10-01",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-10-02",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 7,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-10-03",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-10-04",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-05",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-06",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-10-07",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-08",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-09",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-10-10",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-11",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-12",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-13",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 4,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-10-14",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-15",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 9,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-10-16",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 31,
+                "contributionLevel": "FOURTH_QUARTILE",
+                "date": "2024-10-17",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-18",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-19",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-20",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-10-21",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 30,
+                "contributionLevel": "FOURTH_QUARTILE",
+                "date": "2024-10-22",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-10-23",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 6,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-10-24",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-25",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-26",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-27",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-28",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-29",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-30",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 33,
+                "contributionLevel": "FOURTH_QUARTILE",
+                "date": "2024-10-31",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 9,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-11-01",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-02",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-03",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-11-04",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-05",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-11-06",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-11-07",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-11-08",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-09",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-10",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-11-11",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-11-12",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-11-13",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 5,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-11-14",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-15",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-16",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-17",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-18",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-11-19",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 11,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-11-20",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 8,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-11-21",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-11-22",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-23",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-24",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-11-25",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 6,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-11-26",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 18,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-11-27",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 11,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-11-28",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 10,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-11-29",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-30",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-01",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 6,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-02",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-03",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-04",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 4,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-05",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-06",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-07",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-08",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 4,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-09",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-10",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-11",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 14,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-12-12",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-13",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-14",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 8,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-15",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 5,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-16",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 5,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-17",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 8,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-18",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 6,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-19",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 8,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-20",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-21",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-22",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-23",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 16,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-12-24",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-25",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-26",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-27",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-28",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-29",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-30",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-31",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-01",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 6,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-02",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-03",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-04",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-05",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-06",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 19,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2025-01-07",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-08",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-09",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 4,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-10",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-11",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-12",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-13",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-14",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 21,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2025-01-15",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 8,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-16",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-17",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-18",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-19",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 4,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-20",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-21",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-22",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-23",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-24",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-25",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-26",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-27",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-28",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-29",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-30",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-31",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-01",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-02",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 8,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-02-03",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-04",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 24,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2025-02-05",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 6,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-02-06",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-02-07",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-08",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-09",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 6,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-02-10",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 7,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-02-11",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-02-12",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 15,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-02-13",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-14",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 4,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-02-15",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-16",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 18,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2025-02-17",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 14,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-02-18",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 22,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2025-02-19",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-02-20",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-21",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-22",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-23",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-02-24",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-02-25",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-26",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 4,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-02-27",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-28",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-01",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-02",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-03",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-04",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-05",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-03-06",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 6,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-03-07",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-08",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-09",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-03-10",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-11",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-12",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 29,
+                "contributionLevel": "FOURTH_QUARTILE",
+                "date": "2025-03-13",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-03-14",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-15",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-16",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 7,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-03-17",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-18",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-03-19",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-03-20",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-21",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-22",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-23",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-24",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-25",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-26",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 4,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-03-27",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-03-28",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-29",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-30",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 23,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2025-03-31",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-04-01",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 8,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-04-02",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-04-03",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 6,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-04-04",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-05",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-06",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 7,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-04-07",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-08",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 15,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-04-09",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-10",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-11",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-04-12",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-13",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-04-14",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-15",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 5,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-04-16",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 9,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-04-17",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-18",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-19",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-04-20",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-21",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-04-22",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 6,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-04-23",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 7,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-04-24",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-04-25",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-04-26",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-27",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-04-28",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 5,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-04-29",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-04-30",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-05-01",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-05-02",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-03",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-04",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-05-05",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-05-06",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 15,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-05-07",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 8,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-05-08",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-09",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-10",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-11",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 6,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-05-12",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-05-13",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-05-14",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-05-15",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 21,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2025-05-16",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-17",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-18",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 4,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-05-19",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-05-20",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-05-21",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 5,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-05-22",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-05-23",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-24",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-25",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 4,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-05-26",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-05-27",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-05-28",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 5,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-05-29",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-30",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-31",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-01",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-06-02",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 15,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-06-03",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 10,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-06-04",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-06-05",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-06-06",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-07",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-08",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-09",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-10",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-11",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-12",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-06-13",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-14",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-15",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-16",
+                "weekday": 1
+              }
+            ]
+          }
+        ]
+      },
+      "commitContributionsByRepository": [
+        {
+          "repository": {
+            "name": "RaHus",
+            "nameWithOwner": "RaHus/RaHus",
+            "owner": {
+              "login": "RaHus"
+            },
+            "url": "https://github.com/RaHus/RaHus",
+            "primaryLanguage": null
+          },
+          "contributions": {
+            "totalCount": 6,
+            "nodes": [
+              {
+                "occurredAt": "2025-05-29T07:00:00Z",
+                "commitCount": 1
+              },
+              {
+                "occurredAt": "2024-12-25T08:00:00Z",
+                "commitCount": 1
+              },
+              {
+                "occurredAt": "2024-12-18T08:00:00Z",
+                "commitCount": 4
+              }
+            ]
+          }
+        }
+      ],
+      "issueContributionsByRepository": [
+        {
+          "repository": {
+            "name": "llama_index",
+            "nameWithOwner": "run-llama/llama_index",
+            "owner": {
+              "login": "run-llama"
+            }
+          },
+          "contributions": {
+            "totalCount": 3,
+            "nodes": [
+              {
+                "occurredAt": "2024-10-10T08:47:55Z"
+              },
+              {
+                "occurredAt": "2024-09-16T06:30:42Z"
+              },
+              {
+                "occurredAt": "2024-09-11T17:08:07Z"
+              }
+            ]
+          }
+        }
+      ],
+      "pullRequestContributionsByRepository": [],
+      "pullRequestReviewContributionsByRepository": []
+    },
+    "recentCommits": {
+      "nodes": [
+        {
+          "name": "RaHus",
+          "nameWithOwner": "RaHus/RaHus",
+          "url": "https://github.com/RaHus/RaHus",
+          "primaryLanguage": null,
+          "defaultBranchRef": {
+            "target": {
+              "history": {
+                "nodes": [
+                  {
+                    "messageHeadline": "Update README.md",
+                    "message": "Update README.md",
+                    "committedDate": "2025-05-29T12:35:43Z",
+                    "authoredDate": "2025-05-29T12:35:43Z",
+                    "url": "https://github.com/RaHus/RaHus/commit/ea93c701c264dfb77509b735d5bd2ed364134508",
+                    "additions": 1,
+                    "deletions": 1,
+                    "changedFiles": 1,
+                    "signature": {
+                      "isValid": true,
+                      "state": "VALID"
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Update README.md",
+                    "message": "Update README.md",
+                    "committedDate": "2024-12-25T08:53:46Z",
+                    "authoredDate": "2024-12-25T08:53:46Z",
+                    "url": "https://github.com/RaHus/RaHus/commit/c855ff04f44d6f22a9c8a021d37349edcad4fb5f",
+                    "additions": 1,
+                    "deletions": 1,
+                    "changedFiles": 1,
+                    "signature": {
+                      "isValid": true,
+                      "state": "VALID"
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Update README.md",
+                    "message": "Update README.md",
+                    "committedDate": "2024-12-18T20:55:46Z",
+                    "authoredDate": "2024-12-18T20:55:46Z",
+                    "url": "https://github.com/RaHus/RaHus/commit/4bbee73c94943049b313f80403a44ab7cdf10883",
+                    "additions": 1,
+                    "deletions": 3,
+                    "changedFiles": 1,
+                    "signature": {
+                      "isValid": true,
+                      "state": "VALID"
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Update README.md",
+                    "message": "Update README.md",
+                    "committedDate": "2024-12-18T20:52:47Z",
+                    "authoredDate": "2024-12-18T20:52:47Z",
+                    "url": "https://github.com/RaHus/RaHus/commit/6c6f463f01b69b9b74230860f2f80551bed48157",
+                    "additions": 0,
+                    "deletions": 6,
+                    "changedFiles": 1,
+                    "signature": {
+                      "isValid": true,
+                      "state": "VALID"
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Update README.md",
+                    "message": "Update README.md",
+                    "committedDate": "2024-12-18T20:50:13Z",
+                    "authoredDate": "2024-12-18T20:50:13Z",
+                    "url": "https://github.com/RaHus/RaHus/commit/ae6a64b81b498326183e5ad317331ffb66df610e",
+                    "additions": 50,
+                    "deletions": 16,
+                    "changedFiles": 1,
+                    "signature": {
+                      "isValid": true,
+                      "state": "VALID"
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Initial commit",
+                    "message": "Initial commit",
+                    "committedDate": "2024-12-18T20:43:04Z",
+                    "authoredDate": "2024-12-18T20:43:04Z",
+                    "url": "https://github.com/RaHus/RaHus/commit/405d91c4ac305cd9a355de08986fd3952d5086f4",
+                    "additions": 16,
+                    "deletions": 0,
+                    "changedFiles": 1,
+                    "signature": {
+                      "isValid": true,
+                      "state": "VALID"
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "name": "japy",
+          "nameWithOwner": "RaHus/japy",
+          "url": "https://github.com/RaHus/japy",
+          "primaryLanguage": null,
+          "defaultBranchRef": {
+            "target": {
+              "history": {
+                "nodes": [
+                  {
+                    "messageHeadline": "Initial commit",
+                    "message": "Initial commit",
+                    "committedDate": "2018-10-10T18:58:36Z",
+                    "authoredDate": "2018-10-10T18:58:36Z",
+                    "url": "https://github.com/RaHus/japy/commit/d961f6d0225e09bd9b6a3941f0970c00069fe75d",
+                    "additions": 127,
+                    "deletions": 0,
+                    "changedFiles": 3,
+                    "signature": {
+                      "isValid": true,
+                      "state": "VALID"
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "name": "assignment_aa",
+          "nameWithOwner": "RaHus/assignment_aa",
+          "url": "https://github.com/RaHus/assignment_aa",
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "defaultBranchRef": {
+            "target": {
+              "history": {
+                "nodes": [
+                  {
+                    "messageHeadline": "coverage excludes",
+                    "message": "coverage excludes",
+                    "committedDate": "2016-06-20T08:11:13Z",
+                    "authoredDate": "2016-06-20T08:11:13Z",
+                    "url": "https://github.com/RaHus/assignment_aa/commit/e63ead43932e7a12ff36dc372962cef89c2ca51b",
+                    "additions": 1,
+                    "deletions": 1,
+                    "changedFiles": 1,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "more fixes for python 2.6",
+                    "message": "more fixes for python 2.6",
+                    "committedDate": "2016-06-20T07:45:39Z",
+                    "authoredDate": "2016-06-20T07:45:39Z",
+                    "url": "https://github.com/RaHus/assignment_aa/commit/cf7c1f6cc9e51474c1e21daeb8711ac5460daa0e",
+                    "additions": 6,
+                    "deletions": 6,
+                    "changedFiles": 1,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Fixes for python2",
+                    "message": "Fixes for python2",
+                    "committedDate": "2016-06-20T07:36:14Z",
+                    "authoredDate": "2016-06-20T07:36:14Z",
+                    "url": "https://github.com/RaHus/assignment_aa/commit/9ec1316a95131c0a80b5b785c10aef89e7aaf37c",
+                    "additions": 4,
+                    "deletions": 4,
+                    "changedFiles": 2,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Fix Mock imports for py2",
+                    "message": "Fix Mock imports for py2",
+                    "committedDate": "2016-06-20T07:29:54Z",
+                    "authoredDate": "2016-06-20T07:29:54Z",
+                    "url": "https://github.com/RaHus/assignment_aa/commit/5063b7312251d7fd26cc179a5e369259ba1bed0b",
+                    "additions": 5,
+                    "deletions": 3,
+                    "changedFiles": 1,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Seperate requirements setup.py for python2",
+                    "message": "Seperate requirements setup.py for python2",
+                    "committedDate": "2016-06-20T07:24:20Z",
+                    "authoredDate": "2016-06-20T07:24:20Z",
+                    "url": "https://github.com/RaHus/assignment_aa/commit/254bb7d11fa7e87840c594ee73ce545dbf89ede5",
+                    "additions": 6,
+                    "deletions": 1,
+                    "changedFiles": 1,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "More python versions in CI",
+                    "message": "More python versions in CI",
+                    "committedDate": "2016-06-20T07:17:25Z",
+                    "authoredDate": "2016-06-20T07:17:25Z",
+                    "url": "https://github.com/RaHus/assignment_aa/commit/06aa32a6c5b792eb80df59e7a4f2c5394eee82e1",
+                    "additions": 4,
+                    "deletions": 0,
+                    "changedFiles": 1,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "fixes",
+                    "message": "fixes",
+                    "committedDate": "2016-06-17T10:48:50Z",
+                    "authoredDate": "2016-06-17T10:48:50Z",
+                    "url": "https://github.com/RaHus/assignment_aa/commit/79fd8f1ff30602ac6d476149e84e61af000b83d8",
+                    "additions": 5,
+                    "deletions": 1,
+                    "changedFiles": 2,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "add coverage badge",
+                    "message": "add coverage badge",
+                    "committedDate": "2016-06-17T10:44:20Z",
+                    "authoredDate": "2016-06-17T10:44:20Z",
+                    "url": "https://github.com/RaHus/assignment_aa/commit/0d5ba72d6f21e8a3f30fdf1ac7293292be9f0527",
+                    "additions": 1,
+                    "deletions": 1,
+                    "changedFiles": 1,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "more for codecov",
+                    "message": "more for codecov",
+                    "committedDate": "2016-06-17T10:40:04Z",
+                    "authoredDate": "2016-06-17T10:40:04Z",
+                    "url": "https://github.com/RaHus/assignment_aa/commit/7d32ee2d968b58faf17fa6713692d39cbb8c6bbd",
+                    "additions": 1,
+                    "deletions": 1,
+                    "changedFiles": 1,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "more codecov",
+                    "message": "more codecov",
+                    "committedDate": "2016-06-17T10:35:09Z",
+                    "authoredDate": "2016-06-17T10:35:09Z",
+                    "url": "https://github.com/RaHus/assignment_aa/commit/b30e5c428661503ce8191e8f9c58b47a781335eb",
+                    "additions": 12,
+                    "deletions": 0,
+                    "changedFiles": 1,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "name": "sortinplace",
+          "nameWithOwner": "RaHus/sortinplace",
+          "url": "https://github.com/RaHus/sortinplace",
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "defaultBranchRef": {
+            "target": {
+              "history": {
+                "nodes": [
+                  {
+                    "messageHeadline": "Initial commit",
+                    "message": "Initial commit",
+                    "committedDate": "2015-11-04T17:40:56Z",
+                    "authoredDate": "2015-11-04T17:40:56Z",
+                    "url": "https://github.com/RaHus/sortinplace/commit/7ea47d183336dff647fcb83aa6fd4d19fb4bf089",
+                    "additions": 53,
+                    "deletions": 0,
+                    "changedFiles": 1,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "name": "tmxparser-android",
+          "nameWithOwner": "RaHus/tmxparser-android",
+          "url": "https://github.com/RaHus/tmxparser-android",
+          "primaryLanguage": {
+            "name": "C",
+            "color": "#555555"
+          },
+          "defaultBranchRef": {
+            "target": {
+              "history": {
+                "nodes": [
+                  {
+                    "messageHeadline": "Create README.md",
+                    "message": "Create README.md",
+                    "committedDate": "2014-06-24T11:06:55Z",
+                    "authoredDate": "2014-06-24T11:06:55Z",
+                    "url": "https://github.com/RaHus/tmxparser-android/commit/8eff53ebc649cf9e1ded534afc231ad5569ce78f",
+                    "additions": 22,
+                    "deletions": 0,
+                    "changedFiles": 1,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Android project",
+                    "message": "Android project",
+                    "committedDate": "2014-06-24T10:57:39Z",
+                    "authoredDate": "2014-06-24T10:57:39Z",
+                    "url": "https://github.com/RaHus/tmxparser-android/commit/46781fcf08ec20451c60eb8776d9cb0061be6363",
+                    "additions": 258,
+                    "deletions": 0,
+                    "changedFiles": 16,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "cloned repo from https://code.google.com/p/tmx-parser",
+                    "message": "cloned repo from https://code.google.com/p/tmx-parser",
+                    "committedDate": "2014-06-24T10:45:39Z",
+                    "authoredDate": "2014-06-24T10:45:39Z",
+                    "url": "https://github.com/RaHus/tmxparser-android/commit/d58341ac4bac4adac0b9eab13236df09fa3b5624",
+                    "additions": 22106,
+                    "deletions": 0,
+                    "changedFiles": 73,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sponsors": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "sponsoring": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "sponsorshipsAsSponsor": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "sponsorshipsAsMaintainer": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "totalCommitComments": {
+      "totalCount": 2
+    },
+    "totalGistComments": {
+      "totalCount": 0
+    },
+    "totalIssueComments": {
+      "totalCount": 44
+    },
+    "totalDiscussionComments": {
+      "totalCount": 0
+    },
+    "pinnedItems": {
+      "totalCount": 6,
+      "nodes": [
+        {
+          "id": "MDEwOlJlcG9zaXRvcnk1OTY4OTI=",
+          "name": "flask",
+          "nameWithOwner": "pallets/flask",
+          "description": "The Python micro framework for building web applications.",
+          "url": "https://github.com/pallets/flask",
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "stargazerCount": 69756,
+          "forkCount": 16473
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkxMDIwNjM5",
+          "name": "pyramid",
+          "nameWithOwner": "Pylons/pyramid",
+          "description": "Pyramid - A Python web framework",
+          "url": "https://github.com/Pylons/pyramid",
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "stargazerCount": 4031,
+          "forkCount": 887
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkyNDU3NDQz",
+          "name": "pyramid_mailer",
+          "nameWithOwner": "Pylons/pyramid_mailer",
+          "description": "A package for sending email from your Pyramid application",
+          "url": "https://github.com/Pylons/pyramid_mailer",
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "stargazerCount": 50,
+          "forkCount": 40
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkxMjI1NTA0Nw==",
+          "name": "ziggurat_foundations",
+          "nameWithOwner": "ergo/ziggurat_foundations",
+          "description": "Framework agnostic set of sqlalchemy classes that make building applications that require permissions an easy task.",
+          "url": "https://github.com/ergo/ziggurat_foundations",
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "stargazerCount": 71,
+          "forkCount": 22
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnk2MTE0OTkxMw==",
+          "name": "assignment_aa",
+          "nameWithOwner": "RaHus/assignment_aa",
+          "description": "A sample form web application in Python Pyramid framework",
+          "url": "https://github.com/RaHus/assignment_aa",
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "stargazerCount": 2,
+          "forkCount": 0
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkyMTE2MTYzNw==",
+          "name": "tmxparser-android",
+          "nameWithOwner": "RaHus/tmxparser-android",
+          "description": "tmxparser for android",
+          "url": "https://github.com/RaHus/tmxparser-android",
+          "primaryLanguage": {
+            "name": "C",
+            "color": "#555555"
+          },
+          "stargazerCount": 3,
+          "forkCount": 0
+        }
+      ]
+    },
+    "publicKeys": {
+      "totalCount": 2,
+      "nodes": [
+        {
+          "id": "MDk6UHVibGljS2V5MTc0NDQ1NTk=",
+          "key": "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQDQ73yR/cW1R0ekslB/yisQFZ45o0w6GadEYP4nIH+aSpchTudTK/H2SsPquIRF0Il4GO4RSJnT+zLHlj2l++1VKmHgwnPu7G9c+VNyaJfcbHvRMivrVOkoc3jvachOVCdDw0Usn6m5P7y7Vbj4h7J+DEAS57Iz1+jKhAqAddgGVI34GdaGAzyqvHzrwOzKWq+MJUGrX2dtLVmR1VJfTEsDx0qBstmpzoYL4AIFZ6PTcq/BYjkJ1+KdXxYSeNzM0DAXWqpKC8ZN9yXMxQrToHb6sf5XNXfCLrJBBs5ifyUDYs5tQmoRLA3VHRGFNa9sbnEy2MqkmF3pwl3zvBmS6WCUIr7WaG0fwVGvdJj0krS3Pc2ygedwyTAPXRtOuh7dL8v6yHTNBRK/25CkcmguCKG+dodV67mOHZbOvfF8xA56okXKy/DH38oX+aI8DjiLRbRZHpGbHdaGnjhVsTUH7OHWZq3oZj3r++RbkdOhbYk46QjwgRBVjfPQ6X+ArsN/aQJDRLDs5jaMUWpA/14HEJytpLTPxmDznxaEJc2XVPHWZOKNmSczhXh/uMnrXlUse0BpIZ76nu872SbU6vLgX2InI0WYzGfotyzT4lAvy/FWCSI1h4XRghgkD2bE1d2fnbbFZRunxQOQNrpuc323kiFy0J7VwPw2MrxEh2Rj5aufyw==",
+          "fingerprint": "SHA256:LQRN5QHTc7hj9CsrKpvThqV9r+rsCV2f1LUTLyxWTA8",
+          "createdAt": null
+        },
+        {
+          "id": "PK_kwDOAAe3vc4GA3Lp",
+          "key": "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDWHQkCW21SJ85Hn4lqPC2105dPy23nMDTtCe2z10ZewHP/tPrrQEGjnp29DjX5dSEtVCTEHhHaXELvbbdjzTFAQihUrH9JXbVvu2ZOawVIDX0B2W5E4FKxSmxXoIAuI/6ZHcsNr6S5O9st/EolXqeZfHonR+o5AHg8ssuPb/m1RLbgiDMPGEvaCR/YNAtvzdc9pEma1e0F9JA0J7DHNhq9MbzQ1idSiWhgWjxrwl1NyVQfIaAtCsRy+FY1QRT7qf9iJWUaPsXE7b44PeG+7cV2oc2YSzOESmLOXgDv9rGGyP2xJpfBANHFk+9JFV53OU/zte4D0gZ6RQ4aQXcBtLAH",
+          "fingerprint": "SHA256:k3hvBNHIG0aVyWSQrcti7Txw92qhTKdaldQt0t7Yty8",
+          "createdAt": null
+        }
+      ]
+    }
+  },
+  "repo_features": [
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkyNTc1MzU2",
+      "name": "sqlfs",
+      "nameWithOwner": "RaHus/sqlfs",
+      "description": "map a database to a filesystem directory.",
+      "url": "https://github.com/RaHus/sqlfs",
+      "createdAt": "2011-10-14T09:45:05Z",
+      "updatedAt": "2023-03-18T03:01:26Z",
+      "pushedAt": "2012-02-09T16:26:33Z",
+      "isPrivate": false,
+      "isFork": false,
+      "stargazerCount": 7,
+      "forkCount": 0,
+      "isArchived": false,
+      "isDisabled": false,
+      "isEmpty": false,
+      "isMirror": false,
+      "isTemplate": false,
+      "hasIssuesEnabled": true,
+      "hasProjectsEnabled": true,
+      "hasWikiEnabled": true,
+      "hasDiscussionsEnabled": false,
+      "visibility": "PUBLIC",
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": {
+        "totalCount": 1,
+        "totalSize": 22266,
+        "edges": [
+          {
+            "size": 22266,
+            "node": {
+              "name": "Python",
+              "color": "#3572A5"
+            }
+          }
+        ]
+      },
+      "repositoryTopics": {
+        "nodes": []
+      },
+      "watchers": {
+        "totalCount": 1
+      },
+      "releases": {
+        "totalCount": 0
+      },
+      "deployments": {
+        "totalCount": 0
+      },
+      "vulnerabilityAlerts": {
+        "totalCount": 0
+      },
+      "fundingLinks": [],
+      "_popularity_score": 8,
+      "recency_months": 30.7,
+      "recency_boost": 0.031545741324921134,
+      "owner_boost": 1,
+      "desc_len_norm": 0.205,
+      "popularity_extra": 8,
+      "stars": 7,
+      "forks": 0,
+      "score": 1.9109805549546641
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkyMTE2MTYzNw==",
+      "name": "tmxparser-android",
+      "nameWithOwner": "RaHus/tmxparser-android",
+      "description": "tmxparser for android",
+      "url": "https://github.com/RaHus/tmxparser-android",
+      "createdAt": "2014-06-24T11:02:54Z",
+      "updatedAt": "2017-11-13T14:52:07Z",
+      "pushedAt": "2014-06-24T11:06:55Z",
+      "isPrivate": false,
+      "isFork": false,
+      "stargazerCount": 3,
+      "forkCount": 0,
+      "isArchived": false,
+      "isDisabled": false,
+      "isEmpty": false,
+      "isMirror": false,
+      "isTemplate": false,
+      "hasIssuesEnabled": true,
+      "hasProjectsEnabled": true,
+      "hasWikiEnabled": true,
+      "hasDiscussionsEnabled": false,
+      "visibility": "PUBLIC",
+      "primaryLanguage": {
+        "name": "C",
+        "color": "#555555"
+      },
+      "languages": {
+        "totalCount": 3,
+        "totalSize": 725833,
+        "edges": [
+          {
+            "size": 457832,
+            "node": {
+              "name": "C",
+              "color": "#555555"
+            }
+          },
+          {
+            "size": 228228,
+            "node": {
+              "name": "C++",
+              "color": "#f34b7d"
+            }
+          },
+          {
+            "size": 39773,
+            "node": {
+              "name": "Objective-C",
+              "color": "#438eff"
+            }
+          }
+        ]
+      },
+      "repositoryTopics": {
+        "nodes": []
+      },
+      "watchers": {
+        "totalCount": 2
+      },
+      "releases": {
+        "totalCount": 0
+      },
+      "deployments": {
+        "totalCount": 0
+      },
+      "vulnerabilityAlerts": {
+        "totalCount": 0
+      },
+      "fundingLinks": [],
+      "_popularity_score": 5,
+      "recency_months": 95.7,
+      "recency_boost": 0.010341261633919338,
+      "owner_boost": 1,
+      "desc_len_norm": 0.105,
+      "popularity_extra": 5,
+      "stars": 3,
+      "forks": 0,
+      "score": 1.2858836517490386
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkyNTYyMTA0",
+      "name": "wpaws",
+      "nameWithOwner": "RaHus/wpaws",
+      "description": "Wordpress Awstats integration",
+      "url": "https://github.com/RaHus/wpaws",
+      "createdAt": "2011-10-12T12:12:32Z",
+      "updatedAt": "2019-02-02T01:08:23Z",
+      "pushedAt": "2011-10-20T12:25:39Z",
+      "isPrivate": false,
+      "isFork": false,
+      "stargazerCount": 1,
+      "forkCount": 1,
+      "isArchived": false,
+      "isDisabled": false,
+      "isEmpty": false,
+      "isMirror": false,
+      "isTemplate": false,
+      "hasIssuesEnabled": true,
+      "hasProjectsEnabled": true,
+      "hasWikiEnabled": true,
+      "hasDiscussionsEnabled": false,
+      "visibility": "PUBLIC",
+      "primaryLanguage": {
+        "name": "PHP",
+        "color": "#4F5D95"
+      },
+      "languages": {
+        "totalCount": 3,
+        "totalSize": 5716,
+        "edges": [
+          {
+            "size": 2541,
+            "node": {
+              "name": "PHP",
+              "color": "#4F5D95"
+            }
+          },
+          {
+            "size": 725,
+            "node": {
+              "name": "Shell",
+              "color": "#89e051"
+            }
+          },
+          {
+            "size": 2450,
+            "node": {
+              "name": "Python",
+              "color": "#3572A5"
+            }
+          }
+        ]
+      },
+      "repositoryTopics": {
+        "nodes": []
+      },
+      "watchers": {
+        "totalCount": 1
+      },
+      "releases": {
+        "totalCount": 0
+      },
+      "deployments": {
+        "totalCount": 0
+      },
+      "vulnerabilityAlerts": {
+        "totalCount": 0
+      },
+      "fundingLinks": [],
+      "_popularity_score": 4,
+      "recency_months": 80.86666666666666,
+      "recency_boost": 0.012214983713355049,
+      "owner_boost": 1,
+      "desc_len_norm": 0.145,
+      "popularity_extra": 4,
+      "stars": 1,
+      "forks": 1,
+      "score": 0.9822205558929704
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnk2MTE0OTkxMw==",
+      "name": "assignment_aa",
+      "nameWithOwner": "RaHus/assignment_aa",
+      "description": "A sample form web application in Python Pyramid framework",
+      "url": "https://github.com/RaHus/assignment_aa",
+      "createdAt": "2016-06-14T19:25:23Z",
+      "updatedAt": "2016-07-07T13:23:19Z",
+      "pushedAt": "2016-06-20T08:11:38Z",
+      "isPrivate": false,
+      "isFork": false,
+      "stargazerCount": 2,
+      "forkCount": 0,
+      "isArchived": false,
+      "isDisabled": false,
+      "isEmpty": false,
+      "isMirror": false,
+      "isTemplate": false,
+      "hasIssuesEnabled": true,
+      "hasProjectsEnabled": true,
+      "hasWikiEnabled": true,
+      "hasDiscussionsEnabled": false,
+      "visibility": "PUBLIC",
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": {
+        "totalCount": 4,
+        "totalSize": 23304,
+        "edges": [
+          {
+            "size": 18088,
+            "node": {
+              "name": "Python",
+              "color": "#3572A5"
+            }
+          },
+          {
+            "size": 1955,
+            "node": {
+              "name": "JavaScript",
+              "color": "#f1e05a"
+            }
+          },
+          {
+            "size": 2984,
+            "node": {
+              "name": "CSS",
+              "color": "#663399"
+            }
+          },
+          {
+            "size": 277,
+            "node": {
+              "name": "Makefile",
+              "color": "#427819"
+            }
+          }
+        ]
+      },
+      "repositoryTopics": {
+        "nodes": []
+      },
+      "watchers": {
+        "totalCount": 1
+      },
+      "releases": {
+        "totalCount": 0
+      },
+      "deployments": {
+        "totalCount": 0
+      },
+      "vulnerabilityAlerts": {
+        "totalCount": 0
+      },
+      "fundingLinks": [],
+      "_popularity_score": 3,
+      "recency_months": 112.16666666666667,
+      "recency_boost": 0.008836524300441826,
+      "owner_boost": 1,
+      "desc_len_norm": 0.285,
+      "popularity_extra": 3,
+      "stars": 2,
+      "forks": 0,
+      "score": 0.9742010085457157
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnk0NTU1NTk4Nw==",
+      "name": "sortinplace",
+      "nameWithOwner": "RaHus/sortinplace",
+      "description": null,
+      "url": "https://github.com/RaHus/sortinplace",
+      "createdAt": "2015-11-04T17:38:04Z",
+      "updatedAt": "2015-11-21T15:45:16Z",
+      "pushedAt": "2015-11-04T17:41:26Z",
+      "isPrivate": false,
+      "isFork": false,
+      "stargazerCount": 2,
+      "forkCount": 0,
+      "isArchived": false,
+      "isDisabled": false,
+      "isEmpty": false,
+      "isMirror": false,
+      "isTemplate": false,
+      "hasIssuesEnabled": true,
+      "hasProjectsEnabled": true,
+      "hasWikiEnabled": true,
+      "hasDiscussionsEnabled": false,
+      "visibility": "PUBLIC",
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": {
+        "totalCount": 1,
+        "totalSize": 1949,
+        "edges": [
+          {
+            "size": 1949,
+            "node": {
+              "name": "Python",
+              "color": "#3572A5"
+            }
+          }
+        ]
+      },
+      "repositoryTopics": {
+        "nodes": []
+      },
+      "watchers": {
+        "totalCount": 1
+      },
+      "releases": {
+        "totalCount": 0
+      },
+      "deployments": {
+        "totalCount": 0
+      },
+      "vulnerabilityAlerts": {
+        "totalCount": 0
+      },
+      "fundingLinks": [],
+      "_popularity_score": 3,
+      "recency_months": 119.8,
+      "recency_boost": 0.008278145695364239,
+      "owner_boost": 1,
+      "desc_len_norm": 0.0,
+      "popularity_extra": 3,
+      "stars": 2,
+      "forks": 0,
+      "score": 0.9456172517549541
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnk0MDg0Nzc0",
+      "name": "wp-nginx",
+      "nameWithOwner": "RaHus/wp-nginx",
+      "description": "nginx conf for wordpress with supercache",
+      "url": "https://github.com/RaHus/wp-nginx",
+      "createdAt": "2012-04-20T09:00:52Z",
+      "updatedAt": "2019-01-17T18:05:47Z",
+      "pushedAt": "2012-08-22T13:21:08Z",
+      "isPrivate": false,
+      "isFork": false,
+      "stargazerCount": 1,
+      "forkCount": 0,
+      "isArchived": false,
+      "isDisabled": false,
+      "isEmpty": false,
+      "isMirror": false,
+      "isTemplate": false,
+      "hasIssuesEnabled": true,
+      "hasProjectsEnabled": true,
+      "hasWikiEnabled": true,
+      "hasDiscussionsEnabled": false,
+      "visibility": "PUBLIC",
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": {
+        "totalCount": 1,
+        "totalSize": 1075,
+        "edges": [
+          {
+            "size": 1075,
+            "node": {
+              "name": "Python",
+              "color": "#3572A5"
+            }
+          }
+        ]
+      },
+      "repositoryTopics": {
+        "nodes": []
+      },
+      "watchers": {
+        "totalCount": 1
+      },
+      "releases": {
+        "totalCount": 0
+      },
+      "deployments": {
+        "totalCount": 0
+      },
+      "vulnerabilityAlerts": {
+        "totalCount": 0
+      },
+      "fundingLinks": [],
+      "_popularity_score": 2,
+      "recency_months": 81.36666666666666,
+      "recency_boost": 0.012140833670578714,
+      "owner_boost": 1,
+      "desc_len_norm": 0.2,
+      "popularity_extra": 2,
+      "stars": 1,
+      "forks": 0,
+      "score": 0.6837373563025622
+    },
+    {
+      "id": "R_kgDONffsqA",
+      "name": "RaHus",
+      "nameWithOwner": "RaHus/RaHus",
+      "description": "Readme Repo",
+      "url": "https://github.com/RaHus/RaHus",
+      "createdAt": "2024-12-18T20:43:04Z",
+      "updatedAt": "2025-05-29T12:35:47Z",
+      "pushedAt": "2025-05-29T12:35:43Z",
+      "isPrivate": false,
+      "isFork": false,
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "isArchived": false,
+      "isDisabled": false,
+      "isEmpty": false,
+      "isMirror": false,
+      "isTemplate": false,
+      "hasIssuesEnabled": true,
+      "hasProjectsEnabled": true,
+      "hasWikiEnabled": true,
+      "hasDiscussionsEnabled": false,
+      "visibility": "PUBLIC",
+      "primaryLanguage": null,
+      "languages": {
+        "totalCount": 0,
+        "totalSize": 0,
+        "edges": []
+      },
+      "repositoryTopics": {
+        "nodes": []
+      },
+      "watchers": {
+        "totalCount": 1
+      },
+      "releases": {
+        "totalCount": 0
+      },
+      "deployments": {
+        "totalCount": 0
+      },
+      "vulnerabilityAlerts": {
+        "totalCount": 0
+      },
+      "fundingLinks": [],
+      "_popularity_score": 1,
+      "recency_months": 3.9,
+      "recency_boost": 0.2040816326530612,
+      "owner_boost": 1,
+      "desc_len_norm": 0.055,
+      "popularity_extra": 1,
+      "stars": 0,
+      "forks": 0,
+      "score": 0.28611224489795917
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkyNTc1NDEw",
+      "name": "fwscript",
+      "nameWithOwner": "RaHus/fwscript",
+      "description": "Init.d ready script that sets up a iptables/ipset firewall",
+      "url": "https://github.com/RaHus/fwscript",
+      "createdAt": "2011-10-14T09:57:49Z",
+      "updatedAt": "2016-05-27T18:48:20Z",
+      "pushedAt": "2011-10-14T09:58:06Z",
+      "isPrivate": false,
+      "isFork": false,
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "isArchived": false,
+      "isDisabled": false,
+      "isEmpty": false,
+      "isMirror": false,
+      "isTemplate": false,
+      "hasIssuesEnabled": true,
+      "hasProjectsEnabled": true,
+      "hasWikiEnabled": true,
+      "hasDiscussionsEnabled": false,
+      "visibility": "PUBLIC",
+      "primaryLanguage": {
+        "name": "Shell",
+        "color": "#89e051"
+      },
+      "languages": {
+        "totalCount": 1,
+        "totalSize": 3045,
+        "edges": [
+          {
+            "size": 3045,
+            "node": {
+              "name": "Shell",
+              "color": "#89e051"
+            }
+          }
+        ]
+      },
+      "repositoryTopics": {
+        "nodes": []
+      },
+      "watchers": {
+        "totalCount": 1
+      },
+      "releases": {
+        "totalCount": 0
+      },
+      "deployments": {
+        "totalCount": 0
+      },
+      "vulnerabilityAlerts": {
+        "totalCount": 0
+      },
+      "fundingLinks": [],
+      "_popularity_score": 1,
+      "recency_months": 113.53333333333333,
+      "recency_boost": 0.008731082654249126,
+      "owner_boost": 1,
+      "desc_len_norm": 0.29,
+      "popularity_extra": 1,
+      "stars": 0,
+      "forks": 0,
+      "score": 0.28030966239813737
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkxNTI0NzQ0Nzg=",
+      "name": "japy",
+      "nameWithOwner": "RaHus/japy",
+      "description": "A JSON-API serializer for sqlalchemy orm",
+      "url": "https://github.com/RaHus/japy",
+      "createdAt": "2018-10-10T18:58:35Z",
+      "updatedAt": "2018-10-10T18:58:38Z",
+      "pushedAt": "2018-10-10T18:58:37Z",
+      "isPrivate": false,
+      "isFork": false,
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "isArchived": false,
+      "isDisabled": false,
+      "isEmpty": false,
+      "isMirror": false,
+      "isTemplate": false,
+      "hasIssuesEnabled": true,
+      "hasProjectsEnabled": true,
+      "hasWikiEnabled": true,
+      "hasDiscussionsEnabled": false,
+      "visibility": "PUBLIC",
+      "primaryLanguage": null,
+      "languages": {
+        "totalCount": 0,
+        "totalSize": 0,
+        "edges": []
+      },
+      "repositoryTopics": {
+        "nodes": []
+      },
+      "watchers": {
+        "totalCount": 1
+      },
+      "releases": {
+        "totalCount": 0
+      },
+      "deployments": {
+        "totalCount": 0
+      },
+      "vulnerabilityAlerts": {
+        "totalCount": 0
+      },
+      "fundingLinks": [],
+      "_popularity_score": 1,
+      "recency_months": 84.66666666666667,
+      "recency_boost": 0.011673151750972763,
+      "owner_boost": 1,
+      "desc_len_norm": 0.2,
+      "popularity_extra": 1,
+      "stars": 0,
+      "forks": 0,
+      "score": 0.2717509727626459
+    }
+  ],
+  "user_features": {
+    "collaboration_index": 0.3333333333333333,
+    "work_rhythm_cv": 0.5,
+    "focus_hhi": 0.4327044246010887,
+    "stability_score": 0.8,
+    "communication_rate": 14.666666666666666,
+    "lang_shares": {
+      "Python": 0.05851468612900095,
+      "C": 0.584574840268237,
+      "C++": 0.29140895927925353,
+      "Objective-C": 0.050783464506606334,
+      "PHP": 0.003244431732866183,
+      "Shell": 0.00481365904482704,
+      "JavaScript": 0.002496207807065481,
+      "CSS": 0.0038100685914493073,
+      "Makefile": 0.00035368264069418837
+    },
+    "total_commits": 6,
+    "total_prs": 0,
+    "total_reviews": 0,
+    "total_issues": 3,
+    "total_issue_comments": 44
+  },
+  "labels": {
+    "top_projects": [
+      "sqlfs",
+      "tmxparser-android",
+      "wpaws",
+      "assignment_aa",
+      "sortinplace"
+    ],
+    "skills": [
+      "C",
+      "C++",
+      "Python",
+      "Objective-C"
+    ],
+    "behavior_profile": {
+      "collaboration_style": "maintainer",
+      "work_rhythm": "sporadic",
+      "focus": "generalist",
+      "stability": "long-term projects",
+      "communication": "high PR/issue engagement"
+    }
+  }
+}

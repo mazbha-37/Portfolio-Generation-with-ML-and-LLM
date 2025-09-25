@@ -1,0 +1,93 @@
+{
+  "name": "Aditya",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/2553617?v=4",
+  "headline": "codeaditya - Developer specializing in Python",
+  "summary": "Generate a professional summary for a developer skilled in Python, JavaScript, HTML with 23 commits:\n\n$ git clone https://github.com/rctv/python-json.git $ cd python-json $ make $ make install\n\nWhen you're finished, you can run:\n\n$ python -m python-json.py\n\nThis will generate a JSON file with the following lines:\n\n{ \"name\": \"Alex\", \"version\": \"2.1\", \"name\": \"Alex-0.10.0\", \"description\": \"Alex's Python 3 application.\", \"name\": \"Alex-0.10.0-alpha\", \"description\": \"Alex's Python 3 application\", \"version\": \"2.1\" }\n\nThis will generate a JSON file with the following lines:\n\n{ \"name\": \"Alex\", \"version\": \"2.1\", \"name\": \"Alex-0.10.0\", \"description\": \"Alex's Python 3 application\", \"name\": \"Alex-0.10.0-alpha\", \"description\": \"Alex's Python 3 application\", \"version\": \"2.1\" }\n\nThis will generate a JSON file with the following lines:\n\n{ \"name\": \"Alex\", \"version\": \"2.1\", \"name\": \"",
+  "location": "India",
+  "websiteUrl": null,
+  "skills": [
+    "Python"
+  ],
+  "strengths": [
+    "Strong in Python"
+  ],
+  "behavior_profile": {
+    "focus": "specialist",
+    "collaboration_style": "maintainer",
+    "work_rhythm": "sporadic",
+    "stability": "long-term projects",
+    "communication": "high PR/issue engagement"
+  },
+  "top_projects": [
+    {
+      "name": "floppy-wings",
+      "url": "https://github.com/codeaditya/floppy-wings",
+      "tech": [
+        "HTML",
+        "JavaScript",
+        "CSS"
+      ],
+      "highlights": [
+        "0 stars, updated 6.9 months ago"
+      ],
+      "impact": "Popular repo with 0 stars",
+      "stars": 0,
+      "role": "owner",
+      "timeline": "2025-02-27 to 2025-03-01",
+      "commits": 4,
+      "forks": 0,
+      "description": "Simple game inspired by Flappy Bird",
+      "primaryLanguage": "JavaScript"
+    },
+    {
+      "name": "browser-userscripts",
+      "url": "https://github.com/codeaditya/browser-userscripts",
+      "tech": [
+        "JavaScript"
+      ],
+      "highlights": [
+        "0 stars, updated 6.9 months ago"
+      ],
+      "impact": "Popular repo with 0 stars",
+      "stars": 0,
+      "role": "owner",
+      "timeline": "2025-01-31 to 2025-02-28",
+      "commits": 11,
+      "forks": 0,
+      "description": "Collection of useful Browser Userscripts",
+      "primaryLanguage": "JavaScript"
+    },
+    {
+      "name": "django_tutorial",
+      "url": "https://github.com/codeaditya/django_tutorial",
+      "tech": [
+        "Python",
+        "CSS",
+        "HTML"
+      ],
+      "highlights": [
+        "0 stars, updated 6.9 months ago"
+      ],
+      "impact": "Popular repo with 0 stars",
+      "stars": 0,
+      "role": "owner",
+      "timeline": "2025-01-31 to 2025-02-28",
+      "commits": 0,
+      "forks": 0,
+      "description": null,
+      "primaryLanguage": "Python"
+    }
+  ],
+  "total_stats": {
+    "followers": 9,
+    "total_stars": 2,
+    "total_forks": 0,
+    "total_commits": 23,
+    "total_pr_reviews": 0,
+    "total_issues_solved": 17
+  },
+  "meta": {
+    "github_username": "codeaditya",
+    "generated_at": "2025-09-24T12:56:20.250673"
+  }
+}

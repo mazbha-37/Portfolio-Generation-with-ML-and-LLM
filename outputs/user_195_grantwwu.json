@@ -1,0 +1,89 @@
+{
+  "name": "Grant Wu",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/4212965?u=91c8052986e260095f9198372f649abd8f62785f&v=4",
+  "headline": "grantwwu - Developer specializing in Python",
+  "summary": "Grant Wu is a specialist developer with 4 commits and 38 followers.",
+  "location": "Pittsburgh, PA",
+  "websiteUrl": null,
+  "skills": [
+    "Python"
+  ],
+  "strengths": [
+    "Strong in Python"
+  ],
+  "behavior_profile": {
+    "focus": "specialist",
+    "collaboration_style": "maintainer",
+    "work_rhythm": "sporadic",
+    "stability": "long-term projects",
+    "communication": "high PR/issue engagement"
+  },
+  "top_projects": [
+    {
+      "name": "graphql-tools-847-repro",
+      "url": "https://github.com/grantwwu/graphql-tools-847-repro",
+      "tech": [
+        "TypeScript"
+      ],
+      "highlights": [
+        "0 stars, updated 18.4 months ago"
+      ],
+      "impact": "Popular repo with 0 stars",
+      "stars": 0,
+      "role": "owner",
+      "timeline": "2018-11-20 to 2024-03-20",
+      "commits": 0,
+      "forks": 0,
+      "description": "A minimal reproduction of https://github.com/apollographql/graphql-tools/issues/847",
+      "primaryLanguage": "TypeScript"
+    },
+    {
+      "name": "graphql-nested-subscriptions",
+      "url": "https://github.com/grantwwu/graphql-nested-subscriptions",
+      "tech": [
+        "JavaScript"
+      ],
+      "highlights": [
+        "0 stars, updated 18.4 months ago"
+      ],
+      "impact": "Popular repo with 0 stars",
+      "stars": 0,
+      "role": "owner",
+      "timeline": "2018-11-13 to 2024-03-20",
+      "commits": 0,
+      "forks": 0,
+      "description": "Reproduction example for graphql-subscriptions bug #169",
+      "primaryLanguage": "JavaScript"
+    },
+    {
+      "name": "jsonapi_flex",
+      "url": "https://github.com/grantwwu/jsonapi_flex",
+      "tech": [
+        "Python"
+      ],
+      "highlights": [
+        "0 stars, updated 18.4 months ago"
+      ],
+      "impact": "Popular repo with 0 stars",
+      "stars": 0,
+      "role": "owner",
+      "timeline": "2017-12-08 to 2024-03-20",
+      "commits": 0,
+      "forks": 0,
+      "description": "A flexible and modular JSON API (jsonapi.org) server framework.",
+      "primaryLanguage": "Python"
+    }
+  ],
+  "total_stats": {
+    "followers": 38,
+    "total_stars": 0,
+    "total_forks": 0,
+    "total_commits": 4,
+    "total_pr_reviews": 0,
+    "total_issues_solved": 275
+  },
+  "meta": {
+    "github_username": "grantwwu",
+    "generated_at": "2025-09-24T13:09:05.579709"
+  }
+}

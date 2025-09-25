@@ -1,0 +1,5261 @@
+{
+  "user_data": {
+    "login": "tim-hanssen",
+    "name": "Tim",
+    "email": "",
+    "bio": "CTO at @preprio",
+    "company": "Prepr CMS",
+    "location": "Eindhoven, The Netherlands",
+    "websiteUrl": "https://prepr.io",
+    "twitterUsername": null,
+    "avatarUrl": "https://avatars.githubusercontent.com/u/11192051?u=0e79e7d410e6ecaadbc9fe6fb1254a30e700f872&v=4",
+    "url": "https://github.com/tim-hanssen",
+    "createdAt": "2015-02-25T11:15:19Z",
+    "updatedAt": "2025-06-06T09:29:51Z",
+    "followers": {
+      "totalCount": 10,
+      "nodes": [
+        {
+          "login": "blefnk",
+          "name": "nazar kornienko 🇺🇦/oss",
+          "email": "",
+          "bio": "hey🌚. i'm a node.js and frontend (usually next.js) ts developer. focused on clean dx, honest ux, and tools you actually want to use. just a simple guy.",
+          "company": "@reliverse",
+          "location": "Poland",
+          "websiteUrl": "https://blefnk.reliverse.org",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/104720746?u=82182fa81802ffb9f5c7802c163e6c1971114972&v=4",
+          "url": "https://github.com/blefnk",
+          "createdAt": "2022-05-01T12:14:58Z",
+          "updatedAt": "2025-05-25T07:23:02Z",
+          "followers": {
+            "totalCount": 179
+          },
+          "following": {
+            "totalCount": 630
+          }
+        },
+        {
+          "login": "gu-stav",
+          "name": "Gustav Hansen",
+          "email": "",
+          "bio": "More questions than answers. Into (f)oss, information architecture, a11y, inclusive design and collaboration.",
+          "company": "Senior Frontend Engineer",
+          "location": "Germany / Berlin",
+          "websiteUrl": "gu.stav.dev",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/2244375?u=5240e0f277601e08bdcffd579e395a57f8b23e3f&v=4",
+          "url": "https://github.com/gu-stav",
+          "createdAt": "2012-08-29T21:43:22Z",
+          "updatedAt": "2025-06-05T19:02:12Z",
+          "followers": {
+            "totalCount": 175
+          },
+          "following": {
+            "totalCount": 547
+          }
+        },
+        {
+          "login": "ahmadsafirun",
+          "name": null,
+          "email": "",
+          "bio": "",
+          "company": null,
+          "location": null,
+          "websiteUrl": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/42415976?v=4",
+          "url": "https://github.com/ahmadsafirun",
+          "createdAt": "2018-08-15T16:26:34Z",
+          "updatedAt": "2025-06-09T11:48:12Z",
+          "followers": {
+            "totalCount": 612
+          },
+          "following": {
+            "totalCount": 14941
+          }
+        },
+        {
+          "login": "Kevintjuhz",
+          "name": "Kevin",
+          "email": "",
+          "bio": "Front-end Developer",
+          "company": "Prepr.io",
+          "location": null,
+          "websiteUrl": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/26409850?u=ed45012519024f135dc69502051888b7b0fa0c6e&v=4",
+          "url": "https://github.com/Kevintjuhz",
+          "createdAt": "2017-03-14T13:11:09Z",
+          "updatedAt": "2025-06-12T16:39:18Z",
+          "followers": {
+            "totalCount": 6
+          },
+          "following": {
+            "totalCount": 12
+          }
+        },
+        {
+          "login": "Aprian-rie",
+          "name": "Aprian",
+          "email": "",
+          "bio": "An Astronaut discovering stars.",
+          "company": null,
+          "location": "Dar es Salaam, Tanzania ",
+          "websiteUrl": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/104067228?u=520d8664e0ab8fd5f26b545ac7abf250d4fa609f&v=4",
+          "url": "https://github.com/Aprian-rie",
+          "createdAt": "2022-04-20T09:45:01Z",
+          "updatedAt": "2024-05-06T07:05:42Z",
+          "followers": {
+            "totalCount": 23
+          },
+          "following": {
+            "totalCount": 37
+          }
+        },
+        {
+          "login": "tomswinkels",
+          "name": "Tom Swinkels",
+          "email": "",
+          "bio": "My own project; https://112pers.nl",
+          "company": "Prepr",
+          "location": "Netherlands",
+          "websiteUrl": "https://prepr.io",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/9036151?u=84aa134456f809447206d3619365cfc338c82fb8&v=4",
+          "url": "https://github.com/tomswinkels",
+          "createdAt": "2014-10-06T13:10:34Z",
+          "updatedAt": "2025-05-05T09:16:35Z",
+          "followers": {
+            "totalCount": 3
+          },
+          "following": {
+            "totalCount": 27
+          }
+        },
+        {
+          "login": "samfreudiger",
+          "name": "samfreudiger",
+          "email": "",
+          "bio": "i once fought a dragon with a wooden stick",
+          "company": null,
+          "location": "127.0.0.1",
+          "websiteUrl": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/34236588?u=af0e179e0da2ddb77e34f80aeb22dc2d3fc003d8&v=4",
+          "url": "https://github.com/samfreudiger",
+          "createdAt": "2017-12-04T11:03:03Z",
+          "updatedAt": "2025-02-27T07:02:38Z",
+          "followers": {
+            "totalCount": 2
+          },
+          "following": {
+            "totalCount": 22
+          }
+        },
+        {
+          "login": "kaangmus",
+          "name": "Musliadi",
+          "email": "",
+          "bio": "PHP & Laravel",
+          "company": null,
+          "location": "Yogyakarta",
+          "websiteUrl": "https://musliadi.net",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/22046953?u=4ce6fa67229cda2a526320084c48127cf8e65e15&v=4",
+          "url": "https://github.com/kaangmus",
+          "createdAt": "2016-09-07T07:31:56Z",
+          "updatedAt": "2023-12-27T02:45:50Z",
+          "followers": {
+            "totalCount": 26
+          },
+          "following": {
+            "totalCount": 211
+          }
+        },
+        {
+          "login": "DavydeVries",
+          "name": "Davy de Vries",
+          "email": "",
+          "bio": "Solution Architect / Backend Developer @ Prepr.io",
+          "company": "Prepr.io",
+          "location": "Belgium / The Netherlands",
+          "websiteUrl": "https://prepr.io/",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/7860305?u=d7f2a8947010f0e5d6fb19f08b20089638a3d962&v=4",
+          "url": "https://github.com/DavydeVries",
+          "createdAt": "2014-06-11T13:29:57Z",
+          "updatedAt": "2025-06-12T08:26:22Z",
+          "followers": {
+            "totalCount": 7
+          },
+          "following": {
+            "totalCount": 28
+          }
+        },
+        {
+          "login": "angusshire",
+          "name": "Angus H.",
+          "email": "",
+          "bio": "",
+          "company": "UC Berkeley",
+          "location": "Berkeley, CA",
+          "websiteUrl": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/5877145?u=b4bbec5a07f1ff6ec347859dfd9a258e67d42b2c&v=4",
+          "url": "https://github.com/angusshire",
+          "createdAt": "2013-11-07T07:23:07Z",
+          "updatedAt": "2025-05-29T12:46:30Z",
+          "followers": {
+            "totalCount": 12855
+          },
+          "following": {
+            "totalCount": 227848
+          }
+        }
+      ]
+    },
+    "following": {
+      "totalCount": 7,
+      "nodes": [
+        {
+          "login": "nithincnitc",
+          "name": "Nithin Chandran",
+          "email": "",
+          "bio": null,
+          "company": null,
+          "location": null,
+          "websiteUrl": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/16874556?u=ce49b4fbbbbba4c237e1531935e89d7a6f40a7cd&v=4",
+          "url": "https://github.com/nithincnitc",
+          "createdAt": "2016-01-25T06:54:16Z",
+          "updatedAt": "2023-02-02T06:48:37Z",
+          "followers": {
+            "totalCount": 1
+          },
+          "following": {
+            "totalCount": 1
+          }
+        },
+        {
+          "login": "Kevintjuhz",
+          "name": "Kevin",
+          "email": "",
+          "bio": "Front-end Developer",
+          "company": "Prepr.io",
+          "location": null,
+          "websiteUrl": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/26409850?u=ed45012519024f135dc69502051888b7b0fa0c6e&v=4",
+          "url": "https://github.com/Kevintjuhz",
+          "createdAt": "2017-03-14T13:11:09Z",
+          "updatedAt": "2025-06-12T16:39:18Z",
+          "followers": {
+            "totalCount": 6
+          },
+          "following": {
+            "totalCount": 12
+          }
+        },
+        {
+          "login": "preprio",
+          "name": "prepr",
+          "email": "",
+          "bio": "The headless CMS for lead-gen websites. Prepr combines content management, A/B testing, and personalization in one powerful headless CMS.",
+          "company": null,
+          "location": "Amsterdam",
+          "websiteUrl": "https://prepr.io",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/11192094?u=39b8d4686127986429300a020d2df411ecb23fbe&v=4",
+          "url": "https://github.com/preprio",
+          "createdAt": "2015-02-25T11:18:52Z",
+          "updatedAt": "2025-05-06T09:19:50Z",
+          "followers": {
+            "totalCount": 18
+          },
+          "following": {
+            "totalCount": 0
+          }
+        },
+        {
+          "login": "stuyam",
+          "name": "Stuart Yamartino",
+          "email": "",
+          "bio": "Software Engineer @dockwa  | Building BootstrapEmail.com & love open sourcing stuff.\r\n",
+          "company": "https://dockwa.com",
+          "location": null,
+          "websiteUrl": "https://stuyam.com",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/1553779?u=20e4d111f7a91b7e516b560301d73a29f5e61c6b&v=4",
+          "url": "https://github.com/stuyam",
+          "createdAt": "2012-03-19T18:03:11Z",
+          "updatedAt": "2025-05-18T01:48:15Z",
+          "followers": {
+            "totalCount": 161
+          },
+          "following": {
+            "totalCount": 86
+          }
+        },
+        {
+          "login": "byCedric",
+          "name": "Cedric van Putten",
+          "email": "",
+          "bio": "Doing stuff with @expo - Creator of need.review - Don't let your memes be dreams",
+          "company": "@expo",
+          "location": "Amsterdam",
+          "websiteUrl": "cedric.dev",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/1203991?u=62d52bd89760347fb955bd7eed1764e41ffb2c25&v=4",
+          "url": "https://github.com/byCedric",
+          "createdAt": "2011-11-18T09:00:01Z",
+          "updatedAt": "2025-06-12T09:53:54Z",
+          "followers": {
+            "totalCount": 686
+          },
+          "following": {
+            "totalCount": 103
+          }
+        },
+        {
+          "login": "jwilsson",
+          "name": "Jonathan Wilsson",
+          "email": "",
+          "bio": "",
+          "company": null,
+          "location": "Gothenburg, Sweden",
+          "websiteUrl": "https://jwilsson.com/",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/567607?u=5db4ca29dee60b24f32584a44aa80b66563e80b6&v=4",
+          "url": "https://github.com/jwilsson",
+          "createdAt": "2011-01-16T16:47:26Z",
+          "updatedAt": "2024-11-21T16:02:55Z",
+          "followers": {
+            "totalCount": 77
+          },
+          "following": {
+            "totalCount": 14
+          }
+        },
+        {
+          "login": "stof",
+          "name": "Christophe Coevoet",
+          "email": "",
+          "bio": "",
+          "company": "@Incenteev",
+          "location": "Paris",
+          "websiteUrl": null,
+          "avatarUrl": "https://avatars.githubusercontent.com/u/439401?u=bdedf550601e30f65b8759680868744e6c2607ed&v=4",
+          "url": "https://github.com/stof",
+          "createdAt": "2010-10-14T13:56:42Z",
+          "updatedAt": "2025-06-06T14:41:59Z",
+          "followers": {
+            "totalCount": 2112
+          },
+          "following": {
+            "totalCount": 39
+          }
+        }
+      ]
+    },
+    "pronouns": "he/him",
+    "socialAccounts": {
+      "totalCount": 1,
+      "nodes": [
+        {
+          "displayName": "https://x.com/timhanssen",
+          "provider": "GENERIC",
+          "url": "https://x.com/timhanssen"
+        }
+      ]
+    },
+    "status": null,
+    "databaseId": 11192051,
+    "resourcePath": "/tim-hanssen",
+    "anyPinnableItems": true,
+    "repositories": {
+      "totalCount": 1,
+      "nodes": [
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkzMDIwOTIyNzc=",
+          "name": "tim-hanssen",
+          "nameWithOwner": "tim-hanssen/tim-hanssen",
+          "description": null,
+          "url": "https://github.com/tim-hanssen/tim-hanssen",
+          "createdAt": "2020-10-07T16:15:18Z",
+          "updatedAt": "2021-10-09T14:16:51Z",
+          "pushedAt": "2021-10-09T14:16:48Z",
+          "isPrivate": false,
+          "isFork": false,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "isArchived": false,
+          "isDisabled": false,
+          "isEmpty": false,
+          "isMirror": false,
+          "isTemplate": false,
+          "hasIssuesEnabled": true,
+          "hasProjectsEnabled": true,
+          "hasWikiEnabled": true,
+          "hasDiscussionsEnabled": false,
+          "visibility": "PUBLIC",
+          "primaryLanguage": null,
+          "languages": {
+            "totalCount": 0,
+            "totalSize": 0,
+            "edges": []
+          },
+          "repositoryTopics": {
+            "nodes": []
+          },
+          "watchers": {
+            "totalCount": 1
+          },
+          "releases": {
+            "totalCount": 0
+          },
+          "deployments": {
+            "totalCount": 0
+          },
+          "vulnerabilityAlerts": {
+            "totalCount": 0
+          },
+          "fundingLinks": [],
+          "_popularity_score": 1
+        }
+      ]
+    },
+    "forkedRepositories": {
+      "totalCount": 19,
+      "nodes": [
+        {
+          "id": "R_kgDOOkuOCQ",
+          "name": "tidbyt-community",
+          "nameWithOwner": "tim-hanssen/tidbyt-community",
+          "description": "A publishing platform for apps developed by the Tidbyt community 🚀 ",
+          "url": "https://github.com/tim-hanssen/tidbyt-community",
+          "createdAt": "2025-05-05T11:11:08Z",
+          "updatedAt": "2025-06-06T11:43:50Z",
+          "pushedAt": "2025-06-06T11:43:49Z",
+          "isPrivate": false,
+          "isFork": true,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "Starlark",
+            "color": "#76d275"
+          },
+          "parent": {
+            "nameWithOwner": "tidbyt/community",
+            "url": "https://github.com/tidbyt/community",
+            "owner": {
+              "login": "tidbyt"
+            },
+            "stargazerCount": 409,
+            "forkCount": 733
+          },
+          "_popularity_score": 0
+        },
+        {
+          "id": "R_kgDOOd1-RA",
+          "name": "helm-charts",
+          "nameWithOwner": "tim-hanssen/helm-charts",
+          "description": "Helm charts for open source applications - ready to use for deployment on Kubernetes",
+          "url": "https://github.com/tim-hanssen/helm-charts",
+          "createdAt": "2025-04-22T15:23:28Z",
+          "updatedAt": "2025-04-22T15:46:27Z",
+          "pushedAt": "2025-04-22T15:46:23Z",
+          "isPrivate": false,
+          "isFork": true,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "Smarty",
+            "color": "#f0c040"
+          },
+          "parent": {
+            "nameWithOwner": "groundhog2k/helm-charts",
+            "url": "https://github.com/groundhog2k/helm-charts",
+            "owner": {
+              "login": "groundhog2k"
+            },
+            "stargazerCount": 73,
+            "forkCount": 61
+          },
+          "_popularity_score": 0
+        },
+        {
+          "id": "R_kgDOJpVPIw",
+          "name": "next-complete-starter",
+          "nameWithOwner": "tim-hanssen/next-complete-starter",
+          "description": "The Complete Next Starter package offers a sample project that demonstrates how simple it is to create compelling web pages in Prepr, including personalization and A/B testing capabilities.",
+          "url": "https://github.com/tim-hanssen/next-complete-starter",
+          "createdAt": "2023-05-30T14:20:50Z",
+          "updatedAt": "2023-05-30T14:21:24Z",
+          "pushedAt": "2023-05-30T14:25:44Z",
+          "isPrivate": false,
+          "isFork": true,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "parent": {
+            "nameWithOwner": "Kevintjuhz/next-starter",
+            "url": "https://github.com/Kevintjuhz/next-starter",
+            "owner": {
+              "login": "Kevintjuhz"
+            },
+            "stargazerCount": 2,
+            "forkCount": 1
+          },
+          "_popularity_score": 0
+        },
+        {
+          "id": "R_kgDOJXF6LA",
+          "name": "examples",
+          "nameWithOwner": "tim-hanssen/examples",
+          "description": "Enjoy our curated collection of examples and solutions. Use these patterns to build your own robust and scalable applications.",
+          "url": "https://github.com/tim-hanssen/examples",
+          "createdAt": "2023-04-15T07:27:29Z",
+          "updatedAt": "2023-04-15T06:52:41Z",
+          "pushedAt": "2023-04-14T21:55:55Z",
+          "isPrivate": false,
+          "isFork": true,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          },
+          "parent": {
+            "nameWithOwner": "vercel/examples",
+            "url": "https://github.com/vercel/examples",
+            "owner": {
+              "login": "vercel"
+            },
+            "stargazerCount": 3843,
+            "forkCount": 1236
+          },
+          "_popularity_score": 0
+        },
+        {
+          "id": "R_kgDOI5Uc9Q",
+          "name": "graphql-php",
+          "nameWithOwner": "tim-hanssen/graphql-php",
+          "description": "PHP implementation of the GraphQL specification based on the reference implementation in JavaScript",
+          "url": "https://github.com/tim-hanssen/graphql-php",
+          "createdAt": "2023-02-03T10:48:07Z",
+          "updatedAt": "2023-02-03T04:42:34Z",
+          "pushedAt": "2023-02-08T10:13:48Z",
+          "isPrivate": false,
+          "isFork": true,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "PHP",
+            "color": "#4F5D95"
+          },
+          "parent": {
+            "nameWithOwner": "webonyx/graphql-php",
+            "url": "https://github.com/webonyx/graphql-php",
+            "owner": {
+              "login": "webonyx"
+            },
+            "stargazerCount": 4668,
+            "forkCount": 568
+          },
+          "_popularity_score": 0
+        },
+        {
+          "id": "R_kgDOHZ89dg",
+          "name": "mux-php",
+          "nameWithOwner": "tim-hanssen/mux-php",
+          "description": "Official Mux API wrapper for PHP projects, supporting both Mux Data and Mux Video.",
+          "url": "https://github.com/tim-hanssen/mux-php",
+          "createdAt": "2022-05-27T11:43:14Z",
+          "updatedAt": "2022-03-03T11:25:57Z",
+          "pushedAt": "2022-05-27T12:28:47Z",
+          "isPrivate": false,
+          "isFork": true,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "PHP",
+            "color": "#4F5D95"
+          },
+          "parent": {
+            "nameWithOwner": "muxinc/mux-php",
+            "url": "https://github.com/muxinc/mux-php",
+            "owner": {
+              "login": "muxinc"
+            },
+            "stargazerCount": 47,
+            "forkCount": 29
+          },
+          "_popularity_score": 0
+        },
+        {
+          "id": "R_kgDOG2xP5Q",
+          "name": "content",
+          "nameWithOwner": "tim-hanssen/content",
+          "description": "Nuxt Content lets you write in a content/ directory and fetch your Markdown, JSON, YAML, XML and CSV files through a MongoDB like API, acting as a Git-based Headless CMS",
+          "url": "https://github.com/tim-hanssen/content",
+          "createdAt": "2022-02-16T16:21:55Z",
+          "updatedAt": "2022-02-16T07:04:00Z",
+          "pushedAt": "2022-02-12T00:29:24Z",
+          "isPrivate": false,
+          "isFork": true,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "parent": {
+            "nameWithOwner": "nuxt/content",
+            "url": "https://github.com/nuxt/content",
+            "owner": {
+              "login": "nuxt"
+            },
+            "stargazerCount": 3384,
+            "forkCount": 697
+          },
+          "_popularity_score": 0
+        },
+        {
+          "id": "R_kgDOGzyq-Q",
+          "name": "typed-enum",
+          "nameWithOwner": "tim-hanssen/typed-enum",
+          "description": null,
+          "url": "https://github.com/tim-hanssen/typed-enum",
+          "createdAt": "2022-02-08T14:12:48Z",
+          "updatedAt": "2022-02-08T14:13:14Z",
+          "pushedAt": "2022-02-08T14:19:06Z",
+          "isPrivate": false,
+          "isFork": true,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "PHP",
+            "color": "#4F5D95"
+          },
+          "parent": {
+            "nameWithOwner": "transistive/typed-enum",
+            "url": "https://github.com/transistive/typed-enum",
+            "owner": {
+              "login": "transistive"
+            },
+            "stargazerCount": 3,
+            "forkCount": 1
+          },
+          "_popularity_score": 0
+        },
+        {
+          "id": "R_kgDOGzym1g",
+          "name": "neo4j-php-client-1",
+          "nameWithOwner": "tim-hanssen/neo4j-php-client-1",
+          "description": "Php client and driver for neo4j database",
+          "url": "https://github.com/tim-hanssen/neo4j-php-client-1",
+          "createdAt": "2022-02-08T14:10:08Z",
+          "updatedAt": "2022-02-08T14:10:40Z",
+          "pushedAt": "2022-02-08T14:22:14Z",
+          "isPrivate": false,
+          "isFork": true,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "PHP",
+            "color": "#4F5D95"
+          },
+          "parent": {
+            "nameWithOwner": "neo4j-php/neo4j-php-client",
+            "url": "https://github.com/neo4j-php/neo4j-php-client",
+            "owner": {
+              "login": "neo4j-php"
+            },
+            "stargazerCount": 178,
+            "forkCount": 40
+          },
+          "_popularity_score": 0
+        },
+        {
+          "id": "R_kgDOGhpo7g",
+          "name": "log4shell",
+          "nameWithOwner": "tim-hanssen/log4shell",
+          "description": "Operational information regarding the vulnerability in the Log4j logging library.",
+          "url": "https://github.com/tim-hanssen/log4shell",
+          "createdAt": "2021-12-13T16:07:09Z",
+          "updatedAt": "2021-12-13T16:07:10Z",
+          "pushedAt": "2021-12-15T01:04:51Z",
+          "isPrivate": false,
+          "isFork": true,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": null,
+          "parent": {
+            "nameWithOwner": "NCSC-NL/log4shell",
+            "url": "https://github.com/NCSC-NL/log4shell",
+            "owner": {
+              "login": "NCSC-NL"
+            },
+            "stargazerCount": 1895,
+            "forkCount": 596
+          },
+          "_popularity_score": 0
+        }
+      ]
+    },
+    "starredRepositories": {
+      "totalCount": 92,
+      "nodes": [
+        {
+          "id": "R_kgDOJtqI9Q",
+          "name": "server",
+          "nameWithOwner": "tronbyt/server",
+          "owner": {
+            "login": "tronbyt"
+          },
+          "description": "Manage your apps on your Tronbyt (flashed Tidbyt) completely locally without relying on the backend servers operated by Tidbyt.",
+          "url": "https://github.com/tronbyt/server",
+          "stargazerCount": 93,
+          "forkCount": 12,
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "createdAt": "2023-06-10T09:56:40Z",
+          "updatedAt": "2025-06-15T02:45:19Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "R_kgDOJ651Og",
+          "name": "firmware-esp32",
+          "nameWithOwner": "tronbyt/firmware-esp32",
+          "owner": {
+            "login": "tronbyt"
+          },
+          "description": "A community supported firmware for the Tidbyt hardware 🤓",
+          "url": "https://github.com/tronbyt/firmware-esp32",
+          "stargazerCount": 59,
+          "forkCount": 5,
+          "primaryLanguage": {
+            "name": "C",
+            "color": "#555555"
+          },
+          "createdAt": "2023-07-12T22:53:59Z",
+          "updatedAt": "2025-06-12T03:13:54Z",
+          "isPrivate": false,
+          "isFork": true
+        },
+        {
+          "id": "R_kgDOMi-RYg",
+          "name": "edge-script-sdk",
+          "nameWithOwner": "BunnyWay/edge-script-sdk",
+          "owner": {
+            "login": "BunnyWay"
+          },
+          "description": "EdgeScript SDK Javscript Libraries",
+          "url": "https://github.com/BunnyWay/edge-script-sdk",
+          "stargazerCount": 29,
+          "forkCount": 8,
+          "primaryLanguage": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          },
+          "createdAt": "2024-08-13T12:29:38Z",
+          "updatedAt": "2025-06-10T13:58:37Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnk1NjE3NDc5Mw==",
+          "name": "openpixel",
+          "nameWithOwner": "dockwa/openpixel",
+          "owner": {
+            "login": "dockwa"
+          },
+          "description": "Openpixel is a customizable library for building web tracking pixels.",
+          "url": "https://github.com/dockwa/openpixel",
+          "stargazerCount": 433,
+          "forkCount": 122,
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "createdAt": "2016-04-13T18:05:09Z",
+          "updatedAt": "2025-06-11T12:50:26Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkyNTk3NTA3NzY=",
+          "name": "abby",
+          "nameWithOwner": "andreekeberg/abby",
+          "owner": {
+            "login": "andreekeberg"
+          },
+          "description": "Minimal A/B Testing Library in PHP",
+          "url": "https://github.com/andreekeberg/abby",
+          "stargazerCount": 32,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "PHP",
+            "color": "#4F5D95"
+          },
+          "createdAt": "2020-04-28T21:03:02Z",
+          "updatedAt": "2024-07-18T21:24:32Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "R_kgDOGZLmfg",
+          "name": "opsgenie",
+          "nameWithOwner": "preprio/opsgenie",
+          "owner": {
+            "login": "preprio"
+          },
+          "description": "Opsgenie is the #1 alerting and incident response tool. Never miss a critical alert, restore the service, and fix the underlying issue. This package creates a Laravel friendly way of publishing alerts and incidents to Opsgenie.",
+          "url": "https://github.com/preprio/opsgenie",
+          "stargazerCount": 2,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "PHP",
+            "color": "#4F5D95"
+          },
+          "createdAt": "2021-11-17T13:31:47Z",
+          "updatedAt": "2024-01-06T18:56:42Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkyNTM1MjM4NzI=",
+          "name": "CityRP",
+          "nameWithOwner": "Kevintjuhz/CityRP",
+          "owner": {
+            "login": "Kevintjuhz"
+          },
+          "description": "Minecraft roleplay plugin",
+          "url": "https://github.com/Kevintjuhz/CityRP",
+          "stargazerCount": 1,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "Java",
+            "color": "#b07219"
+          },
+          "createdAt": "2020-04-06T14:35:01Z",
+          "updatedAt": "2023-05-22T12:52:02Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnk5ODU0Mzk1OA==",
+          "name": "apollo",
+          "nameWithOwner": "nuxt-modules/apollo",
+          "owner": {
+            "login": "nuxt-modules"
+          },
+          "description": "Nuxt.js module to use Vue-Apollo. The Apollo integration for GraphQL.",
+          "url": "https://github.com/nuxt-modules/apollo",
+          "stargazerCount": 968,
+          "forkCount": 203,
+          "primaryLanguage": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          },
+          "createdAt": "2017-07-27T14:13:46Z",
+          "updatedAt": "2025-06-06T14:20:11Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "R_kgDOJM6mXg",
+          "name": "nuxt-complete-starter",
+          "nameWithOwner": "preprio/nuxt-complete-starter",
+          "owner": {
+            "login": "preprio"
+          },
+          "description": "The Complete Nuxt Starter package offers a sample project that demonstrates how simple it is to create compelling web pages in Prepr, including personalization and A/B testing capabilities.",
+          "url": "https://github.com/preprio/nuxt-complete-starter",
+          "stargazerCount": 1,
+          "forkCount": 3,
+          "primaryLanguage": {
+            "name": "Vue",
+            "color": "#41b883"
+          },
+          "createdAt": "2023-03-22T15:06:59Z",
+          "updatedAt": "2025-04-16T07:30:12Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkzOTE0OTAzMQ==",
+          "name": "graphql-php",
+          "nameWithOwner": "webonyx/graphql-php",
+          "owner": {
+            "login": "webonyx"
+          },
+          "description": "PHP implementation of the GraphQL specification based on the reference implementation in JavaScript",
+          "url": "https://github.com/webonyx/graphql-php",
+          "stargazerCount": 4668,
+          "forkCount": 568,
+          "primaryLanguage": {
+            "name": "PHP",
+            "color": "#4F5D95"
+          },
+          "createdAt": "2015-07-15T16:51:22Z",
+          "updatedAt": "2025-06-11T20:57:34Z",
+          "isPrivate": false,
+          "isFork": false
+        }
+      ]
+    },
+    "watching": {
+      "totalCount": 32,
+      "nodes": [
+        {
+          "id": "R_kgDOLJ_3Vg",
+          "name": "python-flask-quick-start",
+          "nameWithOwner": "preprio/python-flask-quick-start",
+          "owner": {
+            "login": "preprio"
+          },
+          "description": "The Flask Quick Start package covers the basics of connecting Prepr CMS with Flask. With the provided steps, you can query a basic page in less than 10 minutes.",
+          "url": "https://github.com/preprio/python-flask-quick-start",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": null,
+          "createdAt": "2024-01-26T14:32:12Z",
+          "updatedAt": "2024-01-26T16:37:23Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "R_kgDOJzFaEQ",
+          "name": "gatsby-quick-start",
+          "nameWithOwner": "preprio/gatsby-quick-start",
+          "owner": {
+            "login": "preprio"
+          },
+          "description": null,
+          "url": "https://github.com/preprio/gatsby-quick-start",
+          "stargazerCount": 0,
+          "forkCount": 3,
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "createdAt": "2023-06-23T09:50:44Z",
+          "updatedAt": "2025-04-07T12:35:57Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "R_kgDOJwPQSg",
+          "name": "angular-quick-start",
+          "nameWithOwner": "preprio/angular-quick-start",
+          "owner": {
+            "login": "preprio"
+          },
+          "description": null,
+          "url": "https://github.com/preprio/angular-quick-start",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          },
+          "createdAt": "2023-06-16T11:54:31Z",
+          "updatedAt": "2025-04-04T13:00:45Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "R_kgDOJvVCQQ",
+          "name": "php-quick-start",
+          "nameWithOwner": "preprio/php-quick-start",
+          "owner": {
+            "login": "preprio"
+          },
+          "description": null,
+          "url": "https://github.com/preprio/php-quick-start",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "PHP",
+            "color": "#4F5D95"
+          },
+          "createdAt": "2023-06-14T11:27:02Z",
+          "updatedAt": "2025-03-25T14:03:26Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "R_kgDOJtU0ww",
+          "name": "vue-quick-start",
+          "nameWithOwner": "preprio/vue-quick-start",
+          "owner": {
+            "login": "preprio"
+          },
+          "description": "The Vue Quick Start package covers the basics of connecting Prepr CMS with Vue. With the provided steps, you can make a basic blog in less than 10 minutes.",
+          "url": "https://github.com/preprio/vue-quick-start",
+          "stargazerCount": 1,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "createdAt": "2023-06-09T11:44:58Z",
+          "updatedAt": "2025-03-25T14:02:05Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "R_kgDOJtUfuQ",
+          "name": "react-quick-start",
+          "nameWithOwner": "preprio/react-quick-start",
+          "owner": {
+            "login": "preprio"
+          },
+          "description": "The React Quick Start package covers the basics of connecting Prepr CMS with React. With the provided steps, you can make a basic blog in less than 10 minutes.",
+          "url": "https://github.com/preprio/react-quick-start",
+          "stargazerCount": 1,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "createdAt": "2023-06-09T11:29:00Z",
+          "updatedAt": "2025-03-25T14:00:28Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "R_kgDOJshJCg",
+          "name": "astro-quick-start",
+          "nameWithOwner": "preprio/astro-quick-start",
+          "owner": {
+            "login": "preprio"
+          },
+          "description": "The Astro Quick Start package covers the basics of connecting Prepr CMS with Astro. With the provided steps, you can make a basic blog in less than 10 minutes.",
+          "url": "https://github.com/preprio/astro-quick-start",
+          "stargazerCount": 2,
+          "forkCount": 2,
+          "primaryLanguage": {
+            "name": "Astro",
+            "color": "#ff5a03"
+          },
+          "createdAt": "2023-06-07T14:32:14Z",
+          "updatedAt": "2025-06-08T15:21:02Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "R_kgDOJnfQLA",
+          "name": "svelte-quick-start",
+          "nameWithOwner": "preprio/svelte-quick-start",
+          "owner": {
+            "login": "preprio"
+          },
+          "description": "The Svelte Quick Start package covers the basics of connecting Prepr CMS with Svelte. With the provided steps, you can make a basic blog in less than 10 minutes.",
+          "url": "https://github.com/preprio/svelte-quick-start",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "createdAt": "2023-05-25T14:32:22Z",
+          "updatedAt": "2025-03-30T16:42:31Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "R_kgDOJm9ALQ",
+          "name": "php-graphql-sdk",
+          "nameWithOwner": "preprio/php-graphql-sdk",
+          "owner": {
+            "login": "preprio"
+          },
+          "description": "This PHP package is a provider for the Prepr GraphQL API.",
+          "url": "https://github.com/preprio/php-graphql-sdk",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "PHP",
+            "color": "#4F5D95"
+          },
+          "createdAt": "2023-05-24T10:35:11Z",
+          "updatedAt": "2023-05-24T10:58:12Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "R_kgDOJmi4tg",
+          "name": "laravel-quick-start",
+          "nameWithOwner": "preprio/laravel-quick-start",
+          "owner": {
+            "login": "preprio"
+          },
+          "description": "The Laravel Quick Start package covers the basics of connecting Prepr CMS with Laravel. With the provided steps, you can make a basic blog in less than 10 minutes.",
+          "url": "https://github.com/preprio/laravel-quick-start",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "PHP",
+            "color": "#4F5D95"
+          },
+          "createdAt": "2023-05-23T12:37:41Z",
+          "updatedAt": "2025-03-26T12:28:02Z",
+          "isPrivate": false,
+          "isFork": false
+        }
+      ]
+    },
+    "gists": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "issues": {
+      "totalCount": 40,
+      "nodes": [
+        {
+          "id": "I_kwDOCoMs4s60q8fU",
+          "number": 99,
+          "title": "PHP 8.4 Compatibility: Deprecated Warnings in Model Constructors (Nullable Parameters)",
+          "url": "https://github.com/muxinc/mux-php/issues/99",
+          "createdAt": "2025-04-30T12:37:56Z",
+          "updatedAt": "2025-06-09T09:50:53Z",
+          "state": "OPEN",
+          "stateReason": null,
+          "closed": false,
+          "closedAt": null,
+          "repository": {
+            "name": "mux-php",
+            "nameWithOwner": "muxinc/mux-php",
+            "owner": {
+              "login": "muxinc"
+            }
+          },
+          "author": {
+            "login": "tim-hanssen"
+          },
+          "comments": {
+            "totalCount": 3
+          },
+          "reactions": {
+            "totalCount": 1
+          },
+          "participants": {
+            "totalCount": 3
+          }
+        },
+        {
+          "id": "I_kwDOC9C85c6vpFpG",
+          "number": 163,
+          "title": "Bolt Analytics causing an exception",
+          "url": "https://github.com/stefanak-michal/php-bolt-driver/issues/163",
+          "createdAt": "2025-03-25T14:42:37Z",
+          "updatedAt": "2025-03-25T18:20:08Z",
+          "state": "OPEN",
+          "stateReason": null,
+          "closed": false,
+          "closedAt": null,
+          "repository": {
+            "name": "php-bolt-driver",
+            "nameWithOwner": "stefanak-michal/php-bolt-driver",
+            "owner": {
+              "login": "stefanak-michal"
+            }
+          },
+          "author": {
+            "login": "tim-hanssen"
+          },
+          "comments": {
+            "totalCount": 3
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 2
+          }
+        },
+        {
+          "id": "MDU6SXNzdWUzOTgyNjAzNzA=",
+          "number": 12135,
+          "title": "Returns different property key then created",
+          "url": "https://github.com/neo4j/neo4j/issues/12135",
+          "createdAt": "2019-01-11T12:00:44Z",
+          "updatedAt": "2024-11-27T13:05:21Z",
+          "state": "CLOSED",
+          "stateReason": "COMPLETED",
+          "closed": true,
+          "closedAt": "2024-11-27T13:05:21Z",
+          "repository": {
+            "name": "neo4j",
+            "nameWithOwner": "neo4j/neo4j",
+            "owner": {
+              "login": "neo4j"
+            }
+          },
+          "author": {
+            "login": "tim-hanssen"
+          },
+          "comments": {
+            "totalCount": 3
+          },
+          "reactions": {
+            "totalCount": 1
+          },
+          "participants": {
+            "totalCount": 3
+          }
+        },
+        {
+          "id": "MDU6SXNzdWUyNjM4MjkxNTQ=",
+          "number": 10230,
+          "title": "Database has encountered ... (tx recovery/restart) doesn't mark server offline",
+          "url": "https://github.com/neo4j/neo4j/issues/10230",
+          "createdAt": "2017-10-09T09:16:35Z",
+          "updatedAt": "2024-11-27T12:58:47Z",
+          "state": "CLOSED",
+          "stateReason": "COMPLETED",
+          "closed": true,
+          "closedAt": "2024-11-27T12:58:47Z",
+          "repository": {
+            "name": "neo4j",
+            "nameWithOwner": "neo4j/neo4j",
+            "owner": {
+              "login": "neo4j"
+            }
+          },
+          "author": {
+            "login": "tim-hanssen"
+          },
+          "comments": {
+            "totalCount": 2
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 4
+          }
+        },
+        {
+          "id": "I_kwDOExZDHc6RucJw",
+          "number": 220,
+          "title": "Upgrade to 3.1 breaks our foreach loops",
+          "url": "https://github.com/neo4j-php/neo4j-php-client/issues/220",
+          "createdAt": "2024-08-02T12:33:59Z",
+          "updatedAt": "2024-08-09T13:08:28Z",
+          "state": "CLOSED",
+          "stateReason": "COMPLETED",
+          "closed": true,
+          "closedAt": "2024-08-09T12:55:19Z",
+          "repository": {
+            "name": "neo4j-php-client",
+            "nameWithOwner": "neo4j-php/neo4j-php-client",
+            "owner": {
+              "login": "neo4j-php"
+            }
+          },
+          "author": {
+            "login": "tim-hanssen"
+          },
+          "comments": {
+            "totalCount": 5
+          },
+          "reactions": {
+            "totalCount": 1
+          },
+          "participants": {
+            "totalCount": 2
+          }
+        },
+        {
+          "id": "MDU6SXNzdWU3NTc2NDMwOTg=",
+          "number": 123,
+          "title": "Get Visitor Id",
+          "url": "https://github.com/dockwa/openpixel/issues/123",
+          "createdAt": "2020-12-05T09:41:54Z",
+          "updatedAt": "2024-07-12T21:07:02Z",
+          "state": "CLOSED",
+          "stateReason": "COMPLETED",
+          "closed": true,
+          "closedAt": "2024-07-12T21:07:02Z",
+          "repository": {
+            "name": "openpixel",
+            "nameWithOwner": "dockwa/openpixel",
+            "owner": {
+              "login": "dockwa"
+            }
+          },
+          "author": {
+            "login": "tim-hanssen"
+          },
+          "comments": {
+            "totalCount": 0
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 1
+          }
+        },
+        {
+          "id": "I_kwDOBd-pVs5mKnBN",
+          "number": 508,
+          "title": "Add custom headers on request",
+          "url": "https://github.com/nuxt-modules/apollo/issues/508",
+          "createdAt": "2023-05-17T14:37:29Z",
+          "updatedAt": "2024-05-29T13:51:02Z",
+          "state": "OPEN",
+          "stateReason": null,
+          "closed": false,
+          "closedAt": null,
+          "repository": {
+            "name": "apollo",
+            "nameWithOwner": "nuxt-modules/apollo",
+            "owner": {
+              "login": "nuxt-modules"
+            }
+          },
+          "author": {
+            "login": "tim-hanssen"
+          },
+          "comments": {
+            "totalCount": 7
+          },
+          "reactions": {
+            "totalCount": 5
+          },
+          "participants": {
+            "totalCount": 4
+          }
+        },
+        {
+          "id": "I_kwDOAGV6q86CJ0C5",
+          "number": 13418,
+          "title": "Cluster status endpoint returning wrong response",
+          "url": "https://github.com/neo4j/neo4j/issues/13418",
+          "createdAt": "2024-03-13T10:14:06Z",
+          "updatedAt": "2024-05-11T04:07:08Z",
+          "state": "CLOSED",
+          "stateReason": "COMPLETED",
+          "closed": true,
+          "closedAt": "2024-05-11T04:07:08Z",
+          "repository": {
+            "name": "neo4j",
+            "nameWithOwner": "neo4j/neo4j",
+            "owner": {
+              "login": "neo4j"
+            }
+          },
+          "author": {
+            "login": "tim-hanssen"
+          },
+          "comments": {
+            "totalCount": 3
+          },
+          "reactions": {
+            "totalCount": 1
+          },
+          "participants": {
+            "totalCount": 3
+          }
+        },
+        {
+          "id": "I_kwDOEf9zf86IVVTz",
+          "number": 1376,
+          "title": "Adding a Memcached chart",
+          "url": "https://github.com/groundhog2k/helm-charts/issues/1376",
+          "createdAt": "2024-05-09T09:34:27Z",
+          "updatedAt": "2024-05-09T09:36:51Z",
+          "state": "OPEN",
+          "stateReason": null,
+          "closed": false,
+          "closedAt": null,
+          "repository": {
+            "name": "helm-charts",
+            "nameWithOwner": "groundhog2k/helm-charts",
+            "owner": {
+              "login": "groundhog2k"
+            }
+          },
+          "author": {
+            "login": "tim-hanssen"
+          },
+          "comments": {
+            "totalCount": 1
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 2
+          }
+        },
+        {
+          "id": "I_kwDOExZDHc55Kanh",
+          "number": 193,
+          "title": "ErrorException Undefined array key 254",
+          "url": "https://github.com/neo4j-php/neo4j-php-client/issues/193",
+          "createdAt": "2023-12-08T14:35:27Z",
+          "updatedAt": "2024-03-28T08:34:36Z",
+          "state": "CLOSED",
+          "stateReason": "COMPLETED",
+          "closed": true,
+          "closedAt": "2024-03-28T08:34:36Z",
+          "repository": {
+            "name": "neo4j-php-client",
+            "nameWithOwner": "neo4j-php/neo4j-php-client",
+            "owner": {
+              "login": "neo4j-php"
+            }
+          },
+          "author": {
+            "login": "tim-hanssen"
+          },
+          "comments": {
+            "totalCount": 0
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 1
+          }
+        }
+      ]
+    },
+    "pullRequests": {
+      "totalCount": 64,
+      "nodes": [
+        {
+          "id": "PR_kwDOGn8pGc6U7mwu",
+          "number": 3035,
+          "title": "Update NSByt app",
+          "url": "https://github.com/tidbyt/community/pull/3035",
+          "createdAt": "2025-05-05T12:42:45Z",
+          "updatedAt": "2025-05-15T01:24:55Z",
+          "state": "MERGED",
+          "merged": true,
+          "mergedAt": "2025-05-12T21:00:48Z",
+          "closedAt": "2025-05-12T21:00:48Z",
+          "isDraft": false,
+          "repository": {
+            "name": "community",
+            "nameWithOwner": "tidbyt/community",
+            "owner": {
+              "login": "tidbyt"
+            }
+          },
+          "author": {
+            "login": "tim-hanssen"
+          },
+          "comments": {
+            "totalCount": 1
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 2
+          },
+          "reviewRequests": {
+            "totalCount": 3
+          },
+          "reviews": {
+            "totalCount": 0
+          },
+          "commits": {
+            "totalCount": 3
+          },
+          "additions": 90,
+          "deletions": 45,
+          "changedFiles": 1
+        },
+        {
+          "id": "PR_kwDOEf9zf86Tddyg",
+          "number": 1389,
+          "title": "MariaDB: Add option to set max emptyDir size",
+          "url": "https://github.com/groundhog2k/helm-charts/pull/1389",
+          "createdAt": "2025-04-22T15:49:09Z",
+          "updatedAt": "2025-05-05T17:00:40Z",
+          "state": "CLOSED",
+          "merged": false,
+          "mergedAt": null,
+          "closedAt": "2025-05-05T17:00:39Z",
+          "isDraft": false,
+          "repository": {
+            "name": "helm-charts",
+            "nameWithOwner": "groundhog2k/helm-charts",
+            "owner": {
+              "login": "groundhog2k"
+            }
+          },
+          "author": {
+            "login": "tim-hanssen"
+          },
+          "comments": {
+            "totalCount": 4
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 2
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 0
+          },
+          "commits": {
+            "totalCount": 1
+          },
+          "additions": 7,
+          "deletions": 1,
+          "changedFiles": 2
+        },
+        {
+          "id": "PR_kwDOFFXU_M58n2mc",
+          "number": 51,
+          "title": "Rebase",
+          "url": "https://github.com/preprio/laravel-rest-sdk/pull/51",
+          "createdAt": "2024-09-25T08:35:54Z",
+          "updatedAt": "2024-09-25T08:36:01Z",
+          "state": "MERGED",
+          "merged": true,
+          "mergedAt": "2024-09-25T08:36:00Z",
+          "closedAt": "2024-09-25T08:36:00Z",
+          "isDraft": false,
+          "repository": {
+            "name": "laravel-rest-sdk",
+            "nameWithOwner": "preprio/laravel-rest-sdk",
+            "owner": {
+              "login": "preprio"
+            }
+          },
+          "author": {
+            "login": "tim-hanssen"
+          },
+          "comments": {
+            "totalCount": 0
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 3
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 0
+          },
+          "commits": {
+            "totalCount": 3
+          },
+          "additions": 2,
+          "deletions": 2,
+          "changedFiles": 1
+        },
+        {
+          "id": "PR_kwDOFFXU_M58n2Cn",
+          "number": 50,
+          "title": "Apply fixes from StyleCI",
+          "url": "https://github.com/preprio/laravel-rest-sdk/pull/50",
+          "createdAt": "2024-09-25T08:34:59Z",
+          "updatedAt": "2024-09-25T08:35:06Z",
+          "state": "MERGED",
+          "merged": true,
+          "mergedAt": "2024-09-25T08:35:03Z",
+          "closedAt": "2024-09-25T08:35:03Z",
+          "isDraft": false,
+          "repository": {
+            "name": "laravel-rest-sdk",
+            "nameWithOwner": "preprio/laravel-rest-sdk",
+            "owner": {
+              "login": "preprio"
+            }
+          },
+          "author": {
+            "login": "tim-hanssen"
+          },
+          "comments": {
+            "totalCount": 0
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 2
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 0
+          },
+          "commits": {
+            "totalCount": 1
+          },
+          "additions": 2,
+          "deletions": 2,
+          "changedFiles": 1
+        },
+        {
+          "id": "PR_kwDOGn8pGc53CfFa",
+          "number": 2573,
+          "title": "NSByt Fix if no message is supplied",
+          "url": "https://github.com/tidbyt/community/pull/2573",
+          "createdAt": "2024-07-31T20:41:38Z",
+          "updatedAt": "2024-08-03T00:15:46Z",
+          "state": "MERGED",
+          "merged": true,
+          "mergedAt": "2024-07-31T20:47:20Z",
+          "closedAt": "2024-07-31T20:47:20Z",
+          "isDraft": false,
+          "repository": {
+            "name": "community",
+            "nameWithOwner": "tidbyt/community",
+            "owner": {
+              "login": "tidbyt"
+            }
+          },
+          "author": {
+            "login": "tim-hanssen"
+          },
+          "comments": {
+            "totalCount": 1
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 2
+          },
+          "reviewRequests": {
+            "totalCount": 1
+          },
+          "reviews": {
+            "totalCount": 0
+          },
+          "commits": {
+            "totalCount": 1
+          },
+          "additions": 3,
+          "deletions": 1,
+          "changedFiles": 1
+        },
+        {
+          "id": "PR_kwDOGn8pGc504Kq-",
+          "number": 2541,
+          "title": "Add support for messages and maintenance",
+          "url": "https://github.com/tidbyt/community/pull/2541",
+          "createdAt": "2024-07-09T19:38:40Z",
+          "updatedAt": "2024-08-01T00:18:11Z",
+          "state": "MERGED",
+          "merged": true,
+          "mergedAt": "2024-07-29T16:28:54Z",
+          "closedAt": "2024-07-29T16:28:54Z",
+          "isDraft": false,
+          "repository": {
+            "name": "community",
+            "nameWithOwner": "tidbyt/community",
+            "owner": {
+              "login": "tidbyt"
+            }
+          },
+          "author": {
+            "login": "tim-hanssen"
+          },
+          "comments": {
+            "totalCount": 2
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 2
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 1
+          },
+          "commits": {
+            "totalCount": 6
+          },
+          "additions": 73,
+          "deletions": 55,
+          "changedFiles": 1
+        },
+        {
+          "id": "PR_kwDOJmFgO85vyxXy",
+          "number": 4,
+          "title": "Apply fixes from StyleCI",
+          "url": "https://github.com/preprio/laravel-complete-starter/pull/4",
+          "createdAt": "2024-05-17T13:32:20Z",
+          "updatedAt": "2024-05-17T13:32:40Z",
+          "state": "MERGED",
+          "merged": true,
+          "mergedAt": "2024-05-17T13:32:37Z",
+          "closedAt": "2024-05-17T13:32:37Z",
+          "isDraft": false,
+          "repository": {
+            "name": "laravel-complete-starter",
+            "nameWithOwner": "preprio/laravel-complete-starter",
+            "owner": {
+              "login": "preprio"
+            }
+          },
+          "author": {
+            "login": "tim-hanssen"
+          },
+          "comments": {
+            "totalCount": 0
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 2
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 0
+          },
+          "commits": {
+            "totalCount": 1
+          },
+          "additions": 5,
+          "deletions": 5,
+          "changedFiles": 3
+        },
+        {
+          "id": "PR_kwDOFFXfW85kt2W2",
+          "number": 14,
+          "title": "Update ReadMe remove package",
+          "url": "https://github.com/preprio/nodejs-sdk/pull/14",
+          "createdAt": "2024-01-22T12:34:04Z",
+          "updatedAt": "2024-01-22T12:41:11Z",
+          "state": "OPEN",
+          "merged": false,
+          "mergedAt": null,
+          "closedAt": null,
+          "isDraft": false,
+          "repository": {
+            "name": "nodejs-sdk",
+            "nameWithOwner": "preprio/nodejs-sdk",
+            "owner": {
+              "login": "preprio"
+            }
+          },
+          "author": {
+            "login": "tim-hanssen"
+          },
+          "comments": {
+            "totalCount": 1
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 1
+          },
+          "reviewRequests": {
+            "totalCount": 1
+          },
+          "reviews": {
+            "totalCount": 0
+          },
+          "commits": {
+            "totalCount": 2
+          },
+          "additions": 42,
+          "deletions": 66,
+          "changedFiles": 4
+        },
+        {
+          "id": "MDExOlB1bGxSZXF1ZXN0NTg0NDczOTM2",
+          "number": 6,
+          "title": "Fix for querying REST API",
+          "url": "https://github.com/preprio/nodejs-sdk/pull/6",
+          "createdAt": "2021-03-04T04:21:45Z",
+          "updatedAt": "2024-01-21T14:49:35Z",
+          "state": "CLOSED",
+          "merged": false,
+          "mergedAt": null,
+          "closedAt": "2021-03-04T14:34:27Z",
+          "isDraft": true,
+          "repository": {
+            "name": "nodejs-sdk",
+            "nameWithOwner": "preprio/nodejs-sdk",
+            "owner": {
+              "login": "preprio"
+            }
+          },
+          "author": {
+            "login": "tim-hanssen"
+          },
+          "comments": {
+            "totalCount": 0
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 1
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 0
+          },
+          "commits": {
+            "totalCount": 2
+          },
+          "additions": 45,
+          "deletions": 4,
+          "changedFiles": 1
+        },
+        {
+          "id": "PR_kwDOGZLmfs5jU3YS",
+          "number": 3,
+          "title": "Apply fixes from StyleCI",
+          "url": "https://github.com/preprio/opsgenie/pull/3",
+          "createdAt": "2024-01-05T16:06:29Z",
+          "updatedAt": "2024-01-05T16:06:41Z",
+          "state": "MERGED",
+          "merged": true,
+          "mergedAt": "2024-01-05T16:06:39Z",
+          "closedAt": "2024-01-05T16:06:39Z",
+          "isDraft": false,
+          "repository": {
+            "name": "opsgenie",
+            "nameWithOwner": "preprio/opsgenie",
+            "owner": {
+              "login": "preprio"
+            }
+          },
+          "author": {
+            "login": "tim-hanssen"
+          },
+          "comments": {
+            "totalCount": 0
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 2
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 0
+          },
+          "commits": {
+            "totalCount": 1
+          },
+          "additions": 6,
+          "deletions": 6,
+          "changedFiles": 1
+        }
+      ]
+    },
+    "issueComments": {
+      "totalCount": 81,
+      "nodes": [
+        {
+          "id": "IC_kwDOE9bIPc6s3b8j",
+          "createdAt": "2025-05-22T07:36:47Z",
+          "updatedAt": "2025-05-22T07:36:47Z",
+          "author": {
+            "login": "tim-hanssen"
+          },
+          "issue": {
+            "number": 186,
+            "title": "Secrets Injector failing to create with error 'serviceaccount \"secrets-injector\" not found'",
+            "repository": {
+              "name": "connect-helm-charts",
+              "nameWithOwner": "1Password/connect-helm-charts"
+            }
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        },
+        {
+          "id": "IC_kwDOEf9zf86pzVyj",
+          "createdAt": "2025-05-03T21:04:17Z",
+          "updatedAt": "2025-05-03T21:04:17Z",
+          "author": {
+            "login": "tim-hanssen"
+          },
+          "issue": {
+            "number": 1389,
+            "title": "MariaDB: Add option to set max emptyDir size",
+            "repository": {
+              "name": "helm-charts",
+              "nameWithOwner": "groundhog2k/helm-charts"
+            }
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        },
+        {
+          "id": "IC_kwDOEf9zf86pYjyC",
+          "createdAt": "2025-04-30T12:16:24Z",
+          "updatedAt": "2025-04-30T12:16:24Z",
+          "author": {
+            "login": "tim-hanssen"
+          },
+          "issue": {
+            "number": 1389,
+            "title": "MariaDB: Add option to set max emptyDir size",
+            "repository": {
+              "name": "helm-charts",
+              "nameWithOwner": "groundhog2k/helm-charts"
+            }
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        },
+        {
+          "id": "IC_kwDOC9C85c6kCgwf",
+          "createdAt": "2025-03-25T18:06:11Z",
+          "updatedAt": "2025-03-25T18:06:11Z",
+          "author": {
+            "login": "tim-hanssen"
+          },
+          "issue": {
+            "number": 163,
+            "title": "Bolt Analytics causing an exception",
+            "repository": {
+              "name": "php-bolt-driver",
+              "nameWithOwner": "stefanak-michal/php-bolt-driver"
+            }
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        },
+        {
+          "id": "IC_kwDOAB1cM86eVhHx",
+          "createdAt": "2025-02-13T12:23:12Z",
+          "updatedAt": "2025-02-13T12:23:12Z",
+          "author": {
+            "login": "tim-hanssen"
+          },
+          "issue": {
+            "number": 13436,
+            "title": "The auto-detection feature for response content format is difficult to use, especially when debugging programs.",
+            "repository": {
+              "name": "postman-app-support",
+              "nameWithOwner": "postmanlabs/postman-app-support"
+            }
+          },
+          "reactions": {
+            "totalCount": 1
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        },
+        {
+          "id": "IC_kwDOFua7Vs6XtsWr",
+          "createdAt": "2024-12-16T11:16:03Z",
+          "updatedAt": "2024-12-16T11:16:03Z",
+          "author": {
+            "login": "tim-hanssen"
+          },
+          "issue": {
+            "number": 5579,
+            "title": "Wrap terminal copied IP can not be displayed, but I have disabled secret redaction",
+            "repository": {
+              "name": "Warp",
+              "nameWithOwner": "warpdotdev/Warp"
+            }
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        },
+        {
+          "id": "IC_kwDOAOaWjc6UNUeu",
+          "createdAt": "2024-11-19T19:05:10Z",
+          "updatedAt": "2024-11-19T19:05:10Z",
+          "author": {
+            "login": "tim-hanssen"
+          },
+          "issue": {
+            "number": 45501,
+            "title": "client-side error in editor panel",
+            "repository": {
+              "name": "grafana",
+              "nameWithOwner": "grafana/grafana"
+            }
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        },
+        {
+          "id": "IC_kwDOExZDHc6PMo5z",
+          "createdAt": "2024-10-09T14:08:15Z",
+          "updatedAt": "2024-10-09T14:08:15Z",
+          "author": {
+            "login": "tim-hanssen"
+          },
+          "issue": {
+            "number": 232,
+            "title": "Crash on property with value \"\\\\\"",
+            "repository": {
+              "name": "neo4j-php-client",
+              "nameWithOwner": "neo4j-php/neo4j-php-client"
+            }
+          },
+          "reactions": {
+            "totalCount": 2
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        },
+        {
+          "id": "IC_kwDOExZDHc6PKavi",
+          "createdAt": "2024-10-09T09:57:14Z",
+          "updatedAt": "2024-10-09T10:02:07Z",
+          "author": {
+            "login": "tim-hanssen"
+          },
+          "issue": {
+            "number": 232,
+            "title": "Crash on property with value \"\\\\\"",
+            "repository": {
+              "name": "neo4j-php-client",
+              "nameWithOwner": "neo4j-php/neo4j-php-client"
+            }
+          },
+          "reactions": {
+            "totalCount": 1
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        },
+        {
+          "id": "IC_kwDOCaEtrs6Lev4_",
+          "createdAt": "2024-09-10T09:05:43Z",
+          "updatedAt": "2024-09-10T09:05:43Z",
+          "author": {
+            "login": "tim-hanssen"
+          },
+          "issue": {
+            "number": 110,
+            "title": "Error 501 - not implemented, when trying to upload to AWS S3 bucket via pre-signed URL",
+            "repository": {
+              "name": "upchunk",
+              "nameWithOwner": "muxinc/upchunk"
+            }
+          },
+          "reactions": {
+            "totalCount": 1
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        }
+      ]
+    },
+    "commitComments": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "gistComments": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "organizations": {
+      "totalCount": 1,
+      "nodes": [
+        null
+      ]
+    },
+    "contributionsCollection": {
+      "totalCommitContributions": 15,
+      "totalIssueContributions": 3,
+      "totalPullRequestContributions": 6,
+      "totalPullRequestReviewContributions": 0,
+      "totalRepositoryContributions": 2,
+      "hasAnyContributions": true,
+      "hasActivityInThePast": true,
+      "hasAnyRestrictedContributions": true,
+      "contributionCalendar": {
+        "totalContributions": 6743,
+        "colors": [
+          "#9be9a8",
+          "#40c463",
+          "#30a14e",
+          "#216e39"
+        ],
+        "months": [
+          {
+            "name": "Jun",
+            "year": 2024,
+            "firstDay": "2024-06-01",
+            "totalWeeks": 3
+          },
+          {
+            "name": "Jul",
+            "year": 2024,
+            "firstDay": "2024-07-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Aug",
+            "year": 2024,
+            "firstDay": "2024-08-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Sep",
+            "year": 2024,
+            "firstDay": "2024-09-01",
+            "totalWeeks": 5
+          },
+          {
+            "name": "Oct",
+            "year": 2024,
+            "firstDay": "2024-10-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Nov",
+            "year": 2024,
+            "firstDay": "2024-11-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Dec",
+            "year": 2024,
+            "firstDay": "2024-12-01",
+            "totalWeeks": 5
+          },
+          {
+            "name": "Jan",
+            "year": 2025,
+            "firstDay": "2025-01-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Feb",
+            "year": 2025,
+            "firstDay": "2025-02-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Mar",
+            "year": 2025,
+            "firstDay": "2025-03-01",
+            "totalWeeks": 5
+          },
+          {
+            "name": "Apr",
+            "year": 2025,
+            "firstDay": "2025-04-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "May",
+            "year": 2025,
+            "firstDay": "2025-05-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Jun",
+            "year": 2025,
+            "firstDay": "2025-06-01",
+            "totalWeeks": 3
+          }
+        ],
+        "weeks": [
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-16",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 18,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-06-17",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 46,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-06-18",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 24,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-06-19",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 9,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-06-20",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 14,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-06-21",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-22",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-23",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 18,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-06-24",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 8,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-06-25",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 18,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-06-26",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 26,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-06-27",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 28,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-06-28",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 6,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-06-29",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-06-30",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 24,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-07-01",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 16,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-07-02",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 27,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-07-03",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 24,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-07-04",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 26,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-07-05",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-06",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-07",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 26,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-07-08",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 39,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-07-09",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 21,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-07-10",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 15,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-07-11",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 37,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-07-12",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-13",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 5,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-07-14",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 53,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-07-15",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 71,
+                "contributionLevel": "FOURTH_QUARTILE",
+                "date": "2024-07-16",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 29,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-07-17",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 5,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-07-18",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 9,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-07-19",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-20",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-21",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 8,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-07-22",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 35,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-07-23",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 30,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-07-24",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-07-25",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-26",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-27",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-28",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 22,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-07-29",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 40,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-07-30",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 47,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-07-31",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 54,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-08-01",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 24,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-08-02",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-03",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 10,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-08-04",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 10,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-08-05",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 47,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-08-06",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 31,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-08-07",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-08-08",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-09",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-10",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-11",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-12",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 18,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-08-13",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 32,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-08-14",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 22,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-08-15",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 69,
+                "contributionLevel": "FOURTH_QUARTILE",
+                "date": "2024-08-16",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-17",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-18",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 14,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-08-19",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 22,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-08-20",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-08-21",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 9,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-08-22",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 50,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-08-23",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-24",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-25",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 20,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-08-26",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 21,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-08-27",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 21,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-08-28",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-08-29",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-08-30",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-31",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 5,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-09-01",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 32,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-09-02",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 11,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-09-03",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 39,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-09-04",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 46,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-09-05",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 16,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-09-06",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-09-07",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-08",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 17,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-09-09",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 73,
+                "contributionLevel": "FOURTH_QUARTILE",
+                "date": "2024-09-10",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 40,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-09-11",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 27,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-09-12",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 22,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-09-13",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-14",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 11,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-09-15",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 37,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-09-16",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-09-17",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 63,
+                "contributionLevel": "FOURTH_QUARTILE",
+                "date": "2024-09-18",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 15,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-09-19",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 15,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-09-20",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-21",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-22",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 20,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-09-23",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 41,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-09-24",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 35,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-09-25",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-26",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 40,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-09-27",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 10,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-09-28",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-29",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 19,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-09-30",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 36,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-10-01",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 54,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-10-02",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 29,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-10-03",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 30,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-10-04",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 5,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-10-05",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-06",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 37,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-10-07",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 30,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-10-08",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 46,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-10-09",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 15,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-10-10",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 52,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-10-11",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 9,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-10-12",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 4,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-10-13",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 17,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-10-14",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 55,
+                "contributionLevel": "FOURTH_QUARTILE",
+                "date": "2024-10-15",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 32,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-10-16",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 18,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-10-17",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 23,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-10-18",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-19",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-20",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 22,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-10-21",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 59,
+                "contributionLevel": "FOURTH_QUARTILE",
+                "date": "2024-10-22",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 31,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-10-23",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 24,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-10-24",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 12,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-10-25",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-10-26",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-27",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 58,
+                "contributionLevel": "FOURTH_QUARTILE",
+                "date": "2024-10-28",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 37,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-10-29",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-10-30",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 29,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-10-31",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 27,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-11-01",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-11-02",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-03",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 5,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-11-04",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 13,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-11-05",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 30,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-11-06",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 31,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-11-07",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 19,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-11-08",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 25,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-11-09",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-10",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 43,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-11-11",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 49,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-11-12",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 32,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-11-13",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 53,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-11-14",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 48,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-11-15",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-16",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-11-17",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 38,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-11-18",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 53,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-11-19",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 43,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-11-20",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 52,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-11-21",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 12,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-11-22",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 6,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-11-23",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-24",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 29,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-11-25",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 42,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-11-26",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 15,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-11-27",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 20,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-11-28",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 29,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-11-29",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-30",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 8,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-01",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 51,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-12-02",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 22,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-12-03",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 26,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-12-04",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 49,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-12-05",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 48,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-12-06",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-07",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-08",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 23,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-12-09",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 15,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-10",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 20,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-12-11",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-12",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 32,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-12-13",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-14",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 6,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-15",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 7,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-16",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 16,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-17",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 24,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-12-18",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-19",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 14,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-20",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-21",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-22",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 39,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2024-12-23",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 20,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-12-24",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-25",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-26",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 12,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-27",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-28",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-29",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 15,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-30",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 9,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-31",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-01",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-02",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 12,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-03",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-04",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-05",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 31,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-01-06",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 27,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-01-07",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 27,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-01-08",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 24,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-01-09",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 18,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-10",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 18,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-11",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 23,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-01-12",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 17,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-13",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 22,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-01-14",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 21,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-01-15",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 10,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-16",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 4,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-17",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 17,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-18",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-19",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 11,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-20",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 12,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-21",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 21,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-01-22",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-23",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 12,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-24",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 15,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-25",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-26",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 10,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-27",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 11,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-28",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 17,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-29",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 21,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-01-30",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 66,
+                "contributionLevel": "FOURTH_QUARTILE",
+                "date": "2025-01-31",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-01",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-02-02",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 43,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2025-02-03",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 10,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-02-04",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 17,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-02-05",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-02-06",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 24,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-02-07",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-08",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 6,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-02-09",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 39,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2025-02-10",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 13,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-02-11",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 27,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-02-12",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 56,
+                "contributionLevel": "FOURTH_QUARTILE",
+                "date": "2025-02-13",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 29,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-02-14",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-15",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-16",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 34,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-02-17",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 16,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-02-18",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 31,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-02-19",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 30,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-02-20",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 7,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-02-21",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-22",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-23",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 24,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-02-24",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-25",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-26",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-27",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 5,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-02-28",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-01",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-02",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 11,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-03-03",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 35,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-03-04",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 23,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-03-05",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 31,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-03-06",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 36,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-03-07",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-08",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-03-09",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 11,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-03-10",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 52,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2025-03-11",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 44,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2025-03-12",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 18,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-03-13",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-03-14",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 6,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-03-15",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-16",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 27,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-03-17",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 30,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-03-18",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 27,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-03-19",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 18,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-03-20",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 29,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-03-21",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-22",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-23",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 36,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-03-24",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 25,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-03-25",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 27,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-03-26",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 129,
+                "contributionLevel": "FOURTH_QUARTILE",
+                "date": "2025-03-27",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 47,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2025-03-28",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-29",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-03-30",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 70,
+                "contributionLevel": "FOURTH_QUARTILE",
+                "date": "2025-03-31",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 45,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2025-04-01",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 37,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2025-04-02",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 15,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-04-03",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 42,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2025-04-04",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 32,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-04-05",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 11,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-04-06",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 23,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-04-07",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 60,
+                "contributionLevel": "FOURTH_QUARTILE",
+                "date": "2025-04-08",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 73,
+                "contributionLevel": "FOURTH_QUARTILE",
+                "date": "2025-04-09",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 48,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2025-04-10",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 30,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-04-11",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-12",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-13",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-14",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 10,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-04-15",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 5,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-04-16",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 8,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-04-17",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-04-18",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-19",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 5,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-04-20",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-21",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 24,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-04-22",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 20,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-04-23",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-04-24",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-04-25",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-26",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-27",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 5,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-04-28",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-04-29",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 56,
+                "contributionLevel": "FOURTH_QUARTILE",
+                "date": "2025-04-30",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 22,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-05-01",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-05-02",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-03",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-04",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-05-05",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 34,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-05-06",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 26,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-05-07",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 20,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-05-08",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 29,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-05-09",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-05-10",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-05-11",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 22,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-05-12",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 23,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-05-13",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 4,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-05-14",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 16,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-05-15",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 5,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-05-16",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-17",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-18",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 8,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-05-19",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 6,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-05-20",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 26,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-05-21",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 29,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-05-22",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 20,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-05-23",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 14,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-05-24",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 11,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-05-25",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 18,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-05-26",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 40,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2025-05-27",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 33,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-05-28",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-29",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 6,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-05-30",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-31",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-01",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 9,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-06-02",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 19,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-06-03",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 10,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-06-04",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 18,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-06-05",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 21,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-06-06",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-06-07",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-08",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-09",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-06-10",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 8,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-06-11",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 45,
+                "contributionLevel": "THIRD_QUARTILE",
+                "date": "2025-06-12",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 99,
+                "contributionLevel": "FOURTH_QUARTILE",
+                "date": "2025-06-13",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-14",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-15",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 5,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-06-16",
+                "weekday": 1
+              }
+            ]
+          }
+        ]
+      },
+      "commitContributionsByRepository": [
+        {
+          "repository": {
+            "name": ".github",
+            "nameWithOwner": "preprio/.github",
+            "owner": {
+              "login": "preprio"
+            },
+            "url": "https://github.com/preprio/.github",
+            "primaryLanguage": null
+          },
+          "contributions": {
+            "totalCount": 4,
+            "nodes": [
+              {
+                "occurredAt": "2025-06-04T07:00:00Z",
+                "commitCount": 1
+              },
+              {
+                "occurredAt": "2024-10-29T07:00:00Z",
+                "commitCount": 3
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "community",
+            "nameWithOwner": "tidbyt/community",
+            "owner": {
+              "login": "tidbyt"
+            },
+            "url": "https://github.com/tidbyt/community",
+            "primaryLanguage": {
+              "name": "Starlark",
+              "color": "#76d275"
+            }
+          },
+          "contributions": {
+            "totalCount": 3,
+            "nodes": [
+              {
+                "occurredAt": "2025-05-12T07:00:00Z",
+                "commitCount": 1
+              },
+              {
+                "occurredAt": "2024-07-31T07:00:00Z",
+                "commitCount": 1
+              },
+              {
+                "occurredAt": "2024-07-29T07:00:00Z",
+                "commitCount": 1
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "n8n-nodes-prepr",
+            "nameWithOwner": "preprio/n8n-nodes-prepr",
+            "owner": {
+              "login": "preprio"
+            },
+            "url": "https://github.com/preprio/n8n-nodes-prepr",
+            "primaryLanguage": {
+              "name": "TypeScript",
+              "color": "#3178c6"
+            }
+          },
+          "contributions": {
+            "totalCount": 2,
+            "nodes": [
+              {
+                "occurredAt": "2025-06-05T07:00:00Z",
+                "commitCount": 1
+              },
+              {
+                "occurredAt": "2025-06-04T07:00:00Z",
+                "commitCount": 1
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "prepr-nextjs",
+            "nameWithOwner": "preprio/prepr-nextjs",
+            "owner": {
+              "login": "preprio"
+            },
+            "url": "https://github.com/preprio/prepr-nextjs",
+            "primaryLanguage": {
+              "name": "TypeScript",
+              "color": "#3178c6"
+            }
+          },
+          "contributions": {
+            "totalCount": 2,
+            "nodes": [
+              {
+                "occurredAt": "2025-03-31T07:00:00Z",
+                "commitCount": 1
+              },
+              {
+                "occurredAt": "2024-08-22T07:00:00Z",
+                "commitCount": 1
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "laravel-graphql-sdk",
+            "nameWithOwner": "preprio/laravel-graphql-sdk",
+            "owner": {
+              "login": "preprio"
+            },
+            "url": "https://github.com/preprio/laravel-graphql-sdk",
+            "primaryLanguage": {
+              "name": "PHP",
+              "color": "#4F5D95"
+            }
+          },
+          "contributions": {
+            "totalCount": 1,
+            "nodes": [
+              {
+                "occurredAt": "2025-06-07T07:00:00Z",
+                "commitCount": 1
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "helm-charts",
+            "nameWithOwner": "groundhog2k/helm-charts",
+            "owner": {
+              "login": "groundhog2k"
+            },
+            "url": "https://github.com/groundhog2k/helm-charts",
+            "primaryLanguage": {
+              "name": "Smarty",
+              "color": "#f0c040"
+            }
+          },
+          "contributions": {
+            "totalCount": 1,
+            "nodes": [
+              {
+                "occurredAt": "2025-05-05T07:00:00Z",
+                "commitCount": 1
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "nodejs-sdk",
+            "nameWithOwner": "preprio/nodejs-sdk",
+            "owner": {
+              "login": "preprio"
+            },
+            "url": "https://github.com/preprio/nodejs-sdk",
+            "primaryLanguage": {
+              "name": "JavaScript",
+              "color": "#f1e05a"
+            }
+          },
+          "contributions": {
+            "totalCount": 1,
+            "nodes": [
+              {
+                "occurredAt": "2024-09-25T07:00:00Z",
+                "commitCount": 1
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "laravel-rest-sdk",
+            "nameWithOwner": "preprio/laravel-rest-sdk",
+            "owner": {
+              "login": "preprio"
+            },
+            "url": "https://github.com/preprio/laravel-rest-sdk",
+            "primaryLanguage": {
+              "name": "PHP",
+              "color": "#4F5D95"
+            }
+          },
+          "contributions": {
+            "totalCount": 1,
+            "nodes": [
+              {
+                "occurredAt": "2024-09-25T07:00:00Z",
+                "commitCount": 1
+              }
+            ]
+          }
+        }
+      ],
+      "issueContributionsByRepository": [
+        {
+          "repository": {
+            "name": "mux-php",
+            "nameWithOwner": "muxinc/mux-php",
+            "owner": {
+              "login": "muxinc"
+            }
+          },
+          "contributions": {
+            "totalCount": 1,
+            "nodes": [
+              {
+                "occurredAt": "2025-04-30T12:37:56Z"
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "php-bolt-driver",
+            "nameWithOwner": "stefanak-michal/php-bolt-driver",
+            "owner": {
+              "login": "stefanak-michal"
+            }
+          },
+          "contributions": {
+            "totalCount": 1,
+            "nodes": [
+              {
+                "occurredAt": "2025-03-25T14:42:37Z"
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "neo4j-php-client",
+            "nameWithOwner": "neo4j-php/neo4j-php-client",
+            "owner": {
+              "login": "neo4j-php"
+            }
+          },
+          "contributions": {
+            "totalCount": 1,
+            "nodes": [
+              {
+                "occurredAt": "2024-08-02T12:33:59Z"
+              }
+            ]
+          }
+        }
+      ],
+      "pullRequestContributionsByRepository": [
+        {
+          "repository": {
+            "name": "community",
+            "nameWithOwner": "tidbyt/community",
+            "owner": {
+              "login": "tidbyt"
+            }
+          },
+          "contributions": {
+            "totalCount": 3,
+            "nodes": [
+              {
+                "occurredAt": "2025-05-05T12:42:45Z"
+              },
+              {
+                "occurredAt": "2024-07-31T20:41:38Z"
+              },
+              {
+                "occurredAt": "2024-07-09T19:38:40Z"
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "laravel-rest-sdk",
+            "nameWithOwner": "preprio/laravel-rest-sdk",
+            "owner": {
+              "login": "preprio"
+            }
+          },
+          "contributions": {
+            "totalCount": 2,
+            "nodes": [
+              {
+                "occurredAt": "2024-09-25T08:35:54Z"
+              },
+              {
+                "occurredAt": "2024-09-25T08:34:58Z"
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "helm-charts",
+            "nameWithOwner": "groundhog2k/helm-charts",
+            "owner": {
+              "login": "groundhog2k"
+            }
+          },
+          "contributions": {
+            "totalCount": 1,
+            "nodes": [
+              {
+                "occurredAt": "2025-04-22T15:49:09Z"
+              }
+            ]
+          }
+        }
+      ],
+      "pullRequestReviewContributionsByRepository": []
+    },
+    "recentCommits": {
+      "nodes": [
+        {
+          "name": "tim-hanssen",
+          "nameWithOwner": "tim-hanssen/tim-hanssen",
+          "url": "https://github.com/tim-hanssen/tim-hanssen",
+          "primaryLanguage": null,
+          "defaultBranchRef": {
+            "target": {
+              "history": {
+                "nodes": [
+                  {
+                    "messageHeadline": "Update README.md",
+                    "message": "Update README.md",
+                    "committedDate": "2021-10-09T14:16:48Z",
+                    "authoredDate": "2021-10-09T14:16:48Z",
+                    "url": "https://github.com/tim-hanssen/tim-hanssen/commit/2d9e2cd947b0288eff8e89336fe8752fe40f7048",
+                    "additions": 1,
+                    "deletions": 1,
+                    "changedFiles": 1,
+                    "signature": {
+                      "isValid": true,
+                      "state": "VALID"
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Update README.md",
+                    "message": "Update README.md",
+                    "committedDate": "2021-03-20T21:50:02Z",
+                    "authoredDate": "2021-03-20T21:50:02Z",
+                    "url": "https://github.com/tim-hanssen/tim-hanssen/commit/f6b963d1164c462ddb4b9c80484d141db6494564",
+                    "additions": 2,
+                    "deletions": 2,
+                    "changedFiles": 1,
+                    "signature": {
+                      "isValid": true,
+                      "state": "VALID"
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Update README.md",
+                    "message": "Update README.md",
+                    "committedDate": "2021-03-08T11:00:14Z",
+                    "authoredDate": "2021-03-08T11:00:14Z",
+                    "url": "https://github.com/tim-hanssen/tim-hanssen/commit/f80891f73073b1852826c6b196bcb78b8f80133f",
+                    "additions": 1,
+                    "deletions": 1,
+                    "changedFiles": 1,
+                    "signature": {
+                      "isValid": true,
+                      "state": "VALID"
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Update README.md",
+                    "message": "Update README.md",
+                    "committedDate": "2021-03-04T16:24:29Z",
+                    "authoredDate": "2021-03-04T16:24:29Z",
+                    "url": "https://github.com/tim-hanssen/tim-hanssen/commit/6d453c6926a1c0576c7f511c0c11f0c1662bdc03",
+                    "additions": 2,
+                    "deletions": 2,
+                    "changedFiles": 1,
+                    "signature": {
+                      "isValid": true,
+                      "state": "VALID"
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Update README.md",
+                    "message": "Update README.md",
+                    "committedDate": "2020-10-07T16:21:49Z",
+                    "authoredDate": "2020-10-07T16:21:49Z",
+                    "url": "https://github.com/tim-hanssen/tim-hanssen/commit/c90ac69db8bd330579e5f5dea4aa92711f45e305",
+                    "additions": 1,
+                    "deletions": 1,
+                    "changedFiles": 1,
+                    "signature": {
+                      "isValid": true,
+                      "state": "VALID"
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Update README.md",
+                    "message": "Update README.md",
+                    "committedDate": "2020-10-07T16:21:26Z",
+                    "authoredDate": "2020-10-07T16:21:26Z",
+                    "url": "https://github.com/tim-hanssen/tim-hanssen/commit/96938c89d35ebdf525b1b7b726c1e513845f9eab",
+                    "additions": 1,
+                    "deletions": 1,
+                    "changedFiles": 1,
+                    "signature": {
+                      "isValid": true,
+                      "state": "VALID"
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Update README.md",
+                    "message": "Update README.md",
+                    "committedDate": "2020-10-07T16:16:52Z",
+                    "authoredDate": "2020-10-07T16:16:52Z",
+                    "url": "https://github.com/tim-hanssen/tim-hanssen/commit/863868e6d8301c6aa71ca4fc79967c600ebcb10e",
+                    "additions": 6,
+                    "deletions": 15,
+                    "changedFiles": 1,
+                    "signature": {
+                      "isValid": true,
+                      "state": "VALID"
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Initial commit",
+                    "message": "Initial commit",
+                    "committedDate": "2020-10-07T16:15:20Z",
+                    "authoredDate": "2020-10-07T16:15:20Z",
+                    "url": "https://github.com/tim-hanssen/tim-hanssen/commit/184a6b671c8e538cd289f21b2abf1abddc24c9c3",
+                    "additions": 16,
+                    "deletions": 0,
+                    "changedFiles": 1,
+                    "signature": {
+                      "isValid": true,
+                      "state": "VALID"
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sponsors": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "sponsoring": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "sponsorshipsAsSponsor": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "sponsorshipsAsMaintainer": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "totalCommitComments": {
+      "totalCount": 0
+    },
+    "totalGistComments": {
+      "totalCount": 0
+    },
+    "totalIssueComments": {
+      "totalCount": 81
+    },
+    "totalDiscussionComments": {
+      "totalCount": 1
+    },
+    "pinnedItems": {
+      "totalCount": 5,
+      "nodes": [
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkzNDExNzIwNTk=",
+          "name": "nodejs-sdk",
+          "nameWithOwner": "preprio/nodejs-sdk",
+          "description": "Supported Node.js SDK.",
+          "url": "https://github.com/preprio/nodejs-sdk",
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "stargazerCount": 1,
+          "forkCount": 2
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkzMjEzNjU3ODk=",
+          "name": "nuxtjs-sdk",
+          "nameWithOwner": "preprio/nuxtjs-sdk",
+          "description": "Supported Nuxt.js SDK.",
+          "url": "https://github.com/preprio/nuxtjs-sdk",
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "stargazerCount": 0,
+          "forkCount": 0
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkzMjM2Njk3Mjk=",
+          "name": "vuejs-sdk",
+          "nameWithOwner": "preprio/vuejs-sdk",
+          "description": "Supported Vue.js SDK.",
+          "url": "https://github.com/preprio/vuejs-sdk",
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "stargazerCount": 0,
+          "forkCount": 1
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkzMzc3NTI0OTU=",
+          "name": "php-rest-sdk",
+          "nameWithOwner": "preprio/php-rest-sdk",
+          "description": "This PHP package is a provider for the Prepr REST API.",
+          "url": "https://github.com/preprio/php-rest-sdk",
+          "primaryLanguage": {
+            "name": "PHP",
+            "color": "#4F5D95"
+          },
+          "stargazerCount": 0,
+          "forkCount": 0
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkzNDQ2MDcyMjE=",
+          "name": "next.js-blog-example",
+          "nameWithOwner": "preprio/next.js-blog-example",
+          "description": "This example showcases Next.js's Static Generation feature using Prepr.",
+          "url": "https://github.com/preprio/next.js-blog-example",
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "stargazerCount": 5,
+          "forkCount": 1
+        }
+      ]
+    },
+    "publicKeys": {
+      "totalCount": 0,
+      "nodes": []
+    }
+  },
+  "repo_features": [
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkzMDIwOTIyNzc=",
+      "name": "tim-hanssen",
+      "nameWithOwner": "tim-hanssen/tim-hanssen",
+      "description": null,
+      "url": "https://github.com/tim-hanssen/tim-hanssen",
+      "createdAt": "2020-10-07T16:15:18Z",
+      "updatedAt": "2021-10-09T14:16:51Z",
+      "pushedAt": "2021-10-09T14:16:48Z",
+      "isPrivate": false,
+      "isFork": false,
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "isArchived": false,
+      "isDisabled": false,
+      "isEmpty": false,
+      "isMirror": false,
+      "isTemplate": false,
+      "hasIssuesEnabled": true,
+      "hasProjectsEnabled": true,
+      "hasWikiEnabled": true,
+      "hasDiscussionsEnabled": false,
+      "visibility": "PUBLIC",
+      "primaryLanguage": null,
+      "languages": {
+        "totalCount": 0,
+        "totalSize": 0,
+        "edges": []
+      },
+      "repositoryTopics": {
+        "nodes": []
+      },
+      "watchers": {
+        "totalCount": 1
+      },
+      "releases": {
+        "totalCount": 0
+      },
+      "deployments": {
+        "totalCount": 0
+      },
+      "vulnerabilityAlerts": {
+        "totalCount": 0
+      },
+      "fundingLinks": [],
+      "_popularity_score": 1,
+      "recency_months": 48.166666666666664,
+      "recency_boost": 0.02033898305084746,
+      "owner_boost": 1,
+      "desc_len_norm": 0.0,
+      "popularity_extra": 1,
+      "stars": 0,
+      "forks": 0,
+      "score": 0.2530508474576271
+    }
+  ],
+  "user_features": {
+    "collaboration_index": 0.375,
+    "work_rhythm_cv": 0.5,
+    "focus_hhi": 0,
+    "stability_score": 0.8,
+    "communication_rate": 9.0,
+    "lang_shares": {},
+    "total_commits": 15,
+    "total_prs": 6,
+    "total_reviews": 0,
+    "total_issues": 3,
+    "total_issue_comments": 81
+  },
+  "labels": {}
+}

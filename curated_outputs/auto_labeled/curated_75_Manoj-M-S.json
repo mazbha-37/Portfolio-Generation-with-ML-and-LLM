@@ -1,0 +1,5872 @@
+{
+  "user_data": {
+    "login": "Manoj-M-S",
+    "name": "Manoj M S",
+    "email": "",
+    "bio": "\r\n",
+    "company": "QED 42",
+    "location": "Bangalore",
+    "websiteUrl": null,
+    "twitterUsername": "ManojMakarasu",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/59591622?u=225b5e52ad5989534420b4a49a05bf919851c5e6&v=4",
+    "url": "https://github.com/Manoj-M-S",
+    "createdAt": "2020-01-07T03:34:59Z",
+    "updatedAt": "2025-06-08T10:39:58Z",
+    "followers": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "following": {
+      "totalCount": 1,
+      "nodes": [
+        {
+          "login": "kunal-kushwaha",
+          "name": "Kunal Kushwaha",
+          "email": "",
+          "bio": "Passionate about cloud, AI, open source & education. Field CTO at @civo. Founder of @WeMakeDevs",
+          "company": "Civo",
+          "location": "London, UK",
+          "websiteUrl": "https://www.techwithkunal.com",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/42698533?u=ff495fe438361b19649efdfc4a2fa15bbffc0b75&v=4",
+          "url": "https://github.com/kunal-kushwaha",
+          "createdAt": "2018-08-25T15:01:59Z",
+          "updatedAt": "2025-06-11T11:53:03Z",
+          "followers": {
+            "totalCount": 33488
+          },
+          "following": {
+            "totalCount": 1
+          }
+        }
+      ]
+    },
+    "pronouns": null,
+    "socialAccounts": {
+      "totalCount": 1,
+      "nodes": [
+        {
+          "displayName": "@ManojMakarasu",
+          "provider": "TWITTER",
+          "url": "https://twitter.com/ManojMakarasu"
+        }
+      ]
+    },
+    "status": null,
+    "databaseId": 59591622,
+    "resourcePath": "/Manoj-M-S",
+    "anyPinnableItems": true,
+    "repositories": {
+      "totalCount": 33,
+      "nodes": [
+        {
+          "id": "R_kgDONxJpTw",
+          "name": "chatbot-simple-script",
+          "nameWithOwner": "Manoj-M-S/chatbot-simple-script",
+          "description": null,
+          "url": "https://github.com/Manoj-M-S/chatbot-simple-script",
+          "createdAt": "2025-01-29T06:09:37Z",
+          "updatedAt": "2025-06-03T07:58:14Z",
+          "pushedAt": "2025-06-03T08:12:15Z",
+          "isPrivate": false,
+          "isFork": false,
+          "stargazerCount": 0,
+          "forkCount": 1,
+          "isArchived": false,
+          "isDisabled": false,
+          "isEmpty": false,
+          "isMirror": false,
+          "isTemplate": false,
+          "hasIssuesEnabled": true,
+          "hasProjectsEnabled": true,
+          "hasWikiEnabled": true,
+          "hasDiscussionsEnabled": false,
+          "visibility": "PUBLIC",
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "languages": {
+            "totalCount": 3,
+            "totalSize": 12650,
+            "edges": [
+              {
+                "size": 3986,
+                "node": {
+                  "name": "CSS",
+                  "color": "#663399"
+                }
+              },
+              {
+                "size": 7596,
+                "node": {
+                  "name": "JavaScript",
+                  "color": "#f1e05a"
+                }
+              },
+              {
+                "size": 1068,
+                "node": {
+                  "name": "HTML",
+                  "color": "#e34c26"
+                }
+              }
+            ]
+          },
+          "repositoryTopics": {
+            "nodes": []
+          },
+          "watchers": {
+            "totalCount": 1
+          },
+          "releases": {
+            "totalCount": 1
+          },
+          "deployments": {
+            "totalCount": 0
+          },
+          "vulnerabilityAlerts": {
+            "totalCount": 0
+          },
+          "fundingLinks": [],
+          "_popularity_score": 3
+        },
+        {
+          "id": "R_kgDOOcw6uA",
+          "name": "Calm-clone-site",
+          "nameWithOwner": "Manoj-M-S/Calm-clone-site",
+          "description": "Calm Clone",
+          "url": "https://github.com/Manoj-M-S/Calm-clone-site",
+          "createdAt": "2025-04-20T17:55:27Z",
+          "updatedAt": "2025-04-20T18:14:24Z",
+          "pushedAt": "2025-04-20T18:14:21Z",
+          "isPrivate": false,
+          "isFork": false,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "isArchived": false,
+          "isDisabled": false,
+          "isEmpty": false,
+          "isMirror": false,
+          "isTemplate": false,
+          "hasIssuesEnabled": true,
+          "hasProjectsEnabled": true,
+          "hasWikiEnabled": true,
+          "hasDiscussionsEnabled": false,
+          "visibility": "PUBLIC",
+          "primaryLanguage": {
+            "name": "HTML",
+            "color": "#e34c26"
+          },
+          "languages": {
+            "totalCount": 1,
+            "totalSize": 69503,
+            "edges": [
+              {
+                "size": 69503,
+                "node": {
+                  "name": "HTML",
+                  "color": "#e34c26"
+                }
+              }
+            ]
+          },
+          "repositoryTopics": {
+            "nodes": []
+          },
+          "watchers": {
+            "totalCount": 1
+          },
+          "releases": {
+            "totalCount": 0
+          },
+          "deployments": {
+            "totalCount": 6
+          },
+          "vulnerabilityAlerts": {
+            "totalCount": 0
+          },
+          "fundingLinks": [],
+          "_popularity_score": 1
+        },
+        {
+          "id": "R_kgDOOcNt9Q",
+          "name": "Clone-Site",
+          "nameWithOwner": "Manoj-M-S/Clone-Site",
+          "description": "Clone-Site",
+          "url": "https://github.com/Manoj-M-S/Clone-Site",
+          "createdAt": "2025-04-19T12:06:10Z",
+          "updatedAt": "2025-04-19T13:10:53Z",
+          "pushedAt": "2025-04-19T13:09:54Z",
+          "isPrivate": false,
+          "isFork": false,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "isArchived": false,
+          "isDisabled": false,
+          "isEmpty": false,
+          "isMirror": false,
+          "isTemplate": false,
+          "hasIssuesEnabled": true,
+          "hasProjectsEnabled": true,
+          "hasWikiEnabled": true,
+          "hasDiscussionsEnabled": false,
+          "visibility": "PUBLIC",
+          "primaryLanguage": {
+            "name": "HTML",
+            "color": "#e34c26"
+          },
+          "languages": {
+            "totalCount": 1,
+            "totalSize": 256876,
+            "edges": [
+              {
+                "size": 256876,
+                "node": {
+                  "name": "HTML",
+                  "color": "#e34c26"
+                }
+              }
+            ]
+          },
+          "repositoryTopics": {
+            "nodes": []
+          },
+          "watchers": {
+            "totalCount": 1
+          },
+          "releases": {
+            "totalCount": 0
+          },
+          "deployments": {
+            "totalCount": 1
+          },
+          "vulnerabilityAlerts": {
+            "totalCount": 0
+          },
+          "fundingLinks": [],
+          "_popularity_score": 1
+        },
+        {
+          "id": "R_kgDOOV8d5g",
+          "name": "Pokemon",
+          "nameWithOwner": "Manoj-M-S/Pokemon",
+          "description": "Pokemon",
+          "url": "https://github.com/Manoj-M-S/Pokemon",
+          "createdAt": "2025-04-08T09:49:15Z",
+          "updatedAt": "2025-04-08T09:50:40Z",
+          "pushedAt": "2025-04-08T09:50:37Z",
+          "isPrivate": false,
+          "isFork": false,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "isArchived": false,
+          "isDisabled": false,
+          "isEmpty": false,
+          "isMirror": false,
+          "isTemplate": false,
+          "hasIssuesEnabled": true,
+          "hasProjectsEnabled": true,
+          "hasWikiEnabled": true,
+          "hasDiscussionsEnabled": false,
+          "visibility": "PUBLIC",
+          "primaryLanguage": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          },
+          "languages": {
+            "totalCount": 3,
+            "totalSize": 14370,
+            "edges": [
+              {
+                "size": 737,
+                "node": {
+                  "name": "JavaScript",
+                  "color": "#f1e05a"
+                }
+              },
+              {
+                "size": 9465,
+                "node": {
+                  "name": "TypeScript",
+                  "color": "#3178c6"
+                }
+              },
+              {
+                "size": 4168,
+                "node": {
+                  "name": "CSS",
+                  "color": "#663399"
+                }
+              }
+            ]
+          },
+          "repositoryTopics": {
+            "nodes": []
+          },
+          "watchers": {
+            "totalCount": 1
+          },
+          "releases": {
+            "totalCount": 0
+          },
+          "deployments": {
+            "totalCount": 0
+          },
+          "vulnerabilityAlerts": {
+            "totalCount": 0
+          },
+          "fundingLinks": [],
+          "_popularity_score": 1
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnk0MDc4NjA0OTQ=",
+          "name": "Art-Website",
+          "nameWithOwner": "Manoj-M-S/Art-Website",
+          "description": "This is a Ecommerce website to sell arts like paintings. ",
+          "url": "https://github.com/Manoj-M-S/Art-Website",
+          "createdAt": "2021-09-18T12:56:36Z",
+          "updatedAt": "2025-03-18T08:37:38Z",
+          "pushedAt": "2021-09-18T12:58:21Z",
+          "isPrivate": false,
+          "isFork": false,
+          "stargazerCount": 1,
+          "forkCount": 0,
+          "isArchived": false,
+          "isDisabled": false,
+          "isEmpty": false,
+          "isMirror": false,
+          "isTemplate": false,
+          "hasIssuesEnabled": true,
+          "hasProjectsEnabled": true,
+          "hasWikiEnabled": true,
+          "hasDiscussionsEnabled": false,
+          "visibility": "PUBLIC",
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "languages": {
+            "totalCount": 3,
+            "totalSize": 94636,
+            "edges": [
+              {
+                "size": 3164,
+                "node": {
+                  "name": "HTML",
+                  "color": "#e34c26"
+                }
+              },
+              {
+                "size": 89942,
+                "node": {
+                  "name": "JavaScript",
+                  "color": "#f1e05a"
+                }
+              },
+              {
+                "size": 1530,
+                "node": {
+                  "name": "CSS",
+                  "color": "#663399"
+                }
+              }
+            ]
+          },
+          "repositoryTopics": {
+            "nodes": []
+          },
+          "watchers": {
+            "totalCount": 1
+          },
+          "releases": {
+            "totalCount": 0
+          },
+          "deployments": {
+            "totalCount": 0
+          },
+          "vulnerabilityAlerts": {
+            "totalCount": 0
+          },
+          "fundingLinks": [],
+          "_popularity_score": 2
+        },
+        {
+          "id": "R_kgDON7dLpw",
+          "name": "Search-SDK",
+          "nameWithOwner": "Manoj-M-S/Search-SDK",
+          "description": null,
+          "url": "https://github.com/Manoj-M-S/Search-SDK",
+          "createdAt": "2025-02-18T11:05:21Z",
+          "updatedAt": "2025-03-04T04:39:45Z",
+          "pushedAt": "2025-04-14T07:54:37Z",
+          "isPrivate": false,
+          "isFork": false,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "isArchived": false,
+          "isDisabled": false,
+          "isEmpty": false,
+          "isMirror": false,
+          "isTemplate": false,
+          "hasIssuesEnabled": true,
+          "hasProjectsEnabled": true,
+          "hasWikiEnabled": true,
+          "hasDiscussionsEnabled": false,
+          "visibility": "PUBLIC",
+          "primaryLanguage": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          },
+          "languages": {
+            "totalCount": 3,
+            "totalSize": 31706,
+            "edges": [
+              {
+                "size": 23617,
+                "node": {
+                  "name": "TypeScript",
+                  "color": "#3178c6"
+                }
+              },
+              {
+                "size": 7127,
+                "node": {
+                  "name": "CSS",
+                  "color": "#663399"
+                }
+              },
+              {
+                "size": 962,
+                "node": {
+                  "name": "JavaScript",
+                  "color": "#f1e05a"
+                }
+              }
+            ]
+          },
+          "repositoryTopics": {
+            "nodes": []
+          },
+          "watchers": {
+            "totalCount": 1
+          },
+          "releases": {
+            "totalCount": 0
+          },
+          "deployments": {
+            "totalCount": 0
+          },
+          "vulnerabilityAlerts": {
+            "totalCount": 0
+          },
+          "fundingLinks": [],
+          "_popularity_score": 1
+        },
+        {
+          "id": "R_kgDON1sHsg",
+          "name": "Embedded-Search-POC",
+          "nameWithOwner": "Manoj-M-S/Embedded-Search-POC",
+          "description": "Embedded Search",
+          "url": "https://github.com/Manoj-M-S/Embedded-Search-POC",
+          "createdAt": "2025-02-07T05:15:50Z",
+          "updatedAt": "2025-02-07T05:16:56Z",
+          "pushedAt": "2025-02-07T05:16:53Z",
+          "isPrivate": false,
+          "isFork": false,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "isArchived": false,
+          "isDisabled": false,
+          "isEmpty": false,
+          "isMirror": false,
+          "isTemplate": false,
+          "hasIssuesEnabled": true,
+          "hasProjectsEnabled": true,
+          "hasWikiEnabled": true,
+          "hasDiscussionsEnabled": false,
+          "visibility": "PUBLIC",
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "languages": {
+            "totalCount": 3,
+            "totalSize": 8557,
+            "edges": [
+              {
+                "size": 955,
+                "node": {
+                  "name": "HTML",
+                  "color": "#e34c26"
+                }
+              },
+              {
+                "size": 2198,
+                "node": {
+                  "name": "CSS",
+                  "color": "#663399"
+                }
+              },
+              {
+                "size": 5404,
+                "node": {
+                  "name": "JavaScript",
+                  "color": "#f1e05a"
+                }
+              }
+            ]
+          },
+          "repositoryTopics": {
+            "nodes": []
+          },
+          "watchers": {
+            "totalCount": 1
+          },
+          "releases": {
+            "totalCount": 0
+          },
+          "deployments": {
+            "totalCount": 0
+          },
+          "vulnerabilityAlerts": {
+            "totalCount": 0
+          },
+          "fundingLinks": [],
+          "_popularity_score": 1
+        },
+        {
+          "id": "R_kgDONxI8UA",
+          "name": "SDK-POC",
+          "nameWithOwner": "Manoj-M-S/SDK-POC",
+          "description": null,
+          "url": "https://github.com/Manoj-M-S/SDK-POC",
+          "createdAt": "2025-01-29T05:33:08Z",
+          "updatedAt": "2025-01-29T06:03:12Z",
+          "pushedAt": "2025-01-29T06:03:08Z",
+          "isPrivate": false,
+          "isFork": false,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "isArchived": false,
+          "isDisabled": false,
+          "isEmpty": false,
+          "isMirror": false,
+          "isTemplate": false,
+          "hasIssuesEnabled": true,
+          "hasProjectsEnabled": true,
+          "hasWikiEnabled": true,
+          "hasDiscussionsEnabled": false,
+          "visibility": "PUBLIC",
+          "primaryLanguage": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          },
+          "languages": {
+            "totalCount": 2,
+            "totalSize": 6198,
+            "edges": [
+              {
+                "size": 5541,
+                "node": {
+                  "name": "TypeScript",
+                  "color": "#3178c6"
+                }
+              },
+              {
+                "size": 657,
+                "node": {
+                  "name": "JavaScript",
+                  "color": "#f1e05a"
+                }
+              }
+            ]
+          },
+          "repositoryTopics": {
+            "nodes": []
+          },
+          "watchers": {
+            "totalCount": 1
+          },
+          "releases": {
+            "totalCount": 0
+          },
+          "deployments": {
+            "totalCount": 0
+          },
+          "vulnerabilityAlerts": {
+            "totalCount": 0
+          },
+          "fundingLinks": [],
+          "_popularity_score": 1
+        },
+        {
+          "id": "R_kgDOJkJ8tw",
+          "name": "spacekit-project",
+          "nameWithOwner": "Manoj-M-S/spacekit-project",
+          "description": null,
+          "url": "https://github.com/Manoj-M-S/spacekit-project",
+          "createdAt": "2023-05-17T11:36:21Z",
+          "updatedAt": "2023-05-17T11:36:21Z",
+          "pushedAt": "2023-05-17T08:10:58Z",
+          "isPrivate": false,
+          "isFork": false,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "isArchived": false,
+          "isDisabled": false,
+          "isEmpty": false,
+          "isMirror": false,
+          "isTemplate": false,
+          "hasIssuesEnabled": false,
+          "hasProjectsEnabled": true,
+          "hasWikiEnabled": true,
+          "hasDiscussionsEnabled": false,
+          "visibility": "PUBLIC",
+          "primaryLanguage": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          },
+          "languages": {
+            "totalCount": 5,
+            "totalSize": 1073962,
+            "edges": [
+              {
+                "size": 67,
+                "node": {
+                  "name": "Shell",
+                  "color": "#89e051"
+                }
+              },
+              {
+                "size": 24322,
+                "node": {
+                  "name": "JavaScript",
+                  "color": "#f1e05a"
+                }
+              },
+              {
+                "size": 903673,
+                "node": {
+                  "name": "TypeScript",
+                  "color": "#3178c6"
+                }
+              },
+              {
+                "size": 872,
+                "node": {
+                  "name": "CSS",
+                  "color": "#663399"
+                }
+              },
+              {
+                "size": 145028,
+                "node": {
+                  "name": "SCSS",
+                  "color": "#c6538c"
+                }
+              }
+            ]
+          },
+          "repositoryTopics": {
+            "nodes": []
+          },
+          "watchers": {
+            "totalCount": 0
+          },
+          "releases": {
+            "totalCount": 0
+          },
+          "deployments": {
+            "totalCount": 0
+          },
+          "vulnerabilityAlerts": {
+            "totalCount": 0
+          },
+          "fundingLinks": [],
+          "_popularity_score": 0
+        },
+        {
+          "id": "R_kgDOGHR4VA",
+          "name": "videobuddy",
+          "nameWithOwner": "Manoj-M-S/videobuddy",
+          "description": "This is a video chat application.",
+          "url": "https://github.com/Manoj-M-S/videobuddy",
+          "createdAt": "2021-09-25T13:56:47Z",
+          "updatedAt": "2022-05-13T06:50:56Z",
+          "pushedAt": "2021-09-25T13:57:57Z",
+          "isPrivate": false,
+          "isFork": false,
+          "stargazerCount": 1,
+          "forkCount": 0,
+          "isArchived": false,
+          "isDisabled": false,
+          "isEmpty": false,
+          "isMirror": false,
+          "isTemplate": false,
+          "hasIssuesEnabled": true,
+          "hasProjectsEnabled": true,
+          "hasWikiEnabled": true,
+          "hasDiscussionsEnabled": false,
+          "visibility": "PUBLIC",
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "languages": {
+            "totalCount": 3,
+            "totalSize": 12296,
+            "edges": [
+              {
+                "size": 10125,
+                "node": {
+                  "name": "JavaScript",
+                  "color": "#f1e05a"
+                }
+              },
+              {
+                "size": 1721,
+                "node": {
+                  "name": "HTML",
+                  "color": "#e34c26"
+                }
+              },
+              {
+                "size": 450,
+                "node": {
+                  "name": "CSS",
+                  "color": "#663399"
+                }
+              }
+            ]
+          },
+          "repositoryTopics": {
+            "nodes": []
+          },
+          "watchers": {
+            "totalCount": 1
+          },
+          "releases": {
+            "totalCount": 0
+          },
+          "deployments": {
+            "totalCount": 0
+          },
+          "vulnerabilityAlerts": {
+            "totalCount": 0
+          },
+          "fundingLinks": [],
+          "_popularity_score": 2
+        }
+      ]
+    },
+    "forkedRepositories": {
+      "totalCount": 5,
+      "nodes": [
+        {
+          "id": "R_kgDOOBtyDg",
+          "name": "100x-LLM",
+          "nameWithOwner": "Manoj-M-S/100x-LLM",
+          "description": "Code snippets and examples from the 100x Applied AI cohort lectures.",
+          "url": "https://github.com/Manoj-M-S/100x-LLM",
+          "createdAt": "2025-03-02T02:31:39Z",
+          "updatedAt": "2025-04-12T04:02:50Z",
+          "pushedAt": "2025-04-12T04:02:46Z",
+          "isPrivate": false,
+          "isFork": true,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "parent": {
+            "nameWithOwner": "Siddhant-Goswami/100x-LLM",
+            "url": "https://github.com/Siddhant-Goswami/100x-LLM",
+            "owner": {
+              "login": "Siddhant-Goswami"
+            },
+            "stargazerCount": 286,
+            "forkCount": 112
+          },
+          "_popularity_score": 0
+        },
+        {
+          "id": "R_kgDONCFIZw",
+          "name": "strapi",
+          "nameWithOwner": "Manoj-M-S/strapi",
+          "description": "🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
+          "url": "https://github.com/Manoj-M-S/strapi",
+          "createdAt": "2024-10-18T05:51:13Z",
+          "updatedAt": "2025-02-13T06:40:06Z",
+          "pushedAt": "2025-06-15T03:21:12Z",
+          "isPrivate": false,
+          "isFork": true,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          },
+          "parent": {
+            "nameWithOwner": "strapi/strapi",
+            "url": "https://github.com/strapi/strapi",
+            "owner": {
+              "login": "strapi"
+            },
+            "stargazerCount": 67008,
+            "forkCount": 8626
+          },
+          "_popularity_score": 0
+        },
+        {
+          "id": "R_kgDONoUt0Q",
+          "name": "design-system",
+          "nameWithOwner": "Manoj-M-S/design-system",
+          "description": "Strapi.io's design system :rocket:",
+          "url": "https://github.com/Manoj-M-S/design-system",
+          "createdAt": "2025-01-10T05:55:26Z",
+          "updatedAt": "2025-01-22T04:25:39Z",
+          "pushedAt": "2025-01-22T05:28:16Z",
+          "isPrivate": false,
+          "isFork": true,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          },
+          "parent": {
+            "nameWithOwner": "strapi/design-system",
+            "url": "https://github.com/strapi/design-system",
+            "owner": {
+              "login": "strapi"
+            },
+            "stargazerCount": 495,
+            "forkCount": 187
+          },
+          "_popularity_score": 0
+        },
+        {
+          "id": "R_kgDOM8jAFw",
+          "name": "next.js",
+          "nameWithOwner": "Manoj-M-S/next.js",
+          "description": "The React Framework",
+          "url": "https://github.com/Manoj-M-S/next.js",
+          "createdAt": "2024-10-07T07:43:18Z",
+          "updatedAt": "2025-01-09T04:27:27Z",
+          "pushedAt": "2025-01-09T04:27:11Z",
+          "isPrivate": false,
+          "isFork": true,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "parent": {
+            "nameWithOwner": "vercel/next.js",
+            "url": "https://github.com/vercel/next.js",
+            "owner": {
+              "login": "vercel"
+            },
+            "stargazerCount": 132470,
+            "forkCount": 28597
+          },
+          "_popularity_score": 0
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkyNDc5NDc1OTI=",
+          "name": "teamtanay.jobchallenge.dev",
+          "nameWithOwner": "Manoj-M-S/teamtanay.jobchallenge.dev",
+          "description": "The web repository for all things #teamtanayjobchallenge",
+          "url": "https://github.com/Manoj-M-S/teamtanay.jobchallenge.dev",
+          "createdAt": "2020-03-17T11:02:13Z",
+          "updatedAt": "2020-06-30T15:35:04Z",
+          "pushedAt": "2020-07-07T06:39:05Z",
+          "isPrivate": false,
+          "isFork": true,
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "parent": {
+            "nameWithOwner": "tanaypratap/teamtanay.jobchallenge.dev",
+            "url": "https://github.com/tanaypratap/teamtanay.jobchallenge.dev",
+            "owner": {
+              "login": "tanaypratap"
+            },
+            "stargazerCount": 130,
+            "forkCount": 426
+          },
+          "_popularity_score": 0
+        }
+      ]
+    },
+    "starredRepositories": {
+      "totalCount": 1,
+      "nodes": [
+        {
+          "id": "R_kgDONWoU0w",
+          "name": "ai-hedge-fund",
+          "nameWithOwner": "virattt/ai-hedge-fund",
+          "owner": {
+            "login": "virattt"
+          },
+          "description": "An AI Hedge Fund Team",
+          "url": "https://github.com/virattt/ai-hedge-fund",
+          "stargazerCount": 36499,
+          "forkCount": 6329,
+          "primaryLanguage": {
+            "name": "Python",
+            "color": "#3572A5"
+          },
+          "createdAt": "2024-11-29T16:30:01Z",
+          "updatedAt": "2025-06-16T10:52:13Z",
+          "isPrivate": false,
+          "isFork": false
+        }
+      ]
+    },
+    "watching": {
+      "totalCount": 30,
+      "nodes": [
+        {
+          "id": "R_kgDOOcw6uA",
+          "name": "Calm-clone-site",
+          "nameWithOwner": "Manoj-M-S/Calm-clone-site",
+          "owner": {
+            "login": "Manoj-M-S"
+          },
+          "description": "Calm Clone",
+          "url": "https://github.com/Manoj-M-S/Calm-clone-site",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "HTML",
+            "color": "#e34c26"
+          },
+          "createdAt": "2025-04-20T17:55:27Z",
+          "updatedAt": "2025-04-20T18:14:24Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "R_kgDOOcNt9Q",
+          "name": "Clone-Site",
+          "nameWithOwner": "Manoj-M-S/Clone-Site",
+          "owner": {
+            "login": "Manoj-M-S"
+          },
+          "description": "Clone-Site",
+          "url": "https://github.com/Manoj-M-S/Clone-Site",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "HTML",
+            "color": "#e34c26"
+          },
+          "createdAt": "2025-04-19T12:06:10Z",
+          "updatedAt": "2025-04-19T13:10:53Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "R_kgDOOV8d5g",
+          "name": "Pokemon",
+          "nameWithOwner": "Manoj-M-S/Pokemon",
+          "owner": {
+            "login": "Manoj-M-S"
+          },
+          "description": "Pokemon",
+          "url": "https://github.com/Manoj-M-S/Pokemon",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          },
+          "createdAt": "2025-04-08T09:49:15Z",
+          "updatedAt": "2025-04-08T09:50:40Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "R_kgDON7dLpw",
+          "name": "Search-SDK",
+          "nameWithOwner": "Manoj-M-S/Search-SDK",
+          "owner": {
+            "login": "Manoj-M-S"
+          },
+          "description": null,
+          "url": "https://github.com/Manoj-M-S/Search-SDK",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          },
+          "createdAt": "2025-02-18T11:05:21Z",
+          "updatedAt": "2025-03-04T04:39:45Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "R_kgDON1sHsg",
+          "name": "Embedded-Search-POC",
+          "nameWithOwner": "Manoj-M-S/Embedded-Search-POC",
+          "owner": {
+            "login": "Manoj-M-S"
+          },
+          "description": "Embedded Search",
+          "url": "https://github.com/Manoj-M-S/Embedded-Search-POC",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "createdAt": "2025-02-07T05:15:50Z",
+          "updatedAt": "2025-02-07T05:16:56Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "R_kgDONxJpTw",
+          "name": "chatbot-simple-script",
+          "nameWithOwner": "Manoj-M-S/chatbot-simple-script",
+          "owner": {
+            "login": "Manoj-M-S"
+          },
+          "description": null,
+          "url": "https://github.com/Manoj-M-S/chatbot-simple-script",
+          "stargazerCount": 0,
+          "forkCount": 1,
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "createdAt": "2025-01-29T06:09:37Z",
+          "updatedAt": "2025-06-03T07:58:14Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "R_kgDONxI8UA",
+          "name": "SDK-POC",
+          "nameWithOwner": "Manoj-M-S/SDK-POC",
+          "owner": {
+            "login": "Manoj-M-S"
+          },
+          "description": null,
+          "url": "https://github.com/Manoj-M-S/SDK-POC",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          },
+          "createdAt": "2025-01-29T05:33:08Z",
+          "updatedAt": "2025-01-29T06:03:12Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "R_kgDOGeuKyQ",
+          "name": "Flipkart-clone",
+          "nameWithOwner": "Manoj-M-S/Flipkart-clone",
+          "owner": {
+            "login": "Manoj-M-S"
+          },
+          "description": null,
+          "url": "https://github.com/Manoj-M-S/Flipkart-clone",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "createdAt": "2021-12-04T10:09:51Z",
+          "updatedAt": "2021-12-04T10:54:43Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "R_kgDOGVLiYw",
+          "name": "Cryptotracker",
+          "nameWithOwner": "Manoj-M-S/Cryptotracker",
+          "owner": {
+            "login": "Manoj-M-S"
+          },
+          "description": null,
+          "url": "https://github.com/Manoj-M-S/Cryptotracker",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "createdAt": "2021-11-05T07:28:43Z",
+          "updatedAt": "2021-11-05T07:29:32Z",
+          "isPrivate": false,
+          "isFork": false
+        },
+        {
+          "id": "R_kgDOGVIBbg",
+          "name": "Crypto-tracker-website",
+          "nameWithOwner": "Manoj-M-S/Crypto-tracker-website",
+          "owner": {
+            "login": "Manoj-M-S"
+          },
+          "description": null,
+          "url": "https://github.com/Manoj-M-S/Crypto-tracker-website",
+          "stargazerCount": 0,
+          "forkCount": 0,
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "createdAt": "2021-11-05T02:30:07Z",
+          "updatedAt": "2021-11-21T16:43:02Z",
+          "isPrivate": false,
+          "isFork": false
+        }
+      ]
+    },
+    "gists": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "issues": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "pullRequests": {
+      "totalCount": 21,
+      "nodes": [
+        {
+          "id": "PR_kwDOApbc-86FGOpf",
+          "number": 22415,
+          "title": "fix: resolved the issue with search field not closing",
+          "url": "https://github.com/strapi/strapi/pull/22415",
+          "createdAt": "2024-12-13T04:40:02Z",
+          "updatedAt": "2025-06-12T13:02:35Z",
+          "state": "OPEN",
+          "merged": false,
+          "mergedAt": null,
+          "closedAt": null,
+          "isDraft": false,
+          "repository": {
+            "name": "strapi",
+            "nameWithOwner": "strapi/strapi",
+            "owner": {
+              "login": "strapi"
+            }
+          },
+          "author": {
+            "login": "Manoj-M-S"
+          },
+          "comments": {
+            "totalCount": 4
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 4
+          },
+          "reviewRequests": {
+            "totalCount": 3
+          },
+          "reviews": {
+            "totalCount": 1
+          },
+          "commits": {
+            "totalCount": 7
+          },
+          "additions": 47,
+          "deletions": 1,
+          "changedFiles": 2
+        },
+        {
+          "id": "PR_kwDOApbc-86H2s_Y",
+          "number": 22649,
+          "title": "fix: resolved the issue of actions being hidden on smaller screens in dynamic Zone block",
+          "url": "https://github.com/strapi/strapi/pull/22649",
+          "createdAt": "2025-01-15T13:55:30Z",
+          "updatedAt": "2025-06-09T08:48:39Z",
+          "state": "CLOSED",
+          "merged": false,
+          "mergedAt": null,
+          "closedAt": "2025-06-09T08:48:39Z",
+          "isDraft": false,
+          "repository": {
+            "name": "strapi",
+            "nameWithOwner": "strapi/strapi",
+            "owner": {
+              "login": "strapi"
+            }
+          },
+          "author": {
+            "login": "Manoj-M-S"
+          },
+          "comments": {
+            "totalCount": 3
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 3
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 0
+          },
+          "commits": {
+            "totalCount": 1
+          },
+          "additions": 16,
+          "deletions": 2,
+          "changedFiles": 1
+        },
+        {
+          "id": "PR_kwDON7dLp86NPYDw",
+          "number": 1,
+          "title": "[Byond42] Updated SDK as per design.",
+          "url": "https://github.com/Manoj-M-S/Search-SDK/pull/1",
+          "createdAt": "2025-03-04T04:35:36Z",
+          "updatedAt": "2025-03-04T04:39:42Z",
+          "state": "MERGED",
+          "merged": true,
+          "mergedAt": "2025-03-04T04:39:42Z",
+          "closedAt": "2025-03-04T04:39:42Z",
+          "isDraft": false,
+          "repository": {
+            "name": "Search-SDK",
+            "nameWithOwner": "Manoj-M-S/Search-SDK",
+            "owner": {
+              "login": "Manoj-M-S"
+            }
+          },
+          "author": {
+            "login": "Manoj-M-S"
+          },
+          "comments": {
+            "totalCount": 0
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 1
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 0
+          },
+          "commits": {
+            "totalCount": 1
+          },
+          "additions": 804,
+          "deletions": 281,
+          "changedFiles": 13
+        },
+        {
+          "id": "PR_kwDOFEoMbc6Ik8SH",
+          "number": 1841,
+          "title": "fix: resolved the issue of select element missing scrollbar",
+          "url": "https://github.com/strapi/design-system/pull/1841",
+          "createdAt": "2025-01-22T05:32:35Z",
+          "updatedAt": "2025-02-14T10:53:28Z",
+          "state": "CLOSED",
+          "merged": false,
+          "mergedAt": null,
+          "closedAt": "2025-02-14T10:53:28Z",
+          "isDraft": false,
+          "repository": {
+            "name": "design-system",
+            "nameWithOwner": "strapi/design-system",
+            "owner": {
+              "login": "strapi"
+            }
+          },
+          "author": {
+            "login": "Manoj-M-S"
+          },
+          "comments": {
+            "totalCount": 10
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 5
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 0
+          },
+          "commits": {
+            "totalCount": 1
+          },
+          "additions": 10,
+          "deletions": 1,
+          "changedFiles": 1
+        },
+        {
+          "id": "PR_kwDONxJpT86J-rft",
+          "number": 3,
+          "title": "CSS Changes.",
+          "url": "https://github.com/Manoj-M-S/chatbot-simple-script/pull/3",
+          "createdAt": "2025-02-04T11:34:55Z",
+          "updatedAt": "2025-02-04T11:35:02Z",
+          "state": "MERGED",
+          "merged": true,
+          "mergedAt": "2025-02-04T11:35:02Z",
+          "closedAt": "2025-02-04T11:35:02Z",
+          "isDraft": false,
+          "repository": {
+            "name": "chatbot-simple-script",
+            "nameWithOwner": "Manoj-M-S/chatbot-simple-script",
+            "owner": {
+              "login": "Manoj-M-S"
+            }
+          },
+          "author": {
+            "login": "Manoj-M-S"
+          },
+          "comments": {
+            "totalCount": 0
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 1
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 0
+          },
+          "commits": {
+            "totalCount": 1
+          },
+          "additions": 25,
+          "deletions": 0,
+          "changedFiles": 1
+        },
+        {
+          "id": "PR_kwDONxJpT86J81qE",
+          "number": 2,
+          "title": "API Integration.",
+          "url": "https://github.com/Manoj-M-S/chatbot-simple-script/pull/2",
+          "createdAt": "2025-02-04T07:53:15Z",
+          "updatedAt": "2025-02-04T07:53:24Z",
+          "state": "MERGED",
+          "merged": true,
+          "mergedAt": "2025-02-04T07:53:23Z",
+          "closedAt": "2025-02-04T07:53:23Z",
+          "isDraft": false,
+          "repository": {
+            "name": "chatbot-simple-script",
+            "nameWithOwner": "Manoj-M-S/chatbot-simple-script",
+            "owner": {
+              "login": "Manoj-M-S"
+            }
+          },
+          "author": {
+            "login": "Manoj-M-S"
+          },
+          "comments": {
+            "totalCount": 0
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 1
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 0
+          },
+          "commits": {
+            "totalCount": 1
+          },
+          "additions": 426,
+          "deletions": 244,
+          "changedFiles": 3
+        },
+        {
+          "id": "PR_kwDONxJpT86Ju26n",
+          "number": 1,
+          "title": "Upadate or fixed task",
+          "url": "https://github.com/Manoj-M-S/chatbot-simple-script/pull/1",
+          "createdAt": "2025-02-01T13:23:53Z",
+          "updatedAt": "2025-02-01T13:24:26Z",
+          "state": "MERGED",
+          "merged": true,
+          "mergedAt": "2025-02-01T13:24:26Z",
+          "closedAt": "2025-02-01T13:24:26Z",
+          "isDraft": false,
+          "repository": {
+            "name": "chatbot-simple-script",
+            "nameWithOwner": "Manoj-M-S/chatbot-simple-script",
+            "owner": {
+              "login": "Manoj-M-S"
+            }
+          },
+          "author": {
+            "login": "Manoj-M-S"
+          },
+          "comments": {
+            "totalCount": 0
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 1
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 0
+          },
+          "commits": {
+            "totalCount": 1
+          },
+          "additions": 1,
+          "deletions": 1,
+          "changedFiles": 1
+        },
+        {
+          "id": "PR_kwDOApbc-86HKPJ4",
+          "number": 22601,
+          "title": "fix: resolved the z-index issue of header in settings",
+          "url": "https://github.com/strapi/strapi/pull/22601",
+          "createdAt": "2025-01-09T06:44:54Z",
+          "updatedAt": "2025-01-30T09:11:53Z",
+          "state": "OPEN",
+          "merged": false,
+          "mergedAt": null,
+          "closedAt": null,
+          "isDraft": false,
+          "repository": {
+            "name": "strapi",
+            "nameWithOwner": "strapi/strapi",
+            "owner": {
+              "login": "strapi"
+            }
+          },
+          "author": {
+            "login": "Manoj-M-S"
+          },
+          "comments": {
+            "totalCount": 2
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 3
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 1
+          },
+          "commits": {
+            "totalCount": 1
+          },
+          "additions": 1,
+          "deletions": 1,
+          "changedFiles": 1
+        },
+        {
+          "id": "PR_kwDOBC3Cis6Gfwab",
+          "number": 74440,
+          "title": "chore(examples): updated the example of with-react-jss to utlize the App router",
+          "url": "https://github.com/vercel/next.js/pull/74440",
+          "createdAt": "2024-12-31T13:44:12Z",
+          "updatedAt": "2025-01-22T00:05:10Z",
+          "state": "MERGED",
+          "merged": true,
+          "mergedAt": "2025-01-07T19:09:00Z",
+          "closedAt": "2025-01-07T19:09:00Z",
+          "isDraft": false,
+          "repository": {
+            "name": "next.js",
+            "nameWithOwner": "vercel/next.js",
+            "owner": {
+              "login": "vercel"
+            }
+          },
+          "author": {
+            "login": "Manoj-M-S"
+          },
+          "comments": {
+            "totalCount": 3
+          },
+          "reactions": {
+            "totalCount": 1
+          },
+          "participants": {
+            "totalCount": 3
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 1
+          },
+          "commits": {
+            "totalCount": 10
+          },
+          "additions": 0,
+          "deletions": 175,
+          "changedFiles": 7
+        },
+        {
+          "id": "PR_kwDOBC3Cis6F4i6o",
+          "number": 74180,
+          "title": "chore(examples): updated the example of with-styled-components-rtl to utlize the App router",
+          "url": "https://github.com/vercel/next.js/pull/74180",
+          "createdAt": "2024-12-20T08:01:55Z",
+          "updatedAt": "2025-01-22T00:05:02Z",
+          "state": "MERGED",
+          "merged": true,
+          "mergedAt": "2025-01-07T20:26:27Z",
+          "closedAt": "2025-01-07T20:26:27Z",
+          "isDraft": false,
+          "repository": {
+            "name": "next.js",
+            "nameWithOwner": "vercel/next.js",
+            "owner": {
+              "login": "vercel"
+            }
+          },
+          "author": {
+            "login": "Manoj-M-S"
+          },
+          "comments": {
+            "totalCount": 3
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "participants": {
+            "totalCount": 3
+          },
+          "reviewRequests": {
+            "totalCount": 0
+          },
+          "reviews": {
+            "totalCount": 1
+          },
+          "commits": {
+            "totalCount": 4
+          },
+          "additions": 0,
+          "deletions": 198,
+          "changedFiles": 9
+        }
+      ]
+    },
+    "issueComments": {
+      "totalCount": 2,
+      "nodes": [
+        {
+          "id": "IC_kwDOApbc-86d_P7h",
+          "createdAt": "2025-02-11T12:01:29Z",
+          "updatedAt": "2025-02-11T12:01:29Z",
+          "author": {
+            "login": "Manoj-M-S"
+          },
+          "issue": {
+            "number": 22415,
+            "title": "fix: resolved the issue with search field not closing",
+            "repository": {
+              "name": "strapi",
+              "nameWithOwner": "strapi/strapi"
+            }
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        },
+        {
+          "id": "IC_kwDOApbc-86bWYx9",
+          "createdAt": "2025-01-22T05:34:34Z",
+          "updatedAt": "2025-01-22T05:34:34Z",
+          "author": {
+            "login": "Manoj-M-S"
+          },
+          "issue": {
+            "number": 22105,
+            "title": "Select element is missing a scrollbar",
+            "repository": {
+              "name": "strapi",
+              "nameWithOwner": "strapi/strapi"
+            }
+          },
+          "reactions": {
+            "totalCount": 0
+          },
+          "isMinimized": false,
+          "minimizedReason": null
+        }
+      ]
+    },
+    "commitComments": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "gistComments": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "organizations": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "contributionsCollection": {
+      "totalCommitContributions": 21,
+      "totalIssueContributions": 0,
+      "totalPullRequestContributions": 13,
+      "totalPullRequestReviewContributions": 0,
+      "totalRepositoryContributions": 11,
+      "hasAnyContributions": true,
+      "hasActivityInThePast": true,
+      "hasAnyRestrictedContributions": false,
+      "contributionCalendar": {
+        "totalContributions": 45,
+        "colors": [
+          "#9be9a8",
+          "#40c463",
+          "#30a14e",
+          "#216e39"
+        ],
+        "months": [
+          {
+            "name": "Jun",
+            "year": 2024,
+            "firstDay": "2024-06-01",
+            "totalWeeks": 3
+          },
+          {
+            "name": "Jul",
+            "year": 2024,
+            "firstDay": "2024-07-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Aug",
+            "year": 2024,
+            "firstDay": "2024-08-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Sep",
+            "year": 2024,
+            "firstDay": "2024-09-01",
+            "totalWeeks": 5
+          },
+          {
+            "name": "Oct",
+            "year": 2024,
+            "firstDay": "2024-10-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Nov",
+            "year": 2024,
+            "firstDay": "2024-11-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Dec",
+            "year": 2024,
+            "firstDay": "2024-12-01",
+            "totalWeeks": 5
+          },
+          {
+            "name": "Jan",
+            "year": 2025,
+            "firstDay": "2025-01-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Feb",
+            "year": 2025,
+            "firstDay": "2025-02-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Mar",
+            "year": 2025,
+            "firstDay": "2025-03-01",
+            "totalWeeks": 5
+          },
+          {
+            "name": "Apr",
+            "year": 2025,
+            "firstDay": "2025-04-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "May",
+            "year": 2025,
+            "firstDay": "2025-05-01",
+            "totalWeeks": 4
+          },
+          {
+            "name": "Jun",
+            "year": 2025,
+            "firstDay": "2025-06-01",
+            "totalWeeks": 3
+          }
+        ],
+        "weeks": [
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-16",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-17",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-18",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-19",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-20",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-21",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-22",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-23",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-24",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-25",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-26",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-27",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-28",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-29",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-06-30",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-01",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-02",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-03",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-04",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-05",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-06",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-07",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-08",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-09",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-10",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-11",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-12",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-13",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-14",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-15",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-16",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-17",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-18",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-19",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-20",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-21",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-22",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-23",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-24",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-25",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-26",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-27",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-28",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-29",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-30",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-07-31",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-01",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-02",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-03",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-04",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-05",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-06",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-07",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-08",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-09",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-10",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-11",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-12",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-13",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-14",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-15",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-16",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-17",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-18",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-19",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-20",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-21",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-22",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-23",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-24",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-25",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-26",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-27",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-28",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-29",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-30",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-08-31",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-01",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-02",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-03",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-04",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-05",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-06",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-07",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-08",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-09",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-10",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-11",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-12",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-13",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-14",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-15",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-16",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-17",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-18",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-19",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-20",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-21",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-22",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-23",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-24",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-25",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-26",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-27",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-28",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-29",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-09-30",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-01",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-02",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-03",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-04",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-05",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-06",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-10-07",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-08",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-10-09",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-10-10",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-11",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-12",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-13",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-14",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-15",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2024-10-16",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-10-17",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-10-18",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-19",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-20",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-21",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-22",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-23",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-24",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-25",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-26",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-27",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-28",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-29",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-30",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-10-31",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-01",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-02",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-03",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-04",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-05",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-06",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-07",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-08",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-09",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-10",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-11",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-12",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-13",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-14",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-15",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-16",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-17",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-18",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-19",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-20",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-21",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-22",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-23",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-24",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-25",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-26",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-27",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-28",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-29",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-11-30",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-01",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-02",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-03",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-04",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-05",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-06",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-07",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-08",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-09",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-10",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-11",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-12",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-13",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-14",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-15",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-16",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-17",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-18",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-19",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-20",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-21",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-22",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-23",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-24",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-25",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-26",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-27",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-28",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-29",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2024-12-30",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2024-12-31",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-01",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-02",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-03",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-04",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-05",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-06",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-07",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-01-08",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-09",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-10",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-11",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-12",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-13",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-14",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-15",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-16",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-17",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-18",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-19",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-20",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-21",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-01-22",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-23",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-24",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-25",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-26",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-27",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-28",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 5,
+                "contributionLevel": "FOURTH_QUARTILE",
+                "date": "2025-01-29",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-30",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-01-31",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-02-01",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-02",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-03",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 6,
+                "contributionLevel": "FOURTH_QUARTILE",
+                "date": "2025-02-04",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-05",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-06",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 2,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-02-07",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-08",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-09",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-10",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-11",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-12",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-13",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-14",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-15",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-16",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-17",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-02-18",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-19",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-20",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-21",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-22",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-23",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-24",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-25",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-02-26",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-27",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-02-28",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-01",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-03-02",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-03",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-03-04",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-05",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-06",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-07",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-08",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-09",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-10",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-11",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-12",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-13",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-14",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-15",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-16",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-17",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-18",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-19",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-20",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-21",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-22",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-23",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-24",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-25",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-26",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-27",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-28",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-29",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-30",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-03-31",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-01",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-02",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-03",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-04",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-05",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-06",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-07",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 3,
+                "contributionLevel": "SECOND_QUARTILE",
+                "date": "2025-04-08",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-09",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-10",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-11",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-12",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-13",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-14",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-15",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-16",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-17",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-18",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-04-19",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-04-20",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-21",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-22",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-23",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-24",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-25",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-26",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-27",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-28",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-29",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-04-30",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-01",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-02",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-03",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-04",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-05",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-06",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-07",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-08",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-09",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-10",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-11",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-12",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-13",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-14",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-15",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-16",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-17",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-18",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-19",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-20",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-21",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-22",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-23",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-24",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-25",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-26",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-27",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-28",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-29",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-30",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-05-31",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-01",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-02",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 1,
+                "contributionLevel": "FIRST_QUARTILE",
+                "date": "2025-06-03",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-04",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-05",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-06",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-07",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-08",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-09",
+                "weekday": 1
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-10",
+                "weekday": 2
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-11",
+                "weekday": 3
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-12",
+                "weekday": 4
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-13",
+                "weekday": 5
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-14",
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-15",
+                "weekday": 0
+              },
+              {
+                "contributionCount": 0,
+                "contributionLevel": "NONE",
+                "date": "2025-06-16",
+                "weekday": 1
+              }
+            ]
+          }
+        ]
+      },
+      "commitContributionsByRepository": [
+        {
+          "repository": {
+            "name": "chatbot-simple-script",
+            "nameWithOwner": "Manoj-M-S/chatbot-simple-script",
+            "owner": {
+              "login": "Manoj-M-S"
+            },
+            "url": "https://github.com/Manoj-M-S/chatbot-simple-script",
+            "primaryLanguage": {
+              "name": "JavaScript",
+              "color": "#f1e05a"
+            }
+          },
+          "contributions": {
+            "totalCount": 7,
+            "nodes": [
+              {
+                "occurredAt": "2025-06-03T07:00:00Z",
+                "commitCount": 1
+              },
+              {
+                "occurredAt": "2025-02-04T08:00:00Z",
+                "commitCount": 4
+              },
+              {
+                "occurredAt": "2025-02-01T08:00:00Z",
+                "commitCount": 1
+              },
+              {
+                "occurredAt": "2025-01-29T08:00:00Z",
+                "commitCount": 1
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "Search-SDK",
+            "nameWithOwner": "Manoj-M-S/Search-SDK",
+            "owner": {
+              "login": "Manoj-M-S"
+            },
+            "url": "https://github.com/Manoj-M-S/Search-SDK",
+            "primaryLanguage": {
+              "name": "TypeScript",
+              "color": "#3178c6"
+            }
+          },
+          "contributions": {
+            "totalCount": 4,
+            "nodes": [
+              {
+                "occurredAt": "2025-03-04T08:00:00Z",
+                "commitCount": 2
+              },
+              {
+                "occurredAt": "2025-02-18T08:00:00Z",
+                "commitCount": 2
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "next.js",
+            "nameWithOwner": "vercel/next.js",
+            "owner": {
+              "login": "vercel"
+            },
+            "url": "https://github.com/vercel/next.js",
+            "primaryLanguage": {
+              "name": "JavaScript",
+              "color": "#f1e05a"
+            }
+          },
+          "contributions": {
+            "totalCount": 4,
+            "nodes": [
+              {
+                "occurredAt": "2025-01-08T08:00:00Z",
+                "commitCount": 2
+              },
+              {
+                "occurredAt": "2024-10-17T07:00:00Z",
+                "commitCount": 1
+              },
+              {
+                "occurredAt": "2024-10-10T07:00:00Z",
+                "commitCount": 1
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "Pokemon",
+            "nameWithOwner": "Manoj-M-S/Pokemon",
+            "owner": {
+              "login": "Manoj-M-S"
+            },
+            "url": "https://github.com/Manoj-M-S/Pokemon",
+            "primaryLanguage": {
+              "name": "TypeScript",
+              "color": "#3178c6"
+            }
+          },
+          "contributions": {
+            "totalCount": 2,
+            "nodes": [
+              {
+                "occurredAt": "2025-04-08T07:00:00Z",
+                "commitCount": 2
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "SDK-POC",
+            "nameWithOwner": "Manoj-M-S/SDK-POC",
+            "owner": {
+              "login": "Manoj-M-S"
+            },
+            "url": "https://github.com/Manoj-M-S/SDK-POC",
+            "primaryLanguage": {
+              "name": "TypeScript",
+              "color": "#3178c6"
+            }
+          },
+          "contributions": {
+            "totalCount": 2,
+            "nodes": [
+              {
+                "occurredAt": "2025-01-29T08:00:00Z",
+                "commitCount": 2
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "design-system",
+            "nameWithOwner": "strapi/design-system",
+            "owner": {
+              "login": "strapi"
+            },
+            "url": "https://github.com/strapi/design-system",
+            "primaryLanguage": {
+              "name": "TypeScript",
+              "color": "#3178c6"
+            }
+          },
+          "contributions": {
+            "totalCount": 1,
+            "nodes": [
+              {
+                "occurredAt": "2025-02-26T08:00:00Z",
+                "commitCount": 1
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "Embedded-Search-POC",
+            "nameWithOwner": "Manoj-M-S/Embedded-Search-POC",
+            "owner": {
+              "login": "Manoj-M-S"
+            },
+            "url": "https://github.com/Manoj-M-S/Embedded-Search-POC",
+            "primaryLanguage": {
+              "name": "JavaScript",
+              "color": "#f1e05a"
+            }
+          },
+          "contributions": {
+            "totalCount": 1,
+            "nodes": [
+              {
+                "occurredAt": "2025-02-07T08:00:00Z",
+                "commitCount": 1
+              }
+            ]
+          }
+        }
+      ],
+      "issueContributionsByRepository": [],
+      "pullRequestContributionsByRepository": [
+        {
+          "repository": {
+            "name": "next.js",
+            "nameWithOwner": "vercel/next.js",
+            "owner": {
+              "login": "vercel"
+            }
+          },
+          "contributions": {
+            "totalCount": 5,
+            "nodes": [
+              {
+                "occurredAt": "2024-12-31T13:44:11Z"
+              },
+              {
+                "occurredAt": "2024-12-20T08:01:55Z"
+              },
+              {
+                "occurredAt": "2024-10-16T06:54:45Z"
+              },
+              {
+                "occurredAt": "2024-10-16T06:34:13Z"
+              },
+              {
+                "occurredAt": "2024-10-09T06:15:42Z"
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "chatbot-simple-script",
+            "nameWithOwner": "Manoj-M-S/chatbot-simple-script",
+            "owner": {
+              "login": "Manoj-M-S"
+            }
+          },
+          "contributions": {
+            "totalCount": 3,
+            "nodes": [
+              {
+                "occurredAt": "2025-02-04T11:34:55Z"
+              },
+              {
+                "occurredAt": "2025-02-04T07:53:15Z"
+              },
+              {
+                "occurredAt": "2025-02-01T13:23:53Z"
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "strapi",
+            "nameWithOwner": "strapi/strapi",
+            "owner": {
+              "login": "strapi"
+            }
+          },
+          "contributions": {
+            "totalCount": 3,
+            "nodes": [
+              {
+                "occurredAt": "2025-01-15T13:55:30Z"
+              },
+              {
+                "occurredAt": "2025-01-09T06:44:54Z"
+              },
+              {
+                "occurredAt": "2024-12-13T04:40:02Z"
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "Search-SDK",
+            "nameWithOwner": "Manoj-M-S/Search-SDK",
+            "owner": {
+              "login": "Manoj-M-S"
+            }
+          },
+          "contributions": {
+            "totalCount": 1,
+            "nodes": [
+              {
+                "occurredAt": "2025-03-04T04:35:36Z"
+              }
+            ]
+          }
+        },
+        {
+          "repository": {
+            "name": "design-system",
+            "nameWithOwner": "strapi/design-system",
+            "owner": {
+              "login": "strapi"
+            }
+          },
+          "contributions": {
+            "totalCount": 1,
+            "nodes": [
+              {
+                "occurredAt": "2025-01-22T05:32:35Z"
+              }
+            ]
+          }
+        }
+      ],
+      "pullRequestReviewContributionsByRepository": []
+    },
+    "recentCommits": {
+      "nodes": [
+        {
+          "name": "chatbot-simple-script",
+          "nameWithOwner": "Manoj-M-S/chatbot-simple-script",
+          "url": "https://github.com/Manoj-M-S/chatbot-simple-script",
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "defaultBranchRef": {
+            "target": {
+              "history": {
+                "nodes": [
+                  {
+                    "messageHeadline": "Updated BE URL",
+                    "message": "Updated BE URL",
+                    "committedDate": "2025-06-03T07:58:01Z",
+                    "authoredDate": "2025-06-03T07:58:01Z",
+                    "url": "https://github.com/Manoj-M-S/chatbot-simple-script/commit/f6ae824c5f1949ff9fd0bd821e5d0d964d369f1c",
+                    "additions": 1,
+                    "deletions": 1,
+                    "changedFiles": 1,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Merge pull request #3 from Manoj-M-S/css-changes",
+                    "message": "Merge pull request #3 from Manoj-M-S/css-changes\n\nCSS Changes.",
+                    "committedDate": "2025-02-04T11:35:02Z",
+                    "authoredDate": "2025-02-04T11:35:02Z",
+                    "url": "https://github.com/Manoj-M-S/chatbot-simple-script/commit/e46c290f07dadf9c2449d3eba3c603693d9b00ee",
+                    "additions": 25,
+                    "deletions": 0,
+                    "changedFiles": 1,
+                    "signature": {
+                      "isValid": true,
+                      "state": "VALID"
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 1,
+                      "nodes": [
+                        {
+                          "number": 3,
+                          "title": "CSS Changes.",
+                          "url": "https://github.com/Manoj-M-S/chatbot-simple-script/pull/3"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "messageHeadline": "CSS Changes.",
+                    "message": "CSS Changes.",
+                    "committedDate": "2025-02-04T11:33:33Z",
+                    "authoredDate": "2025-02-04T11:33:33Z",
+                    "url": "https://github.com/Manoj-M-S/chatbot-simple-script/commit/1ff9dd0094638e4741c073a99ea5de018e016bb4",
+                    "additions": 25,
+                    "deletions": 0,
+                    "changedFiles": 1,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 1,
+                      "nodes": [
+                        {
+                          "number": 3,
+                          "title": "CSS Changes.",
+                          "url": "https://github.com/Manoj-M-S/chatbot-simple-script/pull/3"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "messageHeadline": "Merge pull request #2 from Manoj-M-S/ApiIntegration",
+                    "message": "Merge pull request #2 from Manoj-M-S/ApiIntegration\n\nAPI Integration.",
+                    "committedDate": "2025-02-04T07:53:23Z",
+                    "authoredDate": "2025-02-04T07:53:23Z",
+                    "url": "https://github.com/Manoj-M-S/chatbot-simple-script/commit/f61e69f2089f6ef51ed87fe47fc8f855d2929188",
+                    "additions": 426,
+                    "deletions": 244,
+                    "changedFiles": 3,
+                    "signature": {
+                      "isValid": true,
+                      "state": "VALID"
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 1,
+                      "nodes": [
+                        {
+                          "number": 2,
+                          "title": "API Integration.",
+                          "url": "https://github.com/Manoj-M-S/chatbot-simple-script/pull/2"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "messageHeadline": "API Integration.",
+                    "message": "API Integration.",
+                    "committedDate": "2025-02-04T07:52:25Z",
+                    "authoredDate": "2025-02-04T07:52:25Z",
+                    "url": "https://github.com/Manoj-M-S/chatbot-simple-script/commit/c4a832d84fe6214fa63e045876144cee25df069c",
+                    "additions": 426,
+                    "deletions": 244,
+                    "changedFiles": 3,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 1,
+                      "nodes": [
+                        {
+                          "number": 2,
+                          "title": "API Integration.",
+                          "url": "https://github.com/Manoj-M-S/chatbot-simple-script/pull/2"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "messageHeadline": "Merge pull request #1 from Manoj-M-S/develop",
+                    "message": "Merge pull request #1 from Manoj-M-S/develop\n\nUpadate or fixed task",
+                    "committedDate": "2025-02-01T13:24:26Z",
+                    "authoredDate": "2025-02-01T13:24:26Z",
+                    "url": "https://github.com/Manoj-M-S/chatbot-simple-script/commit/34d3d55831ec95ea26eac7fa8f5581bd58d5aa51",
+                    "additions": 1,
+                    "deletions": 1,
+                    "changedFiles": 1,
+                    "signature": {
+                      "isValid": true,
+                      "state": "VALID"
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 1,
+                      "nodes": [
+                        {
+                          "number": 1,
+                          "title": "Upadate or fixed task",
+                          "url": "https://github.com/Manoj-M-S/chatbot-simple-script/pull/1"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "messageHeadline": "Upadate or fixed task",
+                    "message": "Upadate or fixed task",
+                    "committedDate": "2025-02-01T13:22:01Z",
+                    "authoredDate": "2025-02-01T13:22:01Z",
+                    "url": "https://github.com/Manoj-M-S/chatbot-simple-script/commit/be041a019131c7d41242b64e3ce7adf066bc4e1c",
+                    "additions": 1,
+                    "deletions": 1,
+                    "changedFiles": 1,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 1,
+                      "nodes": [
+                        {
+                          "number": 1,
+                          "title": "Upadate or fixed task",
+                          "url": "https://github.com/Manoj-M-S/chatbot-simple-script/pull/1"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "messageHeadline": "POC",
+                    "message": "POC",
+                    "committedDate": "2025-01-29T06:10:27Z",
+                    "authoredDate": "2025-01-29T06:10:27Z",
+                    "url": "https://github.com/Manoj-M-S/chatbot-simple-script/commit/96ba555f835e95b13b716afb346a8fa2e889e14f",
+                    "additions": 280,
+                    "deletions": 0,
+                    "changedFiles": 3,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "name": "Art-client",
+          "nameWithOwner": "Manoj-M-S/Art-client",
+          "url": "https://github.com/Manoj-M-S/Art-client",
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "defaultBranchRef": {
+            "target": {
+              "history": {
+                "nodes": [
+                  {
+                    "messageHeadline": "Update backend.js",
+                    "message": "Update backend.js",
+                    "committedDate": "2020-06-28T10:27:50Z",
+                    "authoredDate": "2020-06-28T10:27:50Z",
+                    "url": "https://github.com/Manoj-M-S/Art-client/commit/a49feecd424dd384b36339483d0920ddf7716fe3",
+                    "additions": 1,
+                    "deletions": 1,
+                    "changedFiles": 1,
+                    "signature": {
+                      "isValid": true,
+                      "state": "VALID"
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Seventh Commit",
+                    "message": "Seventh Commit",
+                    "committedDate": "2020-05-17T04:25:26Z",
+                    "authoredDate": "2020-05-17T04:25:26Z",
+                    "url": "https://github.com/Manoj-M-S/Art-client/commit/67107f9f86ab923dd3d8a80790277fd1b4ad9845",
+                    "additions": 10,
+                    "deletions": 22,
+                    "changedFiles": 4,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Sixth Commit",
+                    "message": "Sixth Commit",
+                    "committedDate": "2020-05-17T02:14:12Z",
+                    "authoredDate": "2020-05-17T02:14:12Z",
+                    "url": "https://github.com/Manoj-M-S/Art-client/commit/2e5f2b46e82d133a598e7868d980ec8aa31d4c3f",
+                    "additions": 239,
+                    "deletions": 212,
+                    "changedFiles": 7,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Fifth Commit",
+                    "message": "Fifth Commit",
+                    "committedDate": "2020-05-16T10:21:10Z",
+                    "authoredDate": "2020-05-16T10:21:10Z",
+                    "url": "https://github.com/Manoj-M-S/Art-client/commit/8ba448ad7b1fc685dc638e3952e4318bde6913c9",
+                    "additions": 76,
+                    "deletions": 52,
+                    "changedFiles": 4,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Fourth Commit",
+                    "message": "Fourth Commit",
+                    "committedDate": "2020-05-16T05:43:44Z",
+                    "authoredDate": "2020-05-16T05:43:44Z",
+                    "url": "https://github.com/Manoj-M-S/Art-client/commit/7d8307de2c6b79ef4119cbc86e739d361abe9640",
+                    "additions": 2,
+                    "deletions": 2,
+                    "changedFiles": 2,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Third Commit",
+                    "message": "Third Commit",
+                    "committedDate": "2020-05-16T05:32:15Z",
+                    "authoredDate": "2020-05-16T05:32:15Z",
+                    "url": "https://github.com/Manoj-M-S/Art-client/commit/7c9cc7ae38e67321342a536e0a6c22915528798f",
+                    "additions": 1,
+                    "deletions": 1,
+                    "changedFiles": 1,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Second commit",
+                    "message": "Second commit",
+                    "committedDate": "2020-05-16T05:25:29Z",
+                    "authoredDate": "2020-05-16T05:25:29Z",
+                    "url": "https://github.com/Manoj-M-S/Art-client/commit/506a31894f9f2f80b83b94a2f4f3c4a93c576a0d",
+                    "additions": 272,
+                    "deletions": 155,
+                    "changedFiles": 25,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Fifth commit",
+                    "message": "Fifth commit",
+                    "committedDate": "2020-05-13T15:18:56Z",
+                    "authoredDate": "2020-05-13T15:18:56Z",
+                    "url": "https://github.com/Manoj-M-S/Art-client/commit/ce902883ea04f97b3c80baf40f1e73a9f696ff53",
+                    "additions": 1,
+                    "deletions": 1,
+                    "changedFiles": 1,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Fourth commit",
+                    "message": "Fourth commit",
+                    "committedDate": "2020-05-13T04:54:45Z",
+                    "authoredDate": "2020-05-13T04:54:45Z",
+                    "url": "https://github.com/Manoj-M-S/Art-client/commit/532f8c5fa92ace7005ae890f63a9e0aec39713bd",
+                    "additions": 187,
+                    "deletions": 19,
+                    "changedFiles": 10,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Third commit",
+                    "message": "Third commit",
+                    "committedDate": "2020-05-12T12:11:53Z",
+                    "authoredDate": "2020-05-12T12:11:53Z",
+                    "url": "https://github.com/Manoj-M-S/Art-client/commit/cca290029d0b72846fd57180ad2c2e326fd54c49",
+                    "additions": 227,
+                    "deletions": 203,
+                    "changedFiles": 9,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "name": "Calm-clone-site",
+          "nameWithOwner": "Manoj-M-S/Calm-clone-site",
+          "url": "https://github.com/Manoj-M-S/Calm-clone-site",
+          "primaryLanguage": {
+            "name": "HTML",
+            "color": "#e34c26"
+          },
+          "defaultBranchRef": {
+            "target": {
+              "history": {
+                "nodes": [
+                  {
+                    "messageHeadline": "Updated name",
+                    "message": "Updated name",
+                    "committedDate": "2025-04-20T18:14:13Z",
+                    "authoredDate": "2025-04-20T18:14:13Z",
+                    "url": "https://github.com/Manoj-M-S/Calm-clone-site/commit/7c1903d09d6b162c88ef06e94bc33be654e32ed2",
+                    "additions": 0,
+                    "deletions": 0,
+                    "changedFiles": 1,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "first commit",
+                    "message": "first commit",
+                    "committedDate": "2025-04-20T18:00:14Z",
+                    "authoredDate": "2025-04-20T18:00:14Z",
+                    "url": "https://github.com/Manoj-M-S/Calm-clone-site/commit/5c96bf93519e624c41633121b673f6fc4f727b38",
+                    "additions": 2302,
+                    "deletions": 0,
+                    "changedFiles": 1,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "name": "Clone-Site",
+          "nameWithOwner": "Manoj-M-S/Clone-Site",
+          "url": "https://github.com/Manoj-M-S/Clone-Site",
+          "primaryLanguage": {
+            "name": "HTML",
+            "color": "#e34c26"
+          },
+          "defaultBranchRef": {
+            "target": {
+              "history": {
+                "nodes": [
+                  {
+                    "messageHeadline": "first commit",
+                    "message": "first commit",
+                    "committedDate": "2025-04-19T13:09:50Z",
+                    "authoredDate": "2025-04-19T13:09:50Z",
+                    "url": "https://github.com/Manoj-M-S/Clone-Site/commit/1df87269404d828ec4bccdb7f43a929678257da9",
+                    "additions": 7984,
+                    "deletions": 0,
+                    "changedFiles": 1,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "name": "Search-SDK",
+          "nameWithOwner": "Manoj-M-S/Search-SDK",
+          "url": "https://github.com/Manoj-M-S/Search-SDK",
+          "primaryLanguage": {
+            "name": "TypeScript",
+            "color": "#3178c6"
+          },
+          "defaultBranchRef": {
+            "target": {
+              "history": {
+                "nodes": [
+                  {
+                    "messageHeadline": "Merge pull request #1 from Manoj-M-S/Byond42-SearchSDK",
+                    "message": "Merge pull request #1 from Manoj-M-S/Byond42-SearchSDK\n\n[Byond42] Updated SDK as per design.",
+                    "committedDate": "2025-03-04T04:39:41Z",
+                    "authoredDate": "2025-03-04T04:39:41Z",
+                    "url": "https://github.com/Manoj-M-S/Search-SDK/commit/a091071b20b41bfa3174d9d3c0048cec46e22a58",
+                    "additions": 804,
+                    "deletions": 281,
+                    "changedFiles": 13,
+                    "signature": {
+                      "isValid": true,
+                      "state": "VALID"
+                    },
+                    "associatedPullRequests": {
+                      "totalCount": 1,
+                      "nodes": [
+                        {
+                          "number": 1,
+                          "title": "[Byond42] Updated SDK as per design.",
+                          "url": "https://github.com/Manoj-M-S/Search-SDK/pull/1"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "messageHeadline": "[Byond42]Fixedlogo Issue.",
+                    "message": "[Byond42]Fixedlogo Issue.",
+                    "committedDate": "2025-03-04T04:31:02Z",
+                    "authoredDate": "2025-03-04T04:31:02Z",
+                    "url": "https://github.com/Manoj-M-S/Search-SDK/commit/8f8ef4a2262cc526b1ecb09730a306627befe514",
+                    "additions": 804,
+                    "deletions": 281,
+                    "changedFiles": 13,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 1,
+                      "nodes": [
+                        {
+                          "number": 1,
+                          "title": "[Byond42] Updated SDK as per design.",
+                          "url": "https://github.com/Manoj-M-S/Search-SDK/pull/1"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "messageHeadline": "Removed Unwanted folders",
+                    "message": "Removed Unwanted folders",
+                    "committedDate": "2025-02-18T11:08:39Z",
+                    "authoredDate": "2025-02-18T11:08:39Z",
+                    "url": "https://github.com/Manoj-M-S/Search-SDK/commit/13015005cd1643ead73351aeebfb4ec0fb30e85d",
+                    "additions": 4,
+                    "deletions": 1549917,
+                    "changedFiles": 8375,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  },
+                  {
+                    "messageHeadline": "Search SDK POC",
+                    "message": "Search SDK POC",
+                    "committedDate": "2025-02-18T11:06:42Z",
+                    "authoredDate": "2025-02-18T11:06:42Z",
+                    "url": "https://github.com/Manoj-M-S/Search-SDK/commit/f5b71e4df75fc45fd1be8d78db559ebaeb957dc7",
+                    "additions": 1557015,
+                    "deletions": 0,
+                    "changedFiles": 8386,
+                    "signature": null,
+                    "associatedPullRequests": {
+                      "totalCount": 0,
+                      "nodes": []
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sponsors": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "sponsoring": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "sponsorshipsAsSponsor": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "sponsorshipsAsMaintainer": {
+      "totalCount": 0,
+      "nodes": []
+    },
+    "totalCommitComments": {
+      "totalCount": 0
+    },
+    "totalGistComments": {
+      "totalCount": 0
+    },
+    "totalIssueComments": {
+      "totalCount": 2
+    },
+    "totalDiscussionComments": {
+      "totalCount": 0
+    },
+    "pinnedItems": {
+      "totalCount": 2,
+      "nodes": [
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkyNzI5MDA0MDQ=",
+          "name": "Clone-Client",
+          "nameWithOwner": "Manoj-M-S/Clone-Client",
+          "description": null,
+          "url": "https://github.com/Manoj-M-S/Clone-Client",
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "stargazerCount": 0,
+          "forkCount": 0
+        },
+        {
+          "id": "MDEwOlJlcG9zaXRvcnkyNzI5MDI4NjU=",
+          "name": "Clone-Server",
+          "nameWithOwner": "Manoj-M-S/Clone-Server",
+          "description": null,
+          "url": "https://github.com/Manoj-M-S/Clone-Server",
+          "primaryLanguage": {
+            "name": "JavaScript",
+            "color": "#f1e05a"
+          },
+          "stargazerCount": 0,
+          "forkCount": 0
+        }
+      ]
+    },
+    "publicKeys": {
+      "totalCount": 0,
+      "nodes": []
+    }
+  },
+  "repo_features": [
+    {
+      "id": "MDEwOlJlcG9zaXRvcnk0MDc4NjA0OTQ=",
+      "name": "Art-Website",
+      "nameWithOwner": "Manoj-M-S/Art-Website",
+      "description": "This is a Ecommerce website to sell arts like paintings. ",
+      "url": "https://github.com/Manoj-M-S/Art-Website",
+      "createdAt": "2021-09-18T12:56:36Z",
+      "updatedAt": "2025-03-18T08:37:38Z",
+      "pushedAt": "2021-09-18T12:58:21Z",
+      "isPrivate": false,
+      "isFork": false,
+      "stargazerCount": 1,
+      "forkCount": 0,
+      "isArchived": false,
+      "isDisabled": false,
+      "isEmpty": false,
+      "isMirror": false,
+      "isTemplate": false,
+      "hasIssuesEnabled": true,
+      "hasProjectsEnabled": true,
+      "hasWikiEnabled": true,
+      "hasDiscussionsEnabled": false,
+      "visibility": "PUBLIC",
+      "primaryLanguage": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "languages": {
+        "totalCount": 3,
+        "totalSize": 94636,
+        "edges": [
+          {
+            "size": 3164,
+            "node": {
+              "name": "HTML",
+              "color": "#e34c26"
+            }
+          },
+          {
+            "size": 89942,
+            "node": {
+              "name": "JavaScript",
+              "color": "#f1e05a"
+            }
+          },
+          {
+            "size": 1530,
+            "node": {
+              "name": "CSS",
+              "color": "#663399"
+            }
+          }
+        ]
+      },
+      "repositoryTopics": {
+        "nodes": []
+      },
+      "watchers": {
+        "totalCount": 1
+      },
+      "releases": {
+        "totalCount": 0
+      },
+      "deployments": {
+        "totalCount": 0
+      },
+      "vulnerabilityAlerts": {
+        "totalCount": 0
+      },
+      "fundingLinks": [],
+      "_popularity_score": 2,
+      "recency_months": 6.333333333333333,
+      "recency_boost": 0.13636363636363638,
+      "owner_boost": 1,
+      "desc_len_norm": 0.285,
+      "popularity_extra": 2,
+      "stars": 1,
+      "forks": 0,
+      "score": 0.7108707767065208
+    },
+    {
+      "id": "R_kgDOGHR4VA",
+      "name": "videobuddy",
+      "nameWithOwner": "Manoj-M-S/videobuddy",
+      "description": "This is a video chat application.",
+      "url": "https://github.com/Manoj-M-S/videobuddy",
+      "createdAt": "2021-09-25T13:56:47Z",
+      "updatedAt": "2022-05-13T06:50:56Z",
+      "pushedAt": "2021-09-25T13:57:57Z",
+      "isPrivate": false,
+      "isFork": false,
+      "stargazerCount": 1,
+      "forkCount": 0,
+      "isArchived": false,
+      "isDisabled": false,
+      "isEmpty": false,
+      "isMirror": false,
+      "isTemplate": false,
+      "hasIssuesEnabled": true,
+      "hasProjectsEnabled": true,
+      "hasWikiEnabled": true,
+      "hasDiscussionsEnabled": false,
+      "visibility": "PUBLIC",
+      "primaryLanguage": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "languages": {
+        "totalCount": 3,
+        "totalSize": 12296,
+        "edges": [
+          {
+            "size": 10125,
+            "node": {
+              "name": "JavaScript",
+              "color": "#f1e05a"
+            }
+          },
+          {
+            "size": 1721,
+            "node": {
+              "name": "HTML",
+              "color": "#e34c26"
+            }
+          },
+          {
+            "size": 450,
+            "node": {
+              "name": "CSS",
+              "color": "#663399"
+            }
+          }
+        ]
+      },
+      "repositoryTopics": {
+        "nodes": []
+      },
+      "watchers": {
+        "totalCount": 1
+      },
+      "releases": {
+        "totalCount": 0
+      },
+      "deployments": {
+        "totalCount": 0
+      },
+      "vulnerabilityAlerts": {
+        "totalCount": 0
+      },
+      "fundingLinks": [],
+      "_popularity_score": 2,
+      "recency_months": 41.0,
+      "recency_boost": 0.023809523809523808,
+      "owner_boost": 1,
+      "desc_len_norm": 0.165,
+      "popularity_extra": 2,
+      "stars": 1,
+      "forks": 0,
+      "score": 0.6819876598234039
+    },
+    {
+      "id": "R_kgDONxJpTw",
+      "name": "chatbot-simple-script",
+      "nameWithOwner": "Manoj-M-S/chatbot-simple-script",
+      "description": null,
+      "url": "https://github.com/Manoj-M-S/chatbot-simple-script",
+      "createdAt": "2025-01-29T06:09:37Z",
+      "updatedAt": "2025-06-03T07:58:14Z",
+      "pushedAt": "2025-06-03T08:12:15Z",
+      "isPrivate": false,
+      "isFork": false,
+      "stargazerCount": 0,
+      "forkCount": 1,
+      "isArchived": false,
+      "isDisabled": false,
+      "isEmpty": false,
+      "isMirror": false,
+      "isTemplate": false,
+      "hasIssuesEnabled": true,
+      "hasProjectsEnabled": true,
+      "hasWikiEnabled": true,
+      "hasDiscussionsEnabled": false,
+      "visibility": "PUBLIC",
+      "primaryLanguage": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "languages": {
+        "totalCount": 3,
+        "totalSize": 12650,
+        "edges": [
+          {
+            "size": 3986,
+            "node": {
+              "name": "CSS",
+              "color": "#663399"
+            }
+          },
+          {
+            "size": 7596,
+            "node": {
+              "name": "JavaScript",
+              "color": "#f1e05a"
+            }
+          },
+          {
+            "size": 1068,
+            "node": {
+              "name": "HTML",
+              "color": "#e34c26"
+            }
+          }
+        ]
+      },
+      "repositoryTopics": {
+        "nodes": []
+      },
+      "watchers": {
+        "totalCount": 1
+      },
+      "releases": {
+        "totalCount": 1
+      },
+      "deployments": {
+        "totalCount": 0
+      },
+      "vulnerabilityAlerts": {
+        "totalCount": 0
+      },
+      "fundingLinks": [],
+      "_popularity_score": 3,
+      "recency_months": 3.7666666666666666,
+      "recency_boost": 0.2097902097902098,
+      "owner_boost": 1,
+      "desc_len_norm": 0.0,
+      "popularity_extra": 3,
+      "stars": 0,
+      "forks": 1,
+      "score": 0.5854406085525233
+    },
+    {
+      "id": "R_kgDOOcw6uA",
+      "name": "Calm-clone-site",
+      "nameWithOwner": "Manoj-M-S/Calm-clone-site",
+      "description": "Calm Clone",
+      "url": "https://github.com/Manoj-M-S/Calm-clone-site",
+      "createdAt": "2025-04-20T17:55:27Z",
+      "updatedAt": "2025-04-20T18:14:24Z",
+      "pushedAt": "2025-04-20T18:14:21Z",
+      "isPrivate": false,
+      "isFork": false,
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "isArchived": false,
+      "isDisabled": false,
+      "isEmpty": false,
+      "isMirror": false,
+      "isTemplate": false,
+      "hasIssuesEnabled": true,
+      "hasProjectsEnabled": true,
+      "hasWikiEnabled": true,
+      "hasDiscussionsEnabled": false,
+      "visibility": "PUBLIC",
+      "primaryLanguage": {
+        "name": "HTML",
+        "color": "#e34c26"
+      },
+      "languages": {
+        "totalCount": 1,
+        "totalSize": 69503,
+        "edges": [
+          {
+            "size": 69503,
+            "node": {
+              "name": "HTML",
+              "color": "#e34c26"
+            }
+          }
+        ]
+      },
+      "repositoryTopics": {
+        "nodes": []
+      },
+      "watchers": {
+        "totalCount": 1
+      },
+      "releases": {
+        "totalCount": 0
+      },
+      "deployments": {
+        "totalCount": 6
+      },
+      "vulnerabilityAlerts": {
+        "totalCount": 0
+      },
+      "fundingLinks": [],
+      "_popularity_score": 1,
+      "recency_months": 5.2,
+      "recency_boost": 0.16129032258064516,
+      "owner_boost": 1,
+      "desc_len_norm": 0.05,
+      "popularity_extra": 1,
+      "stars": 0,
+      "forks": 0,
+      "score": 0.27919354838709676
+    },
+    {
+      "id": "R_kgDOOcNt9Q",
+      "name": "Clone-Site",
+      "nameWithOwner": "Manoj-M-S/Clone-Site",
+      "description": "Clone-Site",
+      "url": "https://github.com/Manoj-M-S/Clone-Site",
+      "createdAt": "2025-04-19T12:06:10Z",
+      "updatedAt": "2025-04-19T13:10:53Z",
+      "pushedAt": "2025-04-19T13:09:54Z",
+      "isPrivate": false,
+      "isFork": false,
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "isArchived": false,
+      "isDisabled": false,
+      "isEmpty": false,
+      "isMirror": false,
+      "isTemplate": false,
+      "hasIssuesEnabled": true,
+      "hasProjectsEnabled": true,
+      "hasWikiEnabled": true,
+      "hasDiscussionsEnabled": false,
+      "visibility": "PUBLIC",
+      "primaryLanguage": {
+        "name": "HTML",
+        "color": "#e34c26"
+      },
+      "languages": {
+        "totalCount": 1,
+        "totalSize": 256876,
+        "edges": [
+          {
+            "size": 256876,
+            "node": {
+              "name": "HTML",
+              "color": "#e34c26"
+            }
+          }
+        ]
+      },
+      "repositoryTopics": {
+        "nodes": []
+      },
+      "watchers": {
+        "totalCount": 1
+      },
+      "releases": {
+        "totalCount": 0
+      },
+      "deployments": {
+        "totalCount": 1
+      },
+      "vulnerabilityAlerts": {
+        "totalCount": 0
+      },
+      "fundingLinks": [],
+      "_popularity_score": 1,
+      "recency_months": 5.233333333333333,
+      "recency_boost": 0.16042780748663102,
+      "owner_boost": 1,
+      "desc_len_norm": 0.05,
+      "popularity_extra": 1,
+      "stars": 0,
+      "forks": 0,
+      "score": 0.27906417112299464
+    },
+    {
+      "id": "R_kgDOOV8d5g",
+      "name": "Pokemon",
+      "nameWithOwner": "Manoj-M-S/Pokemon",
+      "description": "Pokemon",
+      "url": "https://github.com/Manoj-M-S/Pokemon",
+      "createdAt": "2025-04-08T09:49:15Z",
+      "updatedAt": "2025-04-08T09:50:40Z",
+      "pushedAt": "2025-04-08T09:50:37Z",
+      "isPrivate": false,
+      "isFork": false,
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "isArchived": false,
+      "isDisabled": false,
+      "isEmpty": false,
+      "isMirror": false,
+      "isTemplate": false,
+      "hasIssuesEnabled": true,
+      "hasProjectsEnabled": true,
+      "hasWikiEnabled": true,
+      "hasDiscussionsEnabled": false,
+      "visibility": "PUBLIC",
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": {
+        "totalCount": 3,
+        "totalSize": 14370,
+        "edges": [
+          {
+            "size": 737,
+            "node": {
+              "name": "JavaScript",
+              "color": "#f1e05a"
+            }
+          },
+          {
+            "size": 9465,
+            "node": {
+              "name": "TypeScript",
+              "color": "#3178c6"
+            }
+          },
+          {
+            "size": 4168,
+            "node": {
+              "name": "CSS",
+              "color": "#663399"
+            }
+          }
+        ]
+      },
+      "repositoryTopics": {
+        "nodes": []
+      },
+      "watchers": {
+        "totalCount": 1
+      },
+      "releases": {
+        "totalCount": 0
+      },
+      "deployments": {
+        "totalCount": 0
+      },
+      "vulnerabilityAlerts": {
+        "totalCount": 0
+      },
+      "fundingLinks": [],
+      "_popularity_score": 1,
+      "recency_months": 5.633333333333334,
+      "recency_boost": 0.1507537688442211,
+      "owner_boost": 1,
+      "desc_len_norm": 0.035,
+      "popularity_extra": 1,
+      "stars": 0,
+      "forks": 0,
+      "score": 0.27611306532663316
+    },
+    {
+      "id": "R_kgDON1sHsg",
+      "name": "Embedded-Search-POC",
+      "nameWithOwner": "Manoj-M-S/Embedded-Search-POC",
+      "description": "Embedded Search",
+      "url": "https://github.com/Manoj-M-S/Embedded-Search-POC",
+      "createdAt": "2025-02-07T05:15:50Z",
+      "updatedAt": "2025-02-07T05:16:56Z",
+      "pushedAt": "2025-02-07T05:16:53Z",
+      "isPrivate": false,
+      "isFork": false,
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "isArchived": false,
+      "isDisabled": false,
+      "isEmpty": false,
+      "isMirror": false,
+      "isTemplate": false,
+      "hasIssuesEnabled": true,
+      "hasProjectsEnabled": true,
+      "hasWikiEnabled": true,
+      "hasDiscussionsEnabled": false,
+      "visibility": "PUBLIC",
+      "primaryLanguage": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "languages": {
+        "totalCount": 3,
+        "totalSize": 8557,
+        "edges": [
+          {
+            "size": 955,
+            "node": {
+              "name": "HTML",
+              "color": "#e34c26"
+            }
+          },
+          {
+            "size": 2198,
+            "node": {
+              "name": "CSS",
+              "color": "#663399"
+            }
+          },
+          {
+            "size": 5404,
+            "node": {
+              "name": "JavaScript",
+              "color": "#f1e05a"
+            }
+          }
+        ]
+      },
+      "repositoryTopics": {
+        "nodes": []
+      },
+      "watchers": {
+        "totalCount": 1
+      },
+      "releases": {
+        "totalCount": 0
+      },
+      "deployments": {
+        "totalCount": 0
+      },
+      "vulnerabilityAlerts": {
+        "totalCount": 0
+      },
+      "fundingLinks": [],
+      "_popularity_score": 1,
+      "recency_months": 7.633333333333334,
+      "recency_boost": 0.11583011583011583,
+      "owner_boost": 1,
+      "desc_len_norm": 0.075,
+      "popularity_extra": 1,
+      "stars": 0,
+      "forks": 0,
+      "score": 0.2748745173745174
+    },
+    {
+      "id": "R_kgDON7dLpw",
+      "name": "Search-SDK",
+      "nameWithOwner": "Manoj-M-S/Search-SDK",
+      "description": null,
+      "url": "https://github.com/Manoj-M-S/Search-SDK",
+      "createdAt": "2025-02-18T11:05:21Z",
+      "updatedAt": "2025-03-04T04:39:45Z",
+      "pushedAt": "2025-04-14T07:54:37Z",
+      "isPrivate": false,
+      "isFork": false,
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "isArchived": false,
+      "isDisabled": false,
+      "isEmpty": false,
+      "isMirror": false,
+      "isTemplate": false,
+      "hasIssuesEnabled": true,
+      "hasProjectsEnabled": true,
+      "hasWikiEnabled": true,
+      "hasDiscussionsEnabled": false,
+      "visibility": "PUBLIC",
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": {
+        "totalCount": 3,
+        "totalSize": 31706,
+        "edges": [
+          {
+            "size": 23617,
+            "node": {
+              "name": "TypeScript",
+              "color": "#3178c6"
+            }
+          },
+          {
+            "size": 7127,
+            "node": {
+              "name": "CSS",
+              "color": "#663399"
+            }
+          },
+          {
+            "size": 962,
+            "node": {
+              "name": "JavaScript",
+              "color": "#f1e05a"
+            }
+          }
+        ]
+      },
+      "repositoryTopics": {
+        "nodes": []
+      },
+      "watchers": {
+        "totalCount": 1
+      },
+      "releases": {
+        "totalCount": 0
+      },
+      "deployments": {
+        "totalCount": 0
+      },
+      "vulnerabilityAlerts": {
+        "totalCount": 0
+      },
+      "fundingLinks": [],
+      "_popularity_score": 1,
+      "recency_months": 6.8,
+      "recency_boost": 0.12820512820512822,
+      "owner_boost": 1,
+      "desc_len_norm": 0.0,
+      "popularity_extra": 1,
+      "stars": 0,
+      "forks": 0,
+      "score": 0.2692307692307693
+    },
+    {
+      "id": "R_kgDONxI8UA",
+      "name": "SDK-POC",
+      "nameWithOwner": "Manoj-M-S/SDK-POC",
+      "description": null,
+      "url": "https://github.com/Manoj-M-S/SDK-POC",
+      "createdAt": "2025-01-29T05:33:08Z",
+      "updatedAt": "2025-01-29T06:03:12Z",
+      "pushedAt": "2025-01-29T06:03:08Z",
+      "isPrivate": false,
+      "isFork": false,
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "isArchived": false,
+      "isDisabled": false,
+      "isEmpty": false,
+      "isMirror": false,
+      "isTemplate": false,
+      "hasIssuesEnabled": true,
+      "hasProjectsEnabled": true,
+      "hasWikiEnabled": true,
+      "hasDiscussionsEnabled": false,
+      "visibility": "PUBLIC",
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": {
+        "totalCount": 2,
+        "totalSize": 6198,
+        "edges": [
+          {
+            "size": 5541,
+            "node": {
+              "name": "TypeScript",
+              "color": "#3178c6"
+            }
+          },
+          {
+            "size": 657,
+            "node": {
+              "name": "JavaScript",
+              "color": "#f1e05a"
+            }
+          }
+        ]
+      },
+      "repositoryTopics": {
+        "nodes": []
+      },
+      "watchers": {
+        "totalCount": 1
+      },
+      "releases": {
+        "totalCount": 0
+      },
+      "deployments": {
+        "totalCount": 0
+      },
+      "vulnerabilityAlerts": {
+        "totalCount": 0
+      },
+      "fundingLinks": [],
+      "_popularity_score": 1,
+      "recency_months": 7.933333333333334,
+      "recency_boost": 0.11194029850746269,
+      "owner_boost": 1,
+      "desc_len_norm": 0.0,
+      "popularity_extra": 1,
+      "stars": 0,
+      "forks": 0,
+      "score": 0.26679104477611937
+    },
+    {
+      "id": "R_kgDOJkJ8tw",
+      "name": "spacekit-project",
+      "nameWithOwner": "Manoj-M-S/spacekit-project",
+      "description": null,
+      "url": "https://github.com/Manoj-M-S/spacekit-project",
+      "createdAt": "2023-05-17T11:36:21Z",
+      "updatedAt": "2023-05-17T11:36:21Z",
+      "pushedAt": "2023-05-17T08:10:58Z",
+      "isPrivate": false,
+      "isFork": false,
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "isArchived": false,
+      "isDisabled": false,
+      "isEmpty": false,
+      "isMirror": false,
+      "isTemplate": false,
+      "hasIssuesEnabled": false,
+      "hasProjectsEnabled": true,
+      "hasWikiEnabled": true,
+      "hasDiscussionsEnabled": false,
+      "visibility": "PUBLIC",
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": {
+        "totalCount": 5,
+        "totalSize": 1073962,
+        "edges": [
+          {
+            "size": 67,
+            "node": {
+              "name": "Shell",
+              "color": "#89e051"
+            }
+          },
+          {
+            "size": 24322,
+            "node": {
+              "name": "JavaScript",
+              "color": "#f1e05a"
+            }
+          },
+          {
+            "size": 903673,
+            "node": {
+              "name": "TypeScript",
+              "color": "#3178c6"
+            }
+          },
+          {
+            "size": 872,
+            "node": {
+              "name": "CSS",
+              "color": "#663399"
+            }
+          },
+          {
+            "size": 145028,
+            "node": {
+              "name": "SCSS",
+              "color": "#c6538c"
+            }
+          }
+        ]
+      },
+      "repositoryTopics": {
+        "nodes": []
+      },
+      "watchers": {
+        "totalCount": 0
+      },
+      "releases": {
+        "totalCount": 0
+      },
+      "deployments": {
+        "totalCount": 0
+      },
+      "vulnerabilityAlerts": {
+        "totalCount": 0
+      },
+      "fundingLinks": [],
+      "_popularity_score": 0,
+      "recency_months": 28.7,
+      "recency_boost": 0.03367003367003367,
+      "owner_boost": 1,
+      "desc_len_norm": 0.0,
+      "popularity_extra": 0,
+      "stars": 0,
+      "forks": 0,
+      "score": 0.15505050505050505
+    }
+  ],
+  "user_features": {
+    "collaboration_index": 0.38235294117647056,
+    "work_rhythm_cv": 0.5,
+    "focus_hhi": 0.4161934145786225,
+    "stability_score": 0.8,
+    "communication_rate": 0.15384615384615385,
+    "lang_shares": {
+      "HTML": 0.21084052294031835,
+      "JavaScript": 0.08840401479294058,
+      "CSS": 0.01286158377584368,
+      "TypeScript": 0.5961054028647089,
+      "Shell": 4.2384836603291844e-05,
+      "SCSS": 0.09174609078958522
+    },
+    "total_commits": 21,
+    "total_prs": 13,
+    "total_reviews": 0,
+    "total_issues": 0,
+    "total_issue_comments": 2
+  },
+  "labels": {
+    "top_projects": [
+      "Art-Website",
+      "videobuddy",
+      "chatbot-simple-script",
+      "Calm-clone-site",
+      "Clone-Site"
+    ],
+    "skills": [
+      "TypeScript",
+      "HTML",
+      "SCSS",
+      "JavaScript"
+    ],
+    "behavior_profile": {
+      "collaboration_style": "maintainer",
+      "work_rhythm": "sporadic",
+      "focus": "generalist",
+      "stability": "long-term projects",
+      "communication": "low engagement"
+    }
+  }
+}

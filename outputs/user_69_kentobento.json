@@ -1,0 +1,93 @@
+{
+  "name": "kentobento",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1614089?v=4",
+  "headline": "kentobento - Developer specializing in Python",
+  "summary": "kentobento is a specialist developer with 0 commits and 1 followers.",
+  "location": null,
+  "websiteUrl": null,
+  "skills": [
+    "Python"
+  ],
+  "strengths": [
+    "Strong in Python"
+  ],
+  "behavior_profile": {
+    "focus": "specialist",
+    "collaboration_style": "maintainer",
+    "work_rhythm": "sporadic",
+    "stability": "long-term projects",
+    "communication": "high PR/issue engagement"
+  },
+  "top_projects": [
+    {
+      "name": "cs276-pa1",
+      "url": "https://github.com/kentobento/cs276-pa1",
+      "tech": [
+        "Shell",
+        "Java",
+        "Python"
+      ],
+      "highlights": [
+        "0 stars, updated 126.8 months ago"
+      ],
+      "impact": "Popular repo with 0 stars",
+      "stars": 0,
+      "role": "owner",
+      "timeline": "2014-04-13 to 2015-04-25",
+      "commits": 0,
+      "forks": 1,
+      "description": null,
+      "primaryLanguage": "Java"
+    },
+    {
+      "name": "cs276-pa3",
+      "url": "https://github.com/kentobento/cs276-pa3",
+      "tech": [
+        "Shell",
+        "Java",
+        "Python"
+      ],
+      "highlights": [
+        "0 stars, updated 126.8 months ago"
+      ],
+      "impact": "Popular repo with 0 stars",
+      "stars": 0,
+      "role": "owner",
+      "timeline": "2014-05-12 to 2015-04-25",
+      "commits": 0,
+      "forks": 0,
+      "description": "Ranked Retrieval",
+      "primaryLanguage": "Java"
+    },
+    {
+      "name": "gcd-proj",
+      "url": "https://github.com/kentobento/gcd-proj",
+      "tech": [
+        "R"
+      ],
+      "highlights": [
+        "0 stars, updated 65.8 months ago"
+      ],
+      "impact": "Popular repo with 0 stars",
+      "stars": 0,
+      "role": "owner",
+      "timeline": "2015-05-24 to 2020-04-30",
+      "commits": 0,
+      "forks": 0,
+      "description": null,
+      "primaryLanguage": "R"
+    }
+  ],
+  "total_stats": {
+    "followers": 1,
+    "total_stars": 0,
+    "total_forks": 1,
+    "total_commits": 0,
+    "total_pr_reviews": 0,
+    "total_issues_solved": 8
+  },
+  "meta": {
+    "github_username": "kentobento",
+    "generated_at": "2025-09-24T13:12:23.993392"
+  }
+}

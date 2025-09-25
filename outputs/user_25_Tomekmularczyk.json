@@ -1,0 +1,91 @@
+{
+  "name": "Tomek",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/12544704?u=2059872c5d9a92c5af6db66f4311b3f46560449a&v=4",
+  "headline": "Tomekmularczyk - Developer specializing in Python",
+  "summary": "Tomek is a generalist developer with 0 commits and 24 followers.",
+  "location": "Poland",
+  "websiteUrl": "https://stackoverflow.com/users/4443323/tomasz-mularczyk?tab=profile",
+  "skills": [
+    "Python"
+  ],
+  "strengths": [
+    "Strong in Python"
+  ],
+  "behavior_profile": {
+    "focus": "generalist",
+    "collaboration_style": "maintainer",
+    "work_rhythm": "sporadic",
+    "stability": "long-term projects",
+    "communication": "high PR/issue engagement"
+  },
+  "top_projects": [
+    {
+      "name": "react-id-generator",
+      "url": "https://github.com/Tomekmularczyk/react-id-generator",
+      "tech": [
+        "JavaScript",
+        "TypeScript",
+        "Shell"
+      ],
+      "highlights": [
+        "50 stars, updated 16.1 months ago"
+      ],
+      "impact": "Popular repo with 50 stars",
+      "stars": 50,
+      "role": "owner",
+      "timeline": "2017-12-04 to 2024-05-30",
+      "commits": 0,
+      "forks": 5,
+      "description": "Simple and universal HTML-id generator for React.",
+      "primaryLanguage": "TypeScript"
+    },
+    {
+      "name": "rollup-styled-jsx",
+      "url": "https://github.com/Tomekmularczyk/rollup-styled-jsx",
+      "tech": [
+        "JavaScript"
+      ],
+      "highlights": [
+        "34 stars, updated 24.9 months ago"
+      ],
+      "impact": "Popular repo with 34 stars",
+      "stars": 34,
+      "role": "owner",
+      "timeline": "2018-05-13 to 2023-09-08",
+      "commits": 0,
+      "forks": 8,
+      "description": "Simple library for React components styled with styled-jsx",
+      "primaryLanguage": "JavaScript"
+    },
+    {
+      "name": "react-intl-context-provider",
+      "url": "https://github.com/Tomekmularczyk/react-intl-context-provider",
+      "tech": [
+        "JavaScript"
+      ],
+      "highlights": [
+        "6 stars, updated 43.9 months ago"
+      ],
+      "impact": "Popular repo with 6 stars",
+      "stars": 6,
+      "role": "owner",
+      "timeline": "2018-07-28 to 2022-02-13",
+      "commits": 0,
+      "forks": 3,
+      "description": "Wrapper around react-intl provider that allows you to change language easily.",
+      "primaryLanguage": "JavaScript"
+    }
+  ],
+  "total_stats": {
+    "followers": 24,
+    "total_stars": 93,
+    "total_forks": 19,
+    "total_commits": 0,
+    "total_pr_reviews": 0,
+    "total_issues_solved": 193
+  },
+  "meta": {
+    "github_username": "Tomekmularczyk",
+    "generated_at": "2025-09-24T13:12:39.276683"
+  }
+}

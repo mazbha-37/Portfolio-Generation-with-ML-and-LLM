@@ -1,0 +1,91 @@
+{
+  "name": "Bastian Hoyer",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/17590?v=4",
+  "headline": "bastianh - Developer specializing in Python",
+  "summary": "Bastian Hoyer is a generalist developer with 23 commits and 26 followers.",
+  "location": "Hamburg, Germany",
+  "websiteUrl": null,
+  "skills": [
+    "Python"
+  ],
+  "strengths": [
+    "Strong in Python"
+  ],
+  "behavior_profile": {
+    "focus": "generalist",
+    "collaboration_style": "maintainer",
+    "work_rhythm": "sporadic",
+    "stability": "long-term projects",
+    "communication": "high PR/issue engagement"
+  },
+  "top_projects": [
+    {
+      "name": "Garage61Data",
+      "url": "https://github.com/bastianh/Garage61Data",
+      "tech": [
+        "C#"
+      ],
+      "highlights": [
+        "4 stars, updated 4.6 months ago"
+      ],
+      "impact": "Popular repo with 4 stars",
+      "stars": 4,
+      "role": "owner",
+      "timeline": "2024-12-21 to 2025-05-08",
+      "commits": 23,
+      "forks": 0,
+      "description": "This SimHub plugin allows to load best lap times from you, people you follow and your team members from Garage61.",
+      "primaryLanguage": "C#"
+    },
+    {
+      "name": "PulsePro",
+      "url": "https://github.com/bastianh/PulsePro",
+      "tech": [
+        "Swift"
+      ],
+      "highlights": [
+        "486 stars, updated 6.4 months ago"
+      ],
+      "impact": "Popular repo with 486 stars",
+      "stars": 486,
+      "role": "owner",
+      "timeline": "2020-02-16 to 2025-03-17",
+      "commits": 0,
+      "forks": 24,
+      "description": "A macOS app for viewing logs from Pulse",
+      "primaryLanguage": "Swift"
+    },
+    {
+      "name": "streamdeck-vjoy-w4rl0ck",
+      "url": "https://github.com/bastianh/streamdeck-vjoy-w4rl0ck",
+      "tech": [
+        "C#",
+        "HTML",
+        "JavaScript"
+      ],
+      "highlights": [
+        "12 stars, updated 5.9 months ago"
+      ],
+      "impact": "Popular repo with 12 stars",
+      "stars": 12,
+      "role": "owner",
+      "timeline": "2024-04-02 to 2025-03-29",
+      "commits": 0,
+      "forks": 1,
+      "description": "The StreamDeck vJoy Controller Plugin is a powerful tool that transforms your StreamDeck into a flexible vJoy controller. This plugin allows users to map StreamDeck buttons to vJoy virtual joystick inputs, enhancing the interactivity and control within any software that supports joystick inputs.",
+      "primaryLanguage": "C#"
+    }
+  ],
+  "total_stats": {
+    "followers": 26,
+    "total_stars": 502,
+    "total_forks": 25,
+    "total_commits": 23,
+    "total_pr_reviews": 0,
+    "total_issues_solved": 223
+  },
+  "meta": {
+    "github_username": "bastianh",
+    "generated_at": "2025-09-24T13:12:33.676164"
+  }
+}

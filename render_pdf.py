@@ -14,6 +14,10 @@ def render_html_portfolio(portfolio_json_path, theme='professional'):
     with open(portfolio_json_path, 'r') as f:
         portfolio = json.load(f)
 
+    # Create folders if they don't exist
+    html_dir = 'generated_htmls'
+    os.makedirs(html_dir, exist_ok=True)
+
     html_template = Template("""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -691,8 +695,9 @@ def render_html_portfolio(portfolio_json_path, theme='professional'):
     # Render the template with portfolio data
     html_content = html_template.render(portfolio=portfolio, theme=theme)
 
-    # Save HTML file
-    html_filename = f"portfolio_{theme}.html"
+    # Save HTML file to generated_htmls/
+    base_name = os.path.splitext(os.path.basename(portfolio_json_path))[0]
+    html_filename = os.path.join(html_dir, f"portfolio_{theme}_{base_name}.html")
     with open(html_filename, 'w', encoding='utf-8') as f:
         f.write(html_content)
 
@@ -704,8 +709,13 @@ def render_pdf_portfolio(portfolio_json_path, theme='minimal'):
     with open(portfolio_json_path, 'r') as f:
         portfolio = json.load(f)
 
+    # Create folders if they don't exist
+    pdf_dir = 'generated_pdfs'
+    os.makedirs(pdf_dir, exist_ok=True)
+
     # Create PDF document
-    pdf_filename = f"portfolio_{theme}.pdf"
+    base_name = os.path.splitext(os.path.basename(portfolio_json_path))[0]
+    pdf_filename = os.path.join(pdf_dir, f"portfolio_{theme}_{base_name}.pdf")
     doc = SimpleDocTemplate(
         pdf_filename,
         pagesize=letter,
@@ -1009,10 +1019,10 @@ def create_portfolio_suite(portfolio_json_path):
     print(f"""
 📁 Professional Portfolio Suite Generated Successfully!
 
-   💼 Professional Theme HTML: {professional_html}
-   💼 Professional Theme PDF: {professional_pdf}
-   📋 Minimal Theme HTML: {minimal_html}
-   📋 Minimal Theme PDF: {minimal_pdf}
+   💼 Professional Theme HTML: {professional_html} (in generated_htmls/)
+   💼 Professional Theme PDF: {professional_pdf} (in generated_pdfs/)
+   📋 Minimal Theme HTML: {minimal_html} (in generated_htmls/)
+   📋 Minimal Theme PDF: {minimal_pdf} (in generated_pdfs/)
 
    📄 You now have both beautiful HTML versions for web viewing and clean PDF versions for sharing!
     """)

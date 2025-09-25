@@ -1,24 +1,20 @@
 {
   "name": "Kiet",
   "avatarUrl": "https://avatars.githubusercontent.com/u/31864905?u=7b9664d75a852504de5268a6da6c21184b00be17&v=4",
-  "headline": "Kitenite - Developer specializing in Swift, Ruby, TypeScript",
+  "headline": "Kitenite - Developer specializing in Python",
   "summary": "Kiet is a specialist developer with 926 commits and 155 followers.",
   "location": "San Francisco",
   "websiteUrl": "https://onlook.com/",
   "skills": [
-    "Swift",
-    "Ruby",
-    "TypeScript"
+    "Python"
   ],
   "strengths": [
-    "Strong in Swift",
-    "Strong in Ruby",
-    "Strong in TypeScript"
+    "Strong in Python"
   ],
   "behavior_profile": {
+    "focus": "specialist",
     "collaboration_style": "maintainer",
     "work_rhythm": "sporadic",
-    "focus": "specialist",
     "stability": "long-term projects",
     "communication": "high PR/issue engagement"
   },
@@ -32,7 +28,7 @@
         "Ruby"
       ],
       "highlights": [
-        "44 stars, updated 4.7 months ago"
+        "44 stars, updated 4.8 months ago"
       ],
       "impact": "Popular repo with 44 stars",
       "stars": 44,
@@ -44,28 +40,8 @@
       "primaryLanguage": "Dart"
     },
     {
-      "name": "cute-dog",
-      "url": "https://github.com/Kitenite/cute-dog",
-      "tech": [
-        "TypeScript",
-        "JavaScript",
-        "CSS"
-      ],
-      "highlights": [
-        "1 stars, updated 7.9 months ago"
-      ],
-      "impact": "Popular repo with 1 stars",
-      "stars": 1,
-      "role": "owner",
-      "timeline": "2024-12-30 to 2025-01-29",
-      "commits": 3,
-      "forks": 1,
-      "description": "Test hosting",
-      "primaryLanguage": "TypeScript"
-    },
-    {
-      "name": "ai_pencil_flutter",
-      "url": "https://github.com/Kitenite/ai_pencil_flutter",
+      "name": "ai_flow_flutter",
+      "url": "https://github.com/Kitenite/ai_flow_flutter",
       "tech": [
         "Kotlin",
         "Ruby",
@@ -77,11 +53,29 @@
       "impact": "Popular repo with 2 stars",
       "stars": 2,
       "role": "owner",
-      "timeline": "2023-02-17 to 2025-01-17",
+      "timeline": "2023-01-27 to 2025-01-17",
       "commits": 0,
       "forks": 0,
-      "description": "Flutter version of Ai Pencil",
+      "description": null,
       "primaryLanguage": "Dart"
+    },
+    {
+      "name": "ai_draw_ios",
+      "url": "https://github.com/Kitenite/ai_draw_ios",
+      "tech": [
+        "Swift"
+      ],
+      "highlights": [
+        "1 stars, updated 4.8 months ago"
+      ],
+      "impact": "Popular repo with 1 stars",
+      "stars": 1,
+      "role": "owner",
+      "timeline": "2022-10-23 to 2025-05-02",
+      "commits": 0,
+      "forks": 0,
+      "description": null,
+      "primaryLanguage": "Swift"
     }
   ],
   "total_stats": {
@@ -94,6 +88,6 @@
   },
   "meta": {
     "github_username": "Kitenite",
-    "generated_at": "2025-09-23T17:51:22.107896"
+    "generated_at": "2025-09-24T13:15:24.755443"
   }
 }

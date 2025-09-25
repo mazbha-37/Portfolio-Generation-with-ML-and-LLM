@@ -1,0 +1,91 @@
+{
+  "name": "Juan Olvera",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1130549?u=943851a7d546c78abf0418c904db732f2722be7a&v=4",
+  "headline": "j0lvera - Developer specializing in Python",
+  "summary": "Juan Olvera is a generalist developer with 224 commits and 114 followers.",
+  "location": "Texas",
+  "websiteUrl": "https://jolvera.com",
+  "skills": [
+    "Python"
+  ],
+  "strengths": [
+    "Strong in Python"
+  ],
+  "behavior_profile": {
+    "focus": "generalist",
+    "collaboration_style": "maintainer",
+    "work_rhythm": "sporadic",
+    "stability": "long-term projects",
+    "communication": "high PR/issue engagement"
+  },
+  "top_projects": [
+    {
+      "name": "next-csrf",
+      "url": "https://github.com/j0lvera/next-csrf",
+      "tech": [
+        "JavaScript",
+        "TypeScript",
+        "CSS"
+      ],
+      "highlights": [
+        "141 stars, updated 4.1 months ago"
+      ],
+      "impact": "Popular repo with 141 stars",
+      "stars": 141,
+      "role": "owner",
+      "timeline": "2020-06-23 to 2025-05-22",
+      "commits": 0,
+      "forks": 21,
+      "description": "CSRF mitigation for Next.js",
+      "primaryLanguage": "TypeScript"
+    },
+    {
+      "name": "opi",
+      "url": "https://github.com/j0lvera/opi",
+      "tech": [
+        "Go"
+      ],
+      "highlights": [
+        "1 stars, updated 7.9 months ago"
+      ],
+      "impact": "Popular repo with 1 stars",
+      "stars": 1,
+      "role": "owner",
+      "timeline": "2025-01-19 to 2025-01-30",
+      "commits": 2,
+      "forks": 0,
+      "description": "An opinionated set of tools for REST APIs written in Go, focused on CRUD operations.",
+      "primaryLanguage": "Go"
+    },
+    {
+      "name": "mdx-prism",
+      "url": "https://github.com/j0lvera/mdx-prism",
+      "tech": [
+        "JavaScript"
+      ],
+      "highlights": [
+        "35 stars, updated 7.1 months ago"
+      ],
+      "impact": "Popular repo with 35 stars",
+      "stars": 35,
+      "role": "owner",
+      "timeline": "2019-06-03 to 2025-02-21",
+      "commits": 0,
+      "forks": 10,
+      "description": "rehype plugin to highlight code blocks in HTML with Prism (via refractor)",
+      "primaryLanguage": "JavaScript"
+    }
+  ],
+  "total_stats": {
+    "followers": 114,
+    "total_stars": 178,
+    "total_forks": 31,
+    "total_commits": 224,
+    "total_pr_reviews": 0,
+    "total_issues_solved": 299
+  },
+  "meta": {
+    "github_username": "j0lvera",
+    "generated_at": "2025-09-24T13:12:25.498343"
+  }
+}
