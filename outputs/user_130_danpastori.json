@@ -1,0 +1,97 @@
+{
+  "name": "Dan Pastori",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/2365103?u=bf1cff8ef89648b9e783dfb1a1ee3680d422cc0b&v=4",
+  "headline": "danpastori - Developer specializing in Java, JavaScript, TypeScript",
+  "summary": "Dan Pastori is a generalist developer with 21 commits and 150 followers.",
+  "location": "Milwaukee, WI",
+  "websiteUrl": "521dimensions.com",
+  "skills": [
+    "Java",
+    "JavaScript",
+    "TypeScript"
+  ],
+  "strengths": [
+    "Strong in Java",
+    "Strong in JavaScript",
+    "Strong in TypeScript"
+  ],
+  "behavior_profile": {
+    "focus": "generalist",
+    "collaboration_style": "maintainer",
+    "work_rhythm": "sporadic",
+    "stability": "long-term projects",
+    "communication": "high PR/issue engagement"
+  },
+  "top_projects": [
+    {
+      "name": "financial-freedom",
+      "url": "https://github.com/danpastori/financial-freedom",
+      "tech": [
+        "PHP",
+        "Vue",
+        "Blade"
+      ],
+      "highlights": [
+        "2277 stars, updated 3.5 months ago"
+      ],
+      "impact": "Popular repo with 2277 stars",
+      "stars": 2277,
+      "role": "owner",
+      "timeline": "2021-03-12 to 2025-06-16",
+      "commits": 2,
+      "forks": 178,
+      "description": "\ud83d\udd25\ud83d\udd25\ud83d\udd25 An open source alternative to Mint, YNAB, and more. Stay on budget and build wealth without sacrificing your privacy.",
+      "primaryLanguage": "Vue"
+    },
+    {
+      "name": "webext-bridge",
+      "url": "https://github.com/danpastori/webext-bridge",
+      "tech": [
+        "TypeScript"
+      ],
+      "highlights": [
+        "631 stars, updated 3.5 months ago"
+      ],
+      "impact": "Popular repo with 631 stars",
+      "stars": 631,
+      "role": "owner",
+      "timeline": "2021-07-23 to 2025-06-15",
+      "commits": 3,
+      "forks": 60,
+      "description": "\ud83d\udcac Messaging in Web Extensions made easy. Batteries included.",
+      "primaryLanguage": "TypeScript"
+    },
+    {
+      "name": "ticketbeast",
+      "url": "https://github.com/danpastori/ticketbeast",
+      "tech": [
+        "PHP",
+        "JavaScript",
+        "Vue"
+      ],
+      "highlights": [
+        "551 stars, updated 7.2 months ago"
+      ],
+      "impact": "Popular repo with 551 stars",
+      "stars": 551,
+      "role": "owner",
+      "timeline": "2016-11-23 to 2025-02-24",
+      "commits": 0,
+      "forks": 11,
+      "description": "Back to the lesson videos:",
+      "primaryLanguage": "PHP"
+    }
+  ],
+  "total_stats": {
+    "followers": 150,
+    "total_stars": 3459,
+    "total_forks": 249,
+    "total_commits": 21,
+    "total_pr_reviews": 0,
+    "total_issues_solved": 551
+  },
+  "meta": {
+    "github_username": "danpastori",
+    "generated_at": "2025-09-28T23:14:00.995264"
+  }
+}

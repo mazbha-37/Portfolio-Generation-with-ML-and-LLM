@@ -1,0 +1,16 @@
+# Core dependencies for Portfolio Generation ML Pipeline
+numpy>=1.21.0
+pandas>=1.3.0
+scikit-learn>=1.0.0
+xgboost>=1.5.0
+joblib>=1.1.0
+
+# Hyperparameter optimization
+optuna>=3.0.0
+
+# Optional but recommended for better performance
+matplotlib>=3.3.0
+seaborn>=0.11.0
+
+# For data processing
+pathlib2>=2.3.0  # For Python < 3.4 compatibility 

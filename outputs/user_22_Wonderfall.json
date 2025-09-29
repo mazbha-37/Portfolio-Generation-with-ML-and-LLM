@@ -1,0 +1,94 @@
+{
+  "name": "Wonderfall",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/5507232?u=68951216e82ea131d835c66ae2981de0a8f74851&v=4",
+  "headline": "Wonderfall - Developer specializing in C, HTML, TypeScript",
+  "summary": "Wonderfall is a generalist developer with 17 commits and 160 followers.",
+  "location": "Tokyo, Japan",
+  "websiteUrl": "https://wonderfall.space",
+  "skills": [
+    "C",
+    "HTML",
+    "TypeScript"
+  ],
+  "strengths": [
+    "Strong in C",
+    "Strong in HTML",
+    "Strong in TypeScript"
+  ],
+  "behavior_profile": {
+    "focus": "generalist",
+    "collaboration_style": "maintainer",
+    "work_rhythm": "sporadic",
+    "stability": "long-term projects",
+    "communication": "high PR/issue engagement"
+  },
+  "top_projects": [
+    {
+      "name": "dockerfiles",
+      "url": "https://github.com/Wonderfall/dockerfiles",
+      "tech": [
+        "Shell",
+        "PHP",
+        "JavaScript"
+      ],
+      "highlights": [
+        "393 stars, updated 3.7 months ago"
+      ],
+      "impact": "Popular repo with 393 stars",
+      "stars": 393,
+      "role": "owner",
+      "timeline": "2016-04-11 to 2025-06-08",
+      "commits": 0,
+      "forks": 170,
+      "description": "Discontinued. Fork at your will.",
+      "primaryLanguage": "Shell"
+    },
+    {
+      "name": "ngx_http_tls_dyn_size",
+      "url": "https://github.com/Wonderfall/ngx_http_tls_dyn_size",
+      "tech": [],
+      "highlights": [
+        "35 stars, updated 3.8 months ago"
+      ],
+      "impact": "Popular repo with 35 stars",
+      "stars": 35,
+      "role": "owner",
+      "timeline": "2016-12-01 to 2025-06-06",
+      "commits": 0,
+      "forks": 8,
+      "description": "Optimizing TLS over TCP to reduce latency for NGINX",
+      "primaryLanguage": ""
+    },
+    {
+      "name": "docker-nextcloud",
+      "url": "https://github.com/Wonderfall/docker-nextcloud",
+      "tech": [
+        "Shell",
+        "Dockerfile"
+      ],
+      "highlights": [
+        "192 stars, updated 8.9 months ago"
+      ],
+      "impact": "Popular repo with 192 stars",
+      "stars": 192,
+      "role": "owner",
+      "timeline": "2018-01-17 to 2025-01-05",
+      "commits": 1,
+      "forks": 91,
+      "description": "All-in-one Nextcloud Docker image, based on Alpine Linux. Aims at being simple and hardened.",
+      "primaryLanguage": "Dockerfile"
+    }
+  ],
+  "total_stats": {
+    "followers": 160,
+    "total_stars": 779,
+    "total_forks": 330,
+    "total_commits": 17,
+    "total_pr_reviews": 0,
+    "total_issues_solved": 682
+  },
+  "meta": {
+    "github_username": "Wonderfall",
+    "generated_at": "2025-09-28T23:14:09.840340"
+  }
+}

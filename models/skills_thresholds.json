@@ -1,0 +1,16 @@
+{
+  "C": 0.7,
+  "C++": 0.7,
+  "CSS": 0.95,
+  "Go": 0.95,
+  "HTML": 0.1,
+  "Java": 0.8,
+  "JavaScript": 0.1,
+  "Jupyter Notebook": 0.7,
+  "PHP": 0.7,
+  "Python": 0.1,
+  "Shell": 0.7,
+  "TeX": 0.8,
+  "TypeScript": 0.95,
+  "Vim Script": 0.7
+}

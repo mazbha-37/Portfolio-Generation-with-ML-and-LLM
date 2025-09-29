@@ -1,0 +1,91 @@
+{
+  "name": "Cue",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1493221?u=5654a341d0029f8a571c652ed4b39c5dcfebf549&v=4",
+  "headline": "cuebit - Developer specializing in Python",
+  "summary": "Cue is a generalist developer with 15 commits and 134 followers.",
+  "location": "London, UK",
+  "websiteUrl": "cuebit.dev",
+  "skills": [
+    "Python"
+  ],
+  "strengths": [
+    "Strong in Python"
+  ],
+  "behavior_profile": {
+    "focus": "generalist",
+    "collaboration_style": "maintainer",
+    "work_rhythm": "sporadic",
+    "stability": "long-term projects",
+    "communication": "high PR/issue engagement"
+  },
+  "top_projects": [
+    {
+      "name": "disable_template_editor",
+      "url": "https://github.com/cuebit/disable_template_editor",
+      "tech": [
+        "PHP"
+      ],
+      "highlights": [
+        "0 stars, updated 137.1 months ago"
+      ],
+      "impact": "Popular repo with 0 stars",
+      "stars": 0,
+      "role": "owner",
+      "timeline": "2012-03-15 to 2014-06-21",
+      "commits": 0,
+      "forks": 0,
+      "description": "Disables the EE1 template editor for users to control templates via source control. This prevents folks from creating out of sync issues between the server and repo.",
+      "primaryLanguage": "PHP"
+    },
+    {
+      "name": "eslint-config",
+      "url": "https://github.com/cuebit/eslint-config",
+      "tech": [
+        "TypeScript"
+      ],
+      "highlights": [
+        "1 stars, updated 6.6 months ago"
+      ],
+      "impact": "Popular repo with 1 stars",
+      "stars": 1,
+      "role": "owner",
+      "timeline": "2022-09-18 to 2025-03-10",
+      "commits": 2,
+      "forks": 0,
+      "description": "Opinionated ESLint config.",
+      "primaryLanguage": "TypeScript"
+    },
+    {
+      "name": "vuex-orm-template",
+      "url": "https://github.com/cuebit/vuex-orm-template",
+      "tech": [
+        "HTML",
+        "Vue",
+        "JavaScript"
+      ],
+      "highlights": [
+        "1 stars, updated 67.7 months ago"
+      ],
+      "impact": "Popular repo with 1 stars",
+      "stars": 1,
+      "role": "owner",
+      "timeline": "2020-03-04 to 2020-03-05",
+      "commits": 0,
+      "forks": 0,
+      "description": "Created with CodeSandbox",
+      "primaryLanguage": "JavaScript"
+    }
+  ],
+  "total_stats": {
+    "followers": 134,
+    "total_stars": 2,
+    "total_forks": 0,
+    "total_commits": 15,
+    "total_pr_reviews": 0,
+    "total_issues_solved": 547
+  },
+  "meta": {
+    "github_username": "cuebit",
+    "generated_at": "2025-09-26T01:20:54.491295"
+  }
+}

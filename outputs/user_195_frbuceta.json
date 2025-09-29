@@ -1,0 +1,78 @@
+{
+  "name": "Francisco Buceta",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/13822438?u=9a2f278fa0ce2ba390f1cf00ee1c9ff2dddab4e2&v=4",
+  "headline": "frbuceta - Developer specializing in TypeScript, HTML, JavaScript",
+  "summary": "Francisco Buceta is a generalist developer with 9 commits and 13 followers.",
+  "location": "Galicia, Spain",
+  "websiteUrl": "http://frbuceta.com",
+  "skills": [
+    "TypeScript",
+    "HTML",
+    "JavaScript",
+    "Dockerfile"
+  ],
+  "strengths": [
+    "Strong in TypeScript",
+    "Strong in HTML",
+    "Strong in JavaScript"
+  ],
+  "behavior_profile": {
+    "focus": "generalist",
+    "collaboration_style": "maintainer",
+    "work_rhythm": "sporadic",
+    "stability": "long-term projects",
+    "communication": "high PR/issue engagement"
+  },
+  "top_projects": [
+    {
+      "name": "starter",
+      "url": "https://github.com/frbuceta/starter",
+      "tech": [
+        "JavaScript",
+        "Dockerfile",
+        "HTML"
+      ],
+      "highlights": [
+        "0 stars, updated 46.3 months ago"
+      ],
+      "impact": "Popular repo with 0 stars",
+      "stars": 0,
+      "role": "owner",
+      "timeline": "2021-12-09 to 2021-12-10",
+      "commits": 0,
+      "forks": 1,
+      "description": "Loopback Minimal Starter",
+      "primaryLanguage": "TypeScript"
+    },
+    {
+      "name": "lynch",
+      "url": "https://github.com/frbuceta/lynch",
+      "tech": [
+        "JavaScript"
+      ],
+      "highlights": [
+        "0 stars, updated 62.5 months ago"
+      ],
+      "impact": "Popular repo with 0 stars",
+      "stars": 0,
+      "role": "owner",
+      "timeline": "2017-08-01 to 2020-08-10",
+      "commits": 0,
+      "forks": 0,
+      "description": null,
+      "primaryLanguage": "JavaScript"
+    }
+  ],
+  "total_stats": {
+    "followers": 13,
+    "total_stars": 0,
+    "total_forks": 1,
+    "total_commits": 9,
+    "total_pr_reviews": 0,
+    "total_issues_solved": 519
+  },
+  "meta": {
+    "github_username": "frbuceta",
+    "generated_at": "2025-09-28T23:10:37.313521"
+  }
+}

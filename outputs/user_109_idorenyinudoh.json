@@ -1,0 +1,98 @@
+{
+  "name": "Idorenyin Udoh",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/44336070?u=12b5571c981e06ef1976c38c57649a87090628aa&v=4",
+  "headline": "idorenyinudoh - Developer specializing in TypeScript, Vue, JavaScript",
+  "summary": "Idorenyin Udoh is a specialist developer with 123 commits and 49 followers.",
+  "location": "Nigeria",
+  "websiteUrl": "iudoh.me",
+  "skills": [
+    "TypeScript",
+    "Vue",
+    "JavaScript",
+    "CSS"
+  ],
+  "strengths": [
+    "Strong in TypeScript",
+    "Strong in Vue",
+    "Strong in JavaScript"
+  ],
+  "behavior_profile": {
+    "focus": "specialist",
+    "collaboration_style": "maintainer",
+    "work_rhythm": "sporadic",
+    "stability": "long-term projects",
+    "communication": "high PR/issue engagement"
+  },
+  "top_projects": [
+    {
+      "name": "adura-portfolio",
+      "url": "https://github.com/idorenyinudoh/adura-portfolio",
+      "tech": [
+        "Vue",
+        "TypeScript",
+        "CSS"
+      ],
+      "highlights": [
+        "33 stars, updated 5.9 months ago"
+      ],
+      "impact": "Popular repo with 33 stars",
+      "stars": 33,
+      "role": "owner",
+      "timeline": "2022-08-07 to 2025-04-04",
+      "commits": 0,
+      "forks": 1,
+      "description": "portfolio for product designer, aduragbemi abiola.",
+      "primaryLanguage": "Vue"
+    },
+    {
+      "name": "iudoh.me",
+      "url": "https://github.com/idorenyinudoh/iudoh.me",
+      "tech": [
+        "Vue",
+        "CSS",
+        "TypeScript"
+      ],
+      "highlights": [
+        "2 stars, updated 3.6 months ago"
+      ],
+      "impact": "Popular repo with 2 stars",
+      "stars": 2,
+      "role": "owner",
+      "timeline": "2021-03-30 to 2025-06-12",
+      "commits": 43,
+      "forks": 0,
+      "description": "my personal website.",
+      "primaryLanguage": "Vue"
+    },
+    {
+      "name": "railway.app-strapi-4hPQ",
+      "url": "https://github.com/idorenyinudoh/railway.app-strapi-4hPQ",
+      "tech": [
+        "TypeScript"
+      ],
+      "highlights": [
+        "0 stars, updated 7.1 months ago"
+      ],
+      "impact": "Popular repo with 0 stars",
+      "stars": 0,
+      "role": "owner",
+      "timeline": "2025-02-17 to 2025-02-28",
+      "commits": 9,
+      "forks": 0,
+      "description": null,
+      "primaryLanguage": "TypeScript"
+    }
+  ],
+  "total_stats": {
+    "followers": 49,
+    "total_stars": 35,
+    "total_forks": 1,
+    "total_commits": 123,
+    "total_pr_reviews": 0,
+    "total_issues_solved": 53
+  },
+  "meta": {
+    "github_username": "idorenyinudoh",
+    "generated_at": "2025-09-28T23:10:24.002730"
+  }
+}

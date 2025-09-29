@@ -1,0 +1,95 @@
+{
+  "name": "Krutie Patel",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/19180970?u=e498d54c0119c1ff7d3211cfca6107134650e327&v=4",
+  "headline": "Krutie - Developer specializing in Python",
+  "summary": "Krutie Patel is a generalist developer with 9 commits and 394 followers.",
+  "location": "Australia",
+  "websiteUrl": "https://krutiepatel.com",
+  "skills": [
+    "Python"
+  ],
+  "strengths": [
+    "Strong in Python"
+  ],
+  "behavior_profile": {
+    "focus": "generalist",
+    "collaboration_style": "maintainer",
+    "work_rhythm": "sporadic",
+    "stability": "long-term projects",
+    "communication": "high PR/issue engagement"
+  },
+  "top_projects": [
+    {
+      "name": "infinite-masonry-with-nuxt",
+      "url": "https://github.com/Krutie/infinite-masonry-with-nuxt",
+      "tech": [
+        "CSS",
+        "Vue",
+        "JavaScript"
+      ],
+      "highlights": [
+        "23 stars, updated 11.3 months ago"
+      ],
+      "impact": "Popular repo with 23 stars",
+      "stars": 23,
+      "role": "owner",
+      "timeline": "2020-12-21 to 2024-10-22",
+      "commits": 0,
+      "forks": 9,
+      "description": "Infinite masonry with Nuxt",
+      "primaryLanguage": "Vue"
+    },
+    {
+      "name": "advanced-vue3-form",
+      "url": "https://github.com/Krutie/advanced-vue3-form",
+      "tech": [
+        "JavaScript",
+        "HTML",
+        "Vue"
+      ],
+      "highlights": [
+        "48 stars, updated 9.9 months ago"
+      ],
+      "impact": "Popular repo with 48 stars",
+      "stars": 48,
+      "role": "owner",
+      "timeline": "2022-06-16 to 2024-12-04",
+      "commits": 0,
+      "forks": 11,
+      "description": "Typeform style advanced Vue 3 form",
+      "primaryLanguage": "Vue"
+    },
+    {
+      "name": "task-management-app",
+      "url": "https://github.com/Krutie/task-management-app",
+      "tech": [
+        "JavaScript",
+        "HTML",
+        "Vue"
+      ],
+      "highlights": [
+        "4 stars, updated 8.7 months ago"
+      ],
+      "impact": "Popular repo with 4 stars",
+      "stars": 4,
+      "role": "owner",
+      "timeline": "2019-06-03 to 2025-01-08",
+      "commits": 0,
+      "forks": 1,
+      "description": null,
+      "primaryLanguage": "Vue"
+    }
+  ],
+  "total_stats": {
+    "followers": 394,
+    "total_stars": 148,
+    "total_forks": 36,
+    "total_commits": 9,
+    "total_pr_reviews": 0,
+    "total_issues_solved": 45
+  },
+  "meta": {
+    "github_username": "Krutie",
+    "generated_at": "2025-09-26T01:20:49.713214"
+  }
+}

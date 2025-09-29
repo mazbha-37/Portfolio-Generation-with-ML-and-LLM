@@ -8,7 +8,7 @@ from render_pdf import create_portfolio_suite
 OUTPUT_DIR = 'outputs'
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
-def process_multiple_users(input_json='final_striped.json', num_users=10):
+def process_multiple_users(input_json='final_striped_single.json', num_users=10):
     with open(input_json, 'r', encoding='utf-8') as f:
         data = json.load(f)
 

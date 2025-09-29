@@ -1,0 +1,99 @@
+{
+  "name": "Ada",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/45652366?u=d1c3e387654b1010b70f0a79445ca71ed4b19f4a&v=4",
+  "headline": "666de6 - Developer specializing in Nunjucks, HTML, JavaScript",
+  "summary": "Ada is a specialist developer with 151 commits and 5 followers.",
+  "location": null,
+  "websiteUrl": null,
+  "skills": [
+    "Nunjucks",
+    "HTML",
+    "JavaScript"
+  ],
+  "strengths": [
+    "Strong in Nunjucks",
+    "Strong in HTML",
+    "Strong in JavaScript"
+  ],
+  "behavior_profile": {
+    "focus": "specialist",
+    "collaboration_style": "maintainer",
+    "work_rhythm": "sporadic",
+    "stability": "long-term projects",
+    "communication": "high PR/issue engagement"
+  },
+  "top_projects": [
+    {
+      "name": "miside",
+      "url": "https://github.com/666de6/miside",
+      "tech": [
+        "JavaScript",
+        "HTML",
+        "Nunjucks"
+      ],
+      "highlights": [
+        "12 stars, updated 4.0 months ago"
+      ],
+      "impact": "Popular repo with 12 stars",
+      "stars": 12,
+      "role": "owner",
+      "timeline": "2024-12-20 to 2025-05-30",
+      "commits": 35,
+      "forks": 3,
+      "description": "MiSide: Step Into The Mysterious MiSide World",
+      "primaryLanguage": "Nunjucks"
+    },
+    {
+      "name": "inside-timer",
+      "url": "https://github.com/666de6/inside-timer",
+      "tech": [
+        "JavaScript",
+        "HTML",
+        "Nunjucks"
+      ],
+      "highlights": [
+        "0 stars, updated 3.8 months ago"
+      ],
+      "impact": "Popular repo with 0 stars",
+      "stars": 0,
+      "role": "owner",
+      "timeline": "2024-12-12 to 2025-06-05",
+      "commits": 24,
+      "forks": 0,
+      "description": "Inside Timer: Meditation Timer Online Free",
+      "primaryLanguage": "Nunjucks"
+    },
+    {
+      "name": "homicipher",
+      "url": "https://github.com/666de6/homicipher",
+      "tech": [
+        "JavaScript",
+        "Nunjucks",
+        "HTML"
+      ],
+      "highlights": [
+        "1 stars, updated 9.4 months ago"
+      ],
+      "impact": "Popular repo with 1 stars",
+      "stars": 1,
+      "role": "owner",
+      "timeline": "2024-11-18 to 2024-12-21",
+      "commits": 31,
+      "forks": 0,
+      "description": "Homicipher(\u6587\u5b57\u5316\u5316) - Romance With Horror Men",
+      "primaryLanguage": "HTML"
+    }
+  ],
+  "total_stats": {
+    "followers": 5,
+    "total_stars": 13,
+    "total_forks": 3,
+    "total_commits": 151,
+    "total_pr_reviews": 0,
+    "total_issues_solved": 20
+  },
+  "meta": {
+    "github_username": "666de6",
+    "generated_at": "2025-09-28T23:10:26.568559"
+  }
+}

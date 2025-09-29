@@ -1,0 +1,30 @@
+{
+  "name": "severinkaelin",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/39438642?v=4",
+  "headline": "severinkaelin - Developer specializing in ",
+  "summary": "severinkaelin is a generalist developer with 0 commits and 3 followers.",
+  "location": null,
+  "websiteUrl": null,
+  "skills": [],
+  "strengths": [],
+  "behavior_profile": {
+    "focus": "generalist",
+    "collaboration_style": "maintainer",
+    "work_rhythm": "sporadic",
+    "stability": "long-term projects",
+    "communication": "high PR/issue engagement"
+  },
+  "top_projects": [],
+  "total_stats": {
+    "followers": 3,
+    "total_stars": 0,
+    "total_forks": 0,
+    "total_commits": 0,
+    "total_pr_reviews": 0,
+    "total_issues_solved": 31
+  },
+  "meta": {
+    "github_username": "severinkaelin",
+    "generated_at": "2025-09-26T01:20:43.456951"
+  }
+}
