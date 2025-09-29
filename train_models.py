@@ -41,7 +41,7 @@ except ImportError:
 # --------------------------
 # Paths & small utilities
 # --------------------------
-DEF_DATA_DIR = "curated_outputs/auto_labeled"
+DEF_DATA_FILE = "final_labeled_consolidated.json"
 MODELS_DIR = "models"
 
 def _ensure_dir(p: str):
@@ -99,32 +99,43 @@ def create_stratified_split(data_list, test_size=0.3, random_state=42):
     
     return train_data, test_data
 
-def load_labeled_data(data_dir: str, max_train: int = 100, max_eval: int = 50, use_stratified_split: bool = True):
-    """Read JSONs; optionally use stratified split for better evaluation."""
-    files = sorted([f for f in os.listdir(data_dir) if f.endswith(".json")])
-    data = []
-    for fname in files:
-        with open(os.path.join(data_dir, fname), "r", encoding="utf-8") as f:
-            try:
-                data.append(json.load(f))
-            except Exception:
-                # skip bad file
-                continue
+def load_labeled_data(data_file: str, max_train: int = None, max_eval: int = None, use_stratified_split: bool = True):
+    """Read a single JSON file with all users; optionally use stratified split for better evaluation."""
+    try:
+        with open(data_file, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        print(f"[DataLoad] Loaded {len(data)} users from {data_file}")
+    except Exception as e:
+        print(f"[DataLoad] Error loading {data_file}: {e}")
+        return [], []
     
-    if use_stratified_split and len(data) >= 10:  # Need minimum samples for stratification
-        # Use stratified split on all available data
+    # Apply max_users limit if specified
+    if max_train and max_eval:
+        # Legacy mode: use old max_train/max_eval limits
         max_total = max_train + max_eval
         available_data = data[:max_total] if max_total < len(data) else data
-        
+    else:
+        # New mode: use all data or max_users limit
+        available_data = data
+    
+    if use_stratified_split and len(available_data) >= 10:  # Need minimum samples for stratification
         if len(available_data) >= 10:
-            test_ratio = max_eval / (max_train + max_eval)
+            test_ratio = 1.0 - (max_train / (max_train + max_eval)) if max_train and max_eval else 0.2  # Default 80/20
             train, eval_ = create_stratified_split(available_data, test_size=test_ratio)
             print(f"[DataSplit] Used stratified split: {len(train)} train, {len(eval_)} eval")
             return train, eval_
     
     # Fallback to simple split
-    train = data[:max_train]
-    eval_ = data[max_train:max_train+max_eval]
+    if max_train and max_eval:
+        # Legacy mode
+        train = available_data[:max_train]
+        eval_ = available_data[max_train:max_train+max_eval]
+    else:
+        # New mode: 80/20 split
+        split_idx = int(len(available_data) * 0.8)
+        train = available_data[:split_idx]
+        eval_ = available_data[split_idx:]
+    
     print(f"[DataSplit] Used simple split: {len(train)} train, {len(eval_)} eval")
     return train, eval_
 
@@ -1317,10 +1328,10 @@ def save_split_manifest(train_data, eval_data, models_dir):
 # --------------------------
 def main():
     parser = argparse.ArgumentParser(description="Train portfolio models.")
-    parser.add_argument("--data_dir", type=str, default=DEF_DATA_DIR)
+    parser.add_argument("--data_file", type=str, default=DEF_DATA_FILE, help="Path to single JSON file with all users")
     parser.add_argument("--models_dir", type=str, default=MODELS_DIR)
-    parser.add_argument("--train_limit", type=int, default=100)
-    parser.add_argument("--eval_limit", type=int, default=50)
+    parser.add_argument("--train_split", type=float, default=0.8, help="Fraction of data to use for training (default: 0.8 for 80/20 split)")
+    parser.add_argument("--max_users", type=int, default=None, help="Maximum number of users to use (default: use all)")
     
     parser.add_argument("--use_stratified_split", dest="use_stratified_split",
                     action="store_true", default=True,
@@ -1358,12 +1369,24 @@ def main():
     _ensure_dir(args.models_dir)
 
     # -------- Load data --------
+    # Handle legacy parameters vs new split-based approach
+    if hasattr(args, 'train_split'):
+        # New approach: use train_split ratio
+        max_train, max_eval = None, None
+        if args.max_users:
+            train_size = int(args.max_users * args.train_split)
+            eval_size = args.max_users - train_size
+            max_train, max_eval = train_size, eval_size
+    else:
+        # Legacy approach: use explicit train/eval limits
+        max_train, max_eval = getattr(args, 'train_limit', 100), getattr(args, 'eval_limit', 50)
+    
     train_data, eval_data = load_labeled_data(
-        args.data_dir, args.train_limit, args.eval_limit, 
+        args.data_file, max_train, max_eval, 
         use_stratified_split=args.use_stratified_split
     )
     if not train_data or not eval_data:
-        print("No data found. Check --data_dir and JSON schema.")
+        print("No data found. Check --data_file and JSON schema.")
         return
 
     # Save split manifest
