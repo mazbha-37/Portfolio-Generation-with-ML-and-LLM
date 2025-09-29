@@ -1,7 +1,3 @@
-{
-  "n_estimators": 131,
-  "learning_rate": 0.013798483631231394,
-  "max_depth": 3,
-  "subsample": 0.7180037081664479,
-  "colsample_bytree": 0.6575358667002181
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:1ddb262a3979de36fd8a16c7794af901eb588e78143ca8b3b74a322cf376189f
+size 167
